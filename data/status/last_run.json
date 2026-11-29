@@ -1,30 +1,51 @@
 {
+ "discovery": {
+  "errors": {},
+  "seconds": 40.0,
+  "stations": 101
+ },
  "files_changed": {
   "data/sensors/2026/11/2026-11-28_coops.csv": {
-   "new": 27,
-   "rows": 714
+   "new": 6,
+   "rows": 720
   },
   "data/sensors/2026/11/2026-11-28_erddap-gcoos.csv": {
    "new": 27,
-   "rows": 621
+   "rows": 648
   },
   "data/sensors/2026/11/2026-11-28_erddap-secoora.csv": {
-   "new": 160,
-   "rows": 3606
+   "new": 146,
+   "rows": 3752
   },
   "data/sensors/2026/11/2026-11-28_ndbc.csv": {
-   "new": 8,
-   "rows": 186
+   "new": 6,
+   "rows": 192
   },
   "data/sensors/2026/11/2026-11-28_usgs.csv": {
-   "new": 248,
-   "rows": 5959
+   "new": 179,
+   "rows": 6138
+  },
+  "data/sensors/2026/11/2026-11-29_coops.csv": {
+   "new": 39,
+   "rows": 39
+  },
+  "data/sensors/2026/11/2026-11-29_erddap-secoora.csv": {
+   "new": 100,
+   "rows": 100
+  },
+  "data/sensors/2026/11/2026-11-29_ndbc.csv": {
+   "new": 2,
+   "rows": 2
+  },
+  "data/sensors/2026/11/2026-11-29_usgs.csv": {
+   "new": 197,
+   "rows": 197
   }
  },
- "finished": "2026-11-28T23:52:35Z",
+ "finished": "2026-11-29T01:23:16Z",
  "sensor_window": [
-  "2026-11-27T23:51:44Z",
-  "2026-11-28T23:51:44Z"
+  "2026-11-28T01:22:32Z",
+  "2026-11-29T01:22:32Z"
  ],
  "sources": {
   "coops": {
@@ -36,31 +57,31 @@
   },
   "erddap": {
    "errors": {},
-   "readings": 4229,
-   "seconds": 48.0,
+   "readings": 4181,
+   "seconds": 41.7,
    "stations_queried": 58,
    "stations_reporting": 55
   },
   "goes19": {
    "fatal": "404 Client Error: 404 for url: https://cwcgom.aoml.noaa.gov/erddap/griddap/goes19SSThourly.csv?time",
-   "seconds": 1.2,
+   "seconds": 1.4,
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 186,
-   "seconds": 0.6,
+   "readings": 182,
+   "seconds": 0.7,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5959,
-   "seconds": 2.0,
+   "readings": 5954,
+   "seconds": 1.1,
    "stations_queried": 24,
    "stations_reporting": 19
   }
  },
- "started": "2026-11-28T23:51:42Z",
- "total_readings": 11091
+ "started": "2026-11-29T01:21:51Z",
+ "total_readings": 11034
 }
