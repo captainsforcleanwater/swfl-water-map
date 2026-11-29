@@ -11,18 +11,19 @@
    "provider": 0,
    "range": 76,
    "range_suspect": 76,
-   "spike": 30,
+   "spike": 31,
    "time": 0
   },
   "files_changed": {
-   "data/clean/2026/11/2026-11-29.csv": 435,
-   "data/clean/stations.csv": 84
+   "data/clean/2026/11/2026-11-29.csv": 498,
+   "data/clean/stations.csv": 84,
+   "data/qc/2026/11/2026-11-29_flags.csv": 1
   },
-  "good": 88117,
+  "good": 88513,
   "holds": {
    "erddap-secoora:gov-nps-ever-hcef1": "Highway Creek: offset from neighbouring stations grew to about +4 C in November 2026, day and night alike, the largest in 18 months of record. Held while CFCW reviews docs/florida_bay_offsets.md."
   },
-  "hourly_values": 25577,
+  "hourly_values": 25640,
   "merge_checks": {
    "erddap-gcoos:USF_COMPS_C13 + erddap-secoora:42023-c13-wfs-south-buoy-50m-": {
     "agree": true,
@@ -60,22 +61,22 @@
    "erddap-secoora:42023-c13-wfs-south-buoy-50m- + erddap-secoora:c13-water-velocity-wfs-south-buo": {
     "agree": true,
     "salinity": {
-     "hours": 169,
+     "hours": 170,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 169,
+     "hours": 170,
      "median_abs_diff": 0.0
     }
    },
    "erddap-secoora:c27-water-velocity-wfs-south-buo + erddap-secoora:c27-wfs-south-buoy-inner-shelf-2": {
     "agree": true,
     "salinity": {
-     "hours": 173,
+     "hours": 174,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 173,
+     "hours": 174,
      "median_abs_diff": 0.0
     }
    },
@@ -88,7 +89,7 @@
    }
   },
   "neighbor_flags": {},
-  "raw_readings": 79568,
+  "raw_readings": 79913,
   "salinity_from_conductance_replacing_whole_psu": [
    "usgs:02290930 (surface)",
    "usgs:250802081035500 (surface)",
@@ -98,22 +99,22 @@
    "usgs:255534081324000 (bottom)",
    "usgs:255726081303700 (bottom)"
   ],
-  "seconds": 2.4,
+  "seconds": 3.6,
   "stale_stations": [],
-  "suspect": 197
+  "suspect": 198
  },
  "errors": {},
- "finished": "2026-11-29T05:17:12Z",
- "hours_blended": 4,
+ "finished": "2026-11-29T06:10:12Z",
+ "hours_blended": 5,
  "hours_considered": 121,
- "hours_to_blend": 4,
- "now": "2026-11-29T05:17:03Z",
+ "hours_to_blend": 5,
+ "now": "2026-11-29T06:10:00Z",
  "out_of_time": false,
- "seconds": 9.7,
- "started": "2026-11-29T05:17:03Z",
+ "seconds": 12.5,
+ "started": "2026-11-29T06:10:00Z",
  "store": "release",
  "window": [
-  "2026-11-24T04:00:00Z",
-  "2026-11-29T04:00:00Z"
+  "2026-11-24T05:00:00Z",
+  "2026-11-29T05:00:00Z"
  ]
 }

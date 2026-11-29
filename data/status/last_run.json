@@ -1,30 +1,26 @@
 {
  "files_changed": {
   "data/sensors/2026/11/2026-11-29_coops.csv": {
-   "new": 36,
-   "rows": 156
-  },
-  "data/sensors/2026/11/2026-11-29_erddap-gcoos.csv": {
    "new": 27,
-   "rows": 106
+   "rows": 183
   },
   "data/sensors/2026/11/2026-11-29_erddap-secoora.csv": {
-   "new": 204,
-   "rows": 398
+   "new": 78,
+   "rows": 476
   },
   "data/sensors/2026/11/2026-11-29_ndbc.csv": {
    "new": 8,
-   "rows": 34
+   "rows": 42
   },
   "data/sensors/2026/11/2026-11-29_usgs.csv": {
-   "new": 332,
-   "rows": 1201
+   "new": 232,
+   "rows": 1433
   }
  },
- "finished": "2026-11-29T05:17:02Z",
+ "finished": "2026-11-29T06:09:58Z",
  "sensor_window": [
-  "2026-11-28T05:14:28Z",
-  "2026-11-29T05:14:28Z"
+  "2026-11-28T06:09:05Z",
+  "2026-11-29T06:09:05Z"
  ],
  "sources": {
   "coops": {
@@ -35,13 +31,11 @@
    "stations_reporting": 3
   },
   "erddap": {
-   "errors": {
-    "erddap-secoora:sanibel-dock": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/sanibel-dock.csv?time,z,sea_water_practical_salinity,sea_water_temperature&time%3E=2026-11-28T"
-   },
-   "readings": 3606,
-   "seconds": 151.1,
+   "errors": {},
+   "readings": 3745,
+   "seconds": 50.0,
    "stations_queried": 58,
-   "stations_reporting": 54
+   "stations_reporting": 55
   },
   "goes19": {
    "fatal": "404 Client Error: 404 for url: https://cwcgom.aoml.noaa.gov/erddap/griddap/goes19SSThourly.csv?time",
@@ -57,12 +51,12 @@
   },
   "usgs": {
    "errors": {},
-   "readings": 5998,
-   "seconds": 2.0,
+   "readings": 5974,
+   "seconds": 2.2,
    "stations_queried": 24,
    "stations_reporting": 19
   }
  },
- "started": "2026-11-29T05:14:26Z",
- "total_readings": 10505
+ "started": "2026-11-29T06:09:04Z",
+ "total_readings": 10620
 }
