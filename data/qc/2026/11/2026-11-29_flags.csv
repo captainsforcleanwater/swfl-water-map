@@ -17,9 +17,8 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-11-29T15:00:00Z,erddap-secoora:gov-nps-ever-cwaf1,water_temp_c,surface,sea_water_temperature,0,84.61,4,range;range_suspect
 2026-11-29T16:00:00Z,erddap-secoora:gov-nps-ever-cwaf1,water_temp_c,surface,sea_water_temperature,0,84.61,4,range;range_suspect
 2026-11-29T17:00:00Z,erddap-secoora:gov-nps-ever-cwaf1,water_temp_c,surface,sea_water_temperature,0,84.61,4,range;range_suspect
-2026-11-29T09:00:00Z,erddap-secoora:gov-nps-ever-gbtf1,water_temp_c,surface,sea_water_temperature,0,24.94,3,neighbor
+2026-11-29T18:00:00Z,erddap-secoora:gov-nps-ever-cwaf1,water_temp_c,surface,sea_water_temperature,0,84.61,4,range;range_suspect
 2026-11-29T10:00:00Z,erddap-secoora:gov-nps-ever-gbtf1,water_temp_c,surface,sea_water_temperature,0,24.47,3,neighbor
-2026-11-29T11:00:00Z,erddap-secoora:gov-nps-ever-gbtf1,water_temp_c,surface,sea_water_temperature,0,23.6,3,neighbor
 2026-11-29T00:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,23.68,3,hold
 2026-11-29T01:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,23.6,3,hold
 2026-11-29T02:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,23.4,3,hold
@@ -39,5 +38,6 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-11-29T16:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,22.39,3,hold
 2026-11-29T17:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,22.77,3,hold
 2026-11-29T18:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,23.18,3,hold
+2026-11-29T19:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,23.49,3,hold
 2026-11-29T12:10:00Z,erddap-secoora:sanibel-dock,salinity_psu,surface,sea_water_practical_salinity,0,24.42,3,spike
 2026-11-29T12:20:00Z,erddap-secoora:sanibel-dock,salinity_psu,surface,sea_water_practical_salinity,0,19.19,3,spike
