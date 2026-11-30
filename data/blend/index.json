@@ -3863,7 +3863,7 @@
   },
   "2026-11-29": {
    "asset": "swfl_blend_hourly_2026-11-29.bin.gz",
-   "bytes": 2195426,
+   "bytes": 2182341,
    "hours": {
     "00": {
      "blended": "2026-11-29T07:28:04Z",
@@ -4034,33 +4034,58 @@
      "v": 2
     },
     "21": {
-     "blended": "2026-11-29T23:56:03Z",
+     "blended": "2026-11-30T01:30:23Z",
      "goes_newest": "2026-11-25T12:00:00Z",
-     "n_sal": 53,
-     "n_temp": 61,
-     "sig": "4f37fbb5d526",
+     "n_sal": 55,
+     "n_temp": 62,
+     "sig": "2a23b3cd7178",
      "v": 2
     },
     "22": {
-     "blended": "2026-11-29T23:56:02Z",
+     "blended": "2026-11-30T01:30:22Z",
      "goes_newest": "2026-11-25T12:00:00Z",
-     "n_sal": 19,
-     "n_temp": 28,
-     "sig": "736f5664ff82",
+     "n_sal": 53,
+     "n_temp": 61,
+     "sig": "abec82558e45",
      "v": 2
     },
     "23": {
-     "blended": "2026-11-29T23:56:02Z",
+     "blended": "2026-11-30T01:30:21Z",
      "goes_newest": "2026-11-25T12:00:00Z",
-     "n_sal": 14,
-     "n_temp": 23,
-     "sig": "20be5b1ec60a",
+     "n_sal": 19,
+     "n_temp": 28,
+     "sig": "d1b694e4d91f",
      "v": 2
     }
    },
    "release_tag": "blend-hourly-2026-11",
-   "updated": "2026-11-29T23:56:13Z",
+   "updated": "2026-11-30T01:30:32Z",
    "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2026-11/swfl_blend_hourly_2026-11-29.bin.gz"
+  },
+  "2026-11-30": {
+   "asset": "swfl_blend_hourly_2026-11-30.bin.gz",
+   "bytes": 259001,
+   "hours": {
+    "00": {
+     "blended": "2026-11-30T01:30:18Z",
+     "goes_newest": "2026-11-25T12:00:00Z",
+     "n_sal": 14,
+     "n_temp": 23,
+     "sig": "fbc4a750da53",
+     "v": 2
+    },
+    "01": {
+     "blended": "2026-11-30T01:30:18Z",
+     "goes_newest": "2026-11-25T12:00:00Z",
+     "n_sal": 10,
+     "n_temp": 19,
+     "sig": "49e29fd787d3",
+     "v": 2
+    }
+   },
+   "release_tag": "blend-hourly-2026-11",
+   "updated": "2026-11-30T01:30:20Z",
+   "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2026-11/swfl_blend_hourly_2026-11-30.bin.gz"
   }
  },
  "display_mask": "data/grid/display_100m.bin.gz",
