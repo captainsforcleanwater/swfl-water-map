@@ -11,21 +11,20 @@
    "provider": 0,
    "range": 124,
    "range_suspect": 124,
-   "spike": 25,
+   "spike": 26,
    "time": 0
   },
   "files_changed": {
-   "data/clean/2026/11/2026-11-30.csv": 3535,
-   "data/clean/2026/12/2026-12-01.csv": 144,
+   "data/clean/2026/11/2026-11-30.csv": 3547,
+   "data/clean/2026/12/2026-12-01.csv": 296,
    "data/clean/stations.csv": 84,
-   "data/qc/2026/11/2026-11-30_flags.csv": 49,
-   "data/qc/2026/12/2026-12-01_flags.csv": 0
+   "data/qc/2026/12/2026-12-01_flags.csv": 1
   },
-  "good": 86504,
+  "good": 87474,
   "holds": {
    "erddap-secoora:gov-nps-ever-hcef1": "Highway Creek: offset from neighbouring stations grew to about +4 C in November 2026, day and night alike, the largest in 18 months of record. Held while CFCW reviews docs/florida_bay_offsets.md."
   },
-  "hourly_values": 25184,
+  "hourly_values": 25348,
   "merge_checks": {
    "erddap-gcoos:USF_COMPS_C13 + erddap-secoora:42023-c13-wfs-south-buoy-50m-": {
     "agree": true,
@@ -63,22 +62,22 @@
    "erddap-secoora:42023-c13-wfs-south-buoy-50m- + erddap-secoora:c13-water-velocity-wfs-south-buo": {
     "agree": true,
     "salinity": {
-     "hours": 165,
+     "hours": 168,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 165,
+     "hours": 168,
      "median_abs_diff": 0.0
     }
    },
    "erddap-secoora:c27-water-velocity-wfs-south-buo + erddap-secoora:c27-wfs-south-buoy-inner-shelf-2": {
     "agree": true,
     "salinity": {
-     "hours": 169,
+     "hours": 172,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 169,
+     "hours": 172,
      "median_abs_diff": 0.0
     }
    },
@@ -91,7 +90,7 @@
    }
   },
   "neighbor_flags": {},
-  "raw_readings": 78080,
+  "raw_readings": 78931,
   "salinity_from_conductance_replacing_whole_psu": [
    "usgs:02290930 (surface)",
    "usgs:250802081035500 (surface)",
@@ -101,25 +100,25 @@
    "usgs:255534081324000 (bottom)",
    "usgs:255726081303700 (bottom)"
   ],
-  "seconds": 3.4,
+  "seconds": 4.9,
   "stale_stations": [
    "usgs:252654080220201",
    "usgs:252653080273001"
   ],
-  "suspect": 192
+  "suspect": 193
  },
  "errors": {},
- "finished": "2026-12-01T01:57:37Z",
- "hours_blended": 7,
+ "finished": "2026-12-01T04:12:45Z",
+ "hours_blended": 5,
  "hours_considered": 121,
- "hours_to_blend": 7,
- "now": "2026-12-01T01:57:13Z",
+ "hours_to_blend": 5,
+ "now": "2026-12-01T04:12:18Z",
  "out_of_time": false,
- "seconds": 24.3,
- "started": "2026-12-01T01:57:13Z",
+ "seconds": 27.5,
+ "started": "2026-12-01T04:12:18Z",
  "store": "release",
  "window": [
-  "2026-11-26T01:00:00Z",
-  "2026-12-01T01:00:00Z"
+  "2026-11-26T03:00:00Z",
+  "2026-12-01T03:00:00Z"
  ]
 }
