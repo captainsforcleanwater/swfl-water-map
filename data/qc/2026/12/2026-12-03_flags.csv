@@ -16,6 +16,8 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-12-03T14:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,26.79,3,hold
 2026-12-03T15:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,27.02,3,hold
 2026-12-03T16:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,27.33,3,hold
+2026-12-03T17:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,27.66,3,hold
+2026-12-03T18:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,28.07,3,hold
 2026-12-03T00:00:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-03T00:15:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-03T00:30:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
@@ -81,6 +83,14 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-12-03T15:30:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-03T15:45:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-03T16:00:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-03T16:15:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-03T16:30:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-03T16:45:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-03T17:00:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-03T17:15:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-03T17:30:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-03T17:45:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-03T18:00:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-03T00:00:00Z,usgs:255151080371501,water_temp_c,surface,,,24.9,3,flatline
 2026-12-03T00:15:00Z,usgs:255151080371501,water_temp_c,surface,,,24.9,3,flatline
 2026-12-03T00:30:00Z,usgs:255151080371501,water_temp_c,surface,,,24.9,3,flatline
