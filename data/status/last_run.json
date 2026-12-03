@@ -1,82 +1,75 @@
 {
+ "discovery": {
+  "errors": {},
+  "seconds": 44.3,
+  "stations": 100
+ },
  "files_changed": {
-  "data/sensors/2026/12/2026-12-02_coops.csv": {
-   "new": 33,
-   "rows": 720
-  },
-  "data/sensors/2026/12/2026-12-02_erddap-gcoos.csv": {
-   "new": 50,
-   "rows": 624
-  },
-  "data/sensors/2026/12/2026-12-02_erddap-secoora.csv": {
-   "new": 301,
-   "rows": 3517
-  },
-  "data/sensors/2026/12/2026-12-02_ndbc.csv": {
-   "new": 14,
-   "rows": 192
-  },
   "data/sensors/2026/12/2026-12-02_usgs.csv": {
-   "new": 411,
-   "rows": 6221
+   "new": 18,
+   "rows": 6239
   },
   "data/sensors/2026/12/2026-12-03_coops.csv": {
-   "new": 33,
-   "rows": 33
+   "new": 78,
+   "rows": 111
+  },
+  "data/sensors/2026/12/2026-12-03_erddap-gcoos.csv": {
+   "new": 81,
+   "rows": 81
   },
   "data/sensors/2026/12/2026-12-03_erddap-secoora.csv": {
-   "new": 43,
-   "rows": 43
+   "new": 229,
+   "rows": 272
   },
   "data/sensors/2026/12/2026-12-03_ndbc.csv": {
-   "new": 2,
-   "rows": 2
+   "new": 24,
+   "rows": 26
   },
   "data/sensors/2026/12/2026-12-03_usgs.csv": {
-   "new": 173,
-   "rows": 173
+   "new": 674,
+   "rows": 847
   }
  },
- "finished": "2026-12-03T01:08:26Z",
+ "finished": "2026-12-03T03:46:21Z",
  "sensor_window": [
-  "2026-12-02T01:07:27Z",
-  "2026-12-03T01:07:27Z"
+  "2026-12-02T03:45:35Z",
+  "2026-12-03T03:45:35Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
    "readings": 717,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 3910,
-   "seconds": 55.6,
+   "readings": 3822,
+   "seconds": 42.8,
    "stations_queried": 58,
    "stations_reporting": 55
   },
   "goes19": {
    "fatal": "404 Client Error: 404 for url: https://cwcgom.aoml.noaa.gov/erddap/griddap/goes19SSThourly.csv?time",
-   "seconds": 1.2,
+   "seconds": 1.1,
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 184,
-   "seconds": 0.7,
+   "readings": 186,
+   "seconds": 0.4,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 6063,
-   "seconds": 1.9,
-   "stations_queried": 24,
+   "readings": 6040,
+   "seconds": 2.3,
+   "stations_queried": 23,
    "stations_reporting": 19
   }
  },
- "started": "2026-12-03T01:07:26Z",
- "total_readings": 10874
+ "started": "2026-12-03T03:44:50Z",
+ "total_readings": 10765
 }
