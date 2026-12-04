@@ -4667,7 +4667,7 @@
   },
   "2026-12-03": {
    "asset": "swfl_blend_hourly_2026-12-03.bin.gz",
-   "bytes": 1967328,
+   "bytes": 1948849,
    "hours": {
     "00": {
      "blended": "2026-12-03T09:54:17Z",
@@ -4838,33 +4838,58 @@
      "v": 2
     },
     "21": {
-     "blended": "2026-12-03T23:56:55Z",
+     "blended": "2026-12-04T02:28:28Z",
      "goes_newest": null,
-     "n_sal": 53,
-     "n_temp": 62,
-     "sig": "1e86440bcb4f",
+     "n_sal": 55,
+     "n_temp": 64,
+     "sig": "211e05aebec4",
      "v": 2
     },
     "22": {
-     "blended": "2026-12-03T23:56:55Z",
+     "blended": "2026-12-04T02:28:28Z",
      "goes_newest": null,
-     "n_sal": 19,
-     "n_temp": 29,
-     "sig": "b3b6247b58c6",
+     "n_sal": 53,
+     "n_temp": 62,
+     "sig": "a51dbee1598b",
      "v": 2
     },
     "23": {
-     "blended": "2026-12-03T23:56:54Z",
+     "blended": "2026-12-04T02:28:27Z",
      "goes_newest": null,
-     "n_sal": 14,
-     "n_temp": 24,
-     "sig": "da52f7193a43",
+     "n_sal": 19,
+     "n_temp": 29,
+     "sig": "b1fd637e0ddb",
      "v": 2
     }
    },
    "release_tag": "blend-hourly-2026-12",
-   "updated": "2026-12-03T23:57:04Z",
+   "updated": "2026-12-04T02:28:35Z",
    "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2026-12/swfl_blend_hourly_2026-12-03.bin.gz"
+  },
+  "2026-12-04": {
+   "asset": "swfl_blend_hourly_2026-12-04.bin.gz",
+   "bytes": 239266,
+   "hours": {
+    "00": {
+     "blended": "2026-12-04T02:28:24Z",
+     "goes_newest": null,
+     "n_sal": 19,
+     "n_temp": 29,
+     "sig": "45dc7b767e55",
+     "v": 2
+    },
+    "01": {
+     "blended": "2026-12-04T02:28:23Z",
+     "goes_newest": null,
+     "n_sal": 14,
+     "n_temp": 24,
+     "sig": "265dc1197c8f",
+     "v": 2
+    }
+   },
+   "release_tag": "blend-hourly-2026-12",
+   "updated": "2026-12-04T02:28:26Z",
+   "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2026-12/swfl_blend_hourly_2026-12-04.bin.gz"
   }
  },
  "display_mask": "data/grid/display_100m.bin.gz",
