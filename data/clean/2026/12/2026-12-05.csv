@@ -1,0 +1,27 @@
+time_utc,station,variable,layer,value,n,depth_m,source
+2026-12-05T00:00:00Z,coops:8723970,water_temp_c,surface,27.9,5,,
+2026-12-05T00:00:00Z,coops:8724580,water_temp_c,surface,26.6,5,,
+2026-12-05T00:00:00Z,coops:8725520,water_temp_c,surface,25.6,5,,
+2026-12-05T00:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,bottom,36.16,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
+2026-12-05T00:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,surface,36.49,1,0,erddap-secoora:42023-c13-wfs-south-buoy-50m-
+2026-12-05T00:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,bottom,24.29,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
+2026-12-05T00:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,surface,24.94,1,0,erddap-secoora:42023-c13-wfs-south-buoy-50m-
+2026-12-05T00:00:00Z,erddap-gcoos:USF_COMPS_C22,salinity_psu,surface,36.18,1,0,erddap-secoora:42026-c22-loop-current-pressu
+2026-12-05T00:00:00Z,erddap-gcoos:USF_COMPS_C22,water_temp_c,surface,26.99,1,0,erddap-secoora:42026-c22-loop-current-pressu
+2026-12-05T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,bottom,36.59,1,19,
+2026-12-05T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,mid,36.54,1,10,
+2026-12-05T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,surface,35.12,1,1,
+2026-12-05T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,bottom,24.16,1,19,
+2026-12-05T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,mid,24.23,1,10,
+2026-12-05T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,surface,24.97,1,1,
+2026-12-05T00:00:00Z,usgs:022908295,salinity_psu,surface,0.2,1,,
+2026-12-05T00:00:00Z,usgs:022908295,water_temp_c,surface,27.2,1,,
+2026-12-05T00:00:00Z,usgs:02290878,salinity_psu,mid,2.1,1,,
+2026-12-05T00:00:00Z,usgs:02290878,water_temp_c,mid,26.5,1,,
+2026-12-05T00:00:00Z,usgs:02290930,salinity_psu,surface,7.6,2,,
+2026-12-05T00:00:00Z,usgs:02290930,water_temp_c,surface,26.45,2,,
+2026-12-05T00:00:00Z,usgs:255138081321701,salinity_psu,bottom,32,1,,PSS-78 from conductance
+2026-12-05T00:00:00Z,usgs:255138081321701,salinity_psu,surface,32,1,,
+2026-12-05T00:00:00Z,usgs:255138081321701,water_temp_c,bottom,26.7,1,,
+2026-12-05T00:00:00Z,usgs:255151080371501,salinity_psu,surface,0.2,2,,
+2026-12-05T00:00:00Z,usgs:255151080371501,water_temp_c,surface,25.9,2,,
