@@ -15,6 +15,7 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-12-05T13:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,26.93,3,hold
 2026-12-05T14:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,26.99,3,hold
 2026-12-05T15:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,27.29,3,hold
+2026-12-05T16:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,27.67,3,hold
 2026-12-05T00:00:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-05T00:15:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-05T00:30:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
@@ -80,3 +81,7 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-12-05T15:30:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-05T15:45:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-05T16:00:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-05T16:15:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-05T16:30:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-05T16:45:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-05T17:00:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
