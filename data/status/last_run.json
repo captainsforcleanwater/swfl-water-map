@@ -1,69 +1,66 @@
 {
  "files_changed": {
   "data/sensors/2026/12/2026-12-05_coops.csv": {
-   "new": 12,
-   "rows": 372
+   "new": 57,
+   "rows": 429
   },
   "data/sensors/2026/12/2026-12-05_erddap-gcoos.csv": {
    "new": 27,
-   "rows": 324
+   "rows": 351
   },
   "data/sensors/2026/12/2026-12-05_erddap-secoora.csv": {
-   "new": 400,
-   "rows": 2016
+   "new": 160,
+   "rows": 2176
   },
   "data/sensors/2026/12/2026-12-05_ndbc.csv": {
    "new": 8,
-   "rows": 98
+   "rows": 106
   },
   "data/sensors/2026/12/2026-12-05_usgs.csv": {
-   "new": 348,
-   "rows": 3257
+   "new": 264,
+   "rows": 3521
   }
  },
- "finished": "2026-12-05T13:16:50Z",
+ "finished": "2026-12-05T14:19:57Z",
  "sensor_window": [
-  "2026-12-04T13:14:00Z",
-  "2026-12-05T13:14:00Z"
+  "2026-12-04T14:19:16Z",
+  "2026-12-05T14:19:16Z"
  ],
  "sources": {
   "coops": {
-   "errors": {
-    "coops:8724580/water_temperature": "HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_temperature&station=8724580&begin_date=20261204+13%3A14&end_date=",
-    "coops:8725520/water_temperature": "HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_temperature&station=8725520&begin_date=20261204+13%3A14&end_date="
-   },
-   "readings": 239,
-   "seconds": 111.0,
+   "errors": {},
+   "readings": 717,
+   "seconds": 0.5,
    "stations_queried": 3,
-   "stations_reporting": 1
+   "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 4272,
-   "seconds": 55.8,
+   "readings": 4270,
+   "seconds": 38.5,
    "stations_queried": 58,
    "stations_reporting": 55
   },
   "goes19": {
    "fatal": "404 Client Error: 404 for url: https://cwcgom.aoml.noaa.gov/erddap/griddap/goes19SSThourly.csv?time",
-   "seconds": 1.2,
+   "seconds": 1.3,
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 184,
-   "seconds": 0.6,
+   "readings": 182,
+   "seconds": 0.9,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 6052,
-   "seconds": 2.5,
+   "readings": 5991,
+   "seconds": 0.9,
    "stations_queried": 22,
    "stations_reporting": 19
   }
  },
- "started": "2026-12-05T13:13:58Z",
- "total_readings": 10747
+ "started": "2026-12-05T14:19:14Z",
+ "total_readings": 11160
 }
