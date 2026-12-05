@@ -14,11 +14,7 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-12-05T12:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,27.01,3,hold
 2026-12-05T13:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,26.93,3,hold
 2026-12-05T14:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,26.99,3,hold
-2026-12-05T16:45:00Z,usgs:02290930,salinity_psu,surface,,,13,3,spike
-2026-12-05T16:45:00Z,usgs:02290930,spec_cond_us_cm,surface,,,21600,3,spike
-2026-12-05T16:15:00Z,usgs:250802081035500,salinity_psu,surface,,,33,3,spike
-2026-12-05T15:45:00Z,usgs:250802081035500,spec_cond_us_cm,surface,,,46400,3,spike
-2026-12-05T16:00:00Z,usgs:250802081035500,spec_cond_us_cm,surface,,,48800,3,spike
+2026-12-05T15:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,27.29,3,hold
 2026-12-05T00:00:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-05T00:15:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-05T00:30:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
@@ -80,5 +76,7 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-12-05T14:30:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-05T14:45:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
 2026-12-05T15:00:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
-2026-12-05T15:15:00Z,usgs:255432081303900,salinity_psu,bottom,Near Bottom,,15,3,spike
-2026-12-05T15:15:00Z,usgs:255432081303900,spec_cond_us_cm,bottom,Near Bottom,,24900,3,spike
+2026-12-05T15:15:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-05T15:30:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-05T15:45:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
+2026-12-05T16:00:00Z,usgs:252653080273001,water_temp_c,surface,,,26,4,flatline_long
