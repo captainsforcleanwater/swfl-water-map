@@ -1,78 +1,66 @@
 {
  "files_changed": {
-  "data/sensors/2026/12/2026-12-04_erddap-gcoos.csv": {
-   "new": 27,
-   "rows": 648
-  },
-  "data/sensors/2026/12/2026-12-04_erddap-secoora.csv": {
-   "new": 116,
-   "rows": 3764
-  },
-  "data/sensors/2026/12/2026-12-04_ndbc.csv": {
-   "new": 6,
-   "rows": 192
-  },
-  "data/sensors/2026/12/2026-12-04_usgs.csv": {
-   "new": 169,
-   "rows": 6240
-  },
   "data/sensors/2026/12/2026-12-05_coops.csv": {
-   "new": 48,
-   "rows": 48
+   "new": 45,
+   "rows": 93
+  },
+  "data/sensors/2026/12/2026-12-05_erddap-gcoos.csv": {
+   "new": 54,
+   "rows": 54
   },
   "data/sensors/2026/12/2026-12-05_erddap-secoora.csv": {
-   "new": 100,
-   "rows": 100
+   "new": 120,
+   "rows": 220
   },
   "data/sensors/2026/12/2026-12-05_ndbc.csv": {
-   "new": 10,
-   "rows": 10
+   "new": 8,
+   "rows": 18
   },
   "data/sensors/2026/12/2026-12-05_usgs.csv": {
-   "new": 291,
-   "rows": 291
+   "new": 396,
+   "rows": 687
   }
  },
- "finished": "2026-12-05T01:36:29Z",
+ "finished": "2026-12-05T03:10:30Z",
  "sensor_window": [
-  "2026-12-04T01:35:42Z",
-  "2026-12-05T01:35:42Z"
+  "2026-12-04T03:09:28Z",
+  "2026-12-05T03:09:28Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
-   "readings": 720,
+   "readings": 717,
    "seconds": 0.4,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 4158,
-   "seconds": 44.3,
+   "readings": 4008,
+   "seconds": 59.3,
    "stations_queried": 58,
    "stations_reporting": 55
   },
   "goes19": {
    "fatal": "404 Client Error: 404 for url: https://cwcgom.aoml.noaa.gov/erddap/griddap/goes19SSThourly.csv?time",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 188,
-   "seconds": 0.6,
+   "readings": 184,
+   "seconds": 0.5,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 6076,
-   "seconds": 0.8,
+   "readings": 6082,
+   "seconds": 2.3,
    "stations_queried": 23,
    "stations_reporting": 19
   }
  },
- "started": "2026-12-05T01:35:41Z",
- "total_readings": 11142
+ "started": "2026-12-05T03:09:27Z",
+ "total_readings": 10991
 }
