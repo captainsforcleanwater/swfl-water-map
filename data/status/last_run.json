@@ -1,66 +1,66 @@
 {
  "files_changed": {
   "data/sensors/2026/12/2026-12-05_coops.csv": {
-   "new": 48,
-   "rows": 477
+   "new": 30,
+   "rows": 507
   },
   "data/sensors/2026/12/2026-12-05_erddap-gcoos.csv": {
-   "new": 54,
-   "rows": 405
+   "new": 27,
+   "rows": 432
   },
   "data/sensors/2026/12/2026-12-05_erddap-secoora.csv": {
    "new": 160,
-   "rows": 2336
+   "rows": 2496
   },
   "data/sensors/2026/12/2026-12-05_ndbc.csv": {
-   "new": 16,
-   "rows": 122
+   "new": 8,
+   "rows": 130
   },
   "data/sensors/2026/12/2026-12-05_usgs.csv": {
-   "new": 412,
-   "rows": 3933
+   "new": 260,
+   "rows": 4193
   }
  },
- "finished": "2026-12-05T15:57:15Z",
+ "finished": "2026-12-05T16:59:16Z",
  "sensor_window": [
-  "2026-12-04T15:56:14Z",
-  "2026-12-05T15:56:14Z"
+  "2026-12-04T16:58:31Z",
+  "2026-12-05T16:58:31Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
    "readings": 717,
-   "seconds": 0.5,
+   "seconds": 0.2,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
    "readings": 4237,
-   "seconds": 56.6,
+   "seconds": 42.6,
    "stations_queried": 58,
    "stations_reporting": 55
   },
   "goes19": {
    "fatal": "404 Client Error: 404 for url: https://cwcgom.aoml.noaa.gov/erddap/griddap/goes19SSThourly.csv?time",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "store": "release"
   },
   "ndbc": {
    "errors": {},
    "readings": 186,
-   "seconds": 0.8,
+   "seconds": 0.5,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
    "readings": 6013,
-   "seconds": 2.6,
+   "seconds": 1.6,
    "stations_queried": 22,
    "stations_reporting": 19
   }
  },
- "started": "2026-12-05T15:56:13Z",
+ "started": "2026-12-05T16:58:30Z",
  "total_readings": 11153
 }
