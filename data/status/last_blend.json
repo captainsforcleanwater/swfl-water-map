@@ -5,7 +5,7 @@
    "flatline": 120,
    "flatline_long": 471,
    "from_flagged_conductance": 3,
-   "hold": 186,
+   "hold": 187,
    "missing": 0,
    "neighbor": 0,
    "provider": 0,
@@ -15,46 +15,46 @@
    "time": 0
   },
   "files_changed": {
-   "data/clean/2026/12/2026-12-06.csv": 2917,
+   "data/clean/2026/12/2026-12-06.csv": 3059,
    "data/clean/stations.csv": 80,
-   "data/qc/2026/12/2026-12-06_flags.csv": 87
+   "data/qc/2026/12/2026-12-06_flags.csv": 88
   },
-  "good": 96447,
+  "good": 96940,
   "holds": {
    "erddap-secoora:gov-nps-ever-hcef1": "Highway Creek: offset from neighbouring stations grew to about +4 C in November 2026, day and night alike, the largest in 18 months of record. Held while CFCW reviews docs/florida_bay_offsets.md."
   },
-  "hourly_values": 28341,
+  "hourly_values": 28483,
   "merge_checks": {
    "erddap-gcoos:USF_COMPS_C13 + erddap-secoora:42023-c13-wfs-south-buoy-50m-": {
     "agree": true,
     "salinity": {
-     "hours": 186,
+     "hours": 187,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 186,
+     "hours": 187,
      "median_abs_diff": 0.0
     }
    },
    "erddap-gcoos:USF_COMPS_C13 + erddap-secoora:c13-water-velocity-wfs-south-buo": {
     "agree": true,
     "salinity": {
-     "hours": 186,
+     "hours": 187,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 186,
+     "hours": 187,
      "median_abs_diff": 0.0
     }
    },
    "erddap-gcoos:USF_COMPS_C22 + erddap-secoora:42026-c22-loop-current-pressu": {
     "agree": true,
     "salinity": {
-     "hours": 188,
+     "hours": 189,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 188,
+     "hours": 189,
      "median_abs_diff": 0.0
     }
    },
@@ -83,13 +83,13 @@
    "usgs:251253080320100 + erddap-secoora:gov-nps-ever-tcvf1": {
     "agree": true,
     "temp": {
-     "hours": 186,
+     "hours": 187,
      "median_abs_diff": 0.17
     }
    }
   },
   "neighbor_flags": {},
-  "raw_readings": 89150,
+  "raw_readings": 89600,
   "salinity_from_conductance_replacing_whole_psu": [
    "usgs:250802081035500 (surface)",
    "usgs:251003080435500 (bottom)",
@@ -99,20 +99,20 @@
   ],
   "seconds": 3.9,
   "stale_stations": [],
-  "suspect": 332
+  "suspect": 333
  },
  "errors": {},
- "finished": "2026-12-06T20:03:16Z",
- "hours_blended": 4,
+ "finished": "2026-12-06T20:59:00Z",
+ "hours_blended": 6,
  "hours_considered": 121,
- "hours_to_blend": 4,
- "now": "2026-12-06T20:02:55Z",
+ "hours_to_blend": 6,
+ "now": "2026-12-06T20:58:38Z",
  "out_of_time": false,
  "seconds": 21.8,
- "started": "2026-12-06T20:02:55Z",
+ "started": "2026-12-06T20:58:38Z",
  "store": "release",
  "window": [
-  "2026-12-01T19:00:00Z",
-  "2026-12-06T19:00:00Z"
+  "2026-12-01T20:00:00Z",
+  "2026-12-06T20:00:00Z"
  ]
 }
