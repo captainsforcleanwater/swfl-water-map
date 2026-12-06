@@ -709,7 +709,7 @@
   },
   "2026-12-06": {
    "asset": "goes19_sst_hourly_2026-12-06.nc",
-   "bytes": 157090,
+   "bytes": 188757,
    "hours": [
     "00",
     "01",
@@ -719,11 +719,13 @@
     "05",
     "06",
     "07",
-    "08"
+    "08",
+    "09",
+    "10"
    ],
-   "n_hours": 9,
+   "n_hours": 11,
    "release_tag": "goes19-sst-hourly-2026-12",
-   "updated": "2026-12-06T13:09:28Z",
+   "updated": "2026-12-06T14:58:39Z",
    "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/goes19-sst-hourly-2026-12/goes19_sst_hourly_2026-12-06.nc"
   }
  },
