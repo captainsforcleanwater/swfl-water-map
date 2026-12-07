@@ -1,70 +1,70 @@
 {
  "files_changed": {
   "data/sensors/2026/12/2026-12-07_coops.csv": {
-   "new": 39,
-   "rows": 585
+   "new": 48,
+   "rows": 633
   },
   "data/sensors/2026/12/2026-12-07_erddap-gcoos.csv": {
-   "new": 27,
-   "rows": 486
+   "new": 54,
+   "rows": 540
   },
   "data/sensors/2026/12/2026-12-07_erddap-secoora.csv": {
-   "new": 160,
-   "rows": 2955
+   "new": 264,
+   "rows": 3219
   },
   "data/sensors/2026/12/2026-12-07_ndbc.csv": {
-   "new": 16,
-   "rows": 154
+   "new": 8,
+   "rows": 162
   },
   "data/sensors/2026/12/2026-12-07_usgs.csv": {
-   "new": 348,
-   "rows": 4841
+   "new": 360,
+   "rows": 5201
   }
  },
- "finished": "2026-12-07T19:35:36Z",
+ "finished": "2026-12-07T21:09:01Z",
  "sensor_window": [
-  "2026-12-06T19:34:27Z",
-  "2026-12-07T19:34:27Z"
+  "2026-12-06T21:08:03Z",
+  "2026-12-07T21:08:03Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
    "readings": 717,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 4233,
-   "seconds": 65.9,
+   "readings": 4203,
+   "seconds": 56.6,
    "stations_queried": 58,
    "stations_reporting": 55
   },
   "goes19": {
-   "added": 0,
+   "added": 3,
    "errors": {},
-   "missing_before_run": 0,
-   "seconds": 0.3,
-   "server_first": "2026-12-02T17:00:00Z",
-   "server_last": "2026-12-07T14:00:00Z",
+   "missing_before_run": 3,
+   "seconds": 8.4,
+   "server_first": "2026-12-03T17:00:00Z",
+   "server_last": "2026-12-07T16:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 188,
-   "seconds": 0.5,
+   "readings": 184,
+   "seconds": 0.7,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5946,
-   "seconds": 2.1,
+   "readings": 5916,
+   "seconds": 0.9,
    "stations_queried": 21,
    "stations_reporting": 19
   }
  },
- "started": "2026-12-07T19:34:27Z",
- "total_readings": 11084
+ "started": "2026-12-07T21:07:54Z",
+ "total_readings": 11020
 }
