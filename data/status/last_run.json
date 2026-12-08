@@ -1,43 +1,43 @@
 {
  "files_changed": {
   "data/sensors/2026/12/2026-12-08_coops.csv": {
-   "new": 27,
-   "rows": 633
+   "new": 30,
+   "rows": 663
   },
   "data/sensors/2026/12/2026-12-08_erddap-gcoos.csv": {
    "new": 27,
-   "rows": 540
+   "rows": 567
   },
   "data/sensors/2026/12/2026-12-08_erddap-secoora.csv": {
-   "new": 104,
-   "rows": 3240
+   "new": 130,
+   "rows": 3370
   },
   "data/sensors/2026/12/2026-12-08_ndbc.csv": {
    "new": 8,
-   "rows": 162
+   "rows": 170
   },
   "data/sensors/2026/12/2026-12-08_usgs.csv": {
-   "new": 224,
-   "rows": 5267
+   "new": 204,
+   "rows": 5471
   }
  },
- "finished": "2026-12-08T21:08:52Z",
+ "finished": "2026-12-08T22:06:29Z",
  "sensor_window": [
-  "2026-12-07T21:07:47Z",
-  "2026-12-08T21:07:47Z"
+  "2026-12-07T22:05:12Z",
+  "2026-12-08T22:05:12Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
-   "readings": 717,
-   "seconds": 0.5,
+   "readings": 720,
+   "seconds": 0.4,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 4224,
-   "seconds": 62.2,
+   "readings": 4196,
+   "seconds": 74.1,
    "stations_queried": 58,
    "stations_reporting": 55
   },
@@ -45,26 +45,26 @@
    "added": 2,
    "errors": {},
    "missing_before_run": 2,
-   "seconds": 5.0,
+   "seconds": 4.8,
    "server_first": "2026-12-04T17:00:00Z",
-   "server_last": "2026-12-08T16:00:00Z",
+   "server_last": "2026-12-08T18:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
    "readings": 184,
-   "seconds": 0.7,
+   "seconds": 0.5,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5982,
-   "seconds": 1.4,
+   "readings": 5926,
+   "seconds": 1.8,
    "stations_queried": 21,
    "stations_reporting": 19
   }
  },
- "started": "2026-12-08T21:07:42Z",
- "total_readings": 11107
+ "started": "2026-12-08T22:05:07Z",
+ "total_readings": 11026
 }
