@@ -1,60 +1,51 @@
 {
  "files_changed": {
-  "data/sensors/2026/12/2026-12-07_erddap-secoora.csv": {
-   "new": 2,
-   "rows": 3764
-  },
   "data/sensors/2026/12/2026-12-08_coops.csv": {
-   "new": 36,
-   "rows": 129
+   "new": 30,
+   "rows": 159
   },
   "data/sensors/2026/12/2026-12-08_erddap-gcoos.csv": {
    "new": 27,
-   "rows": 81
+   "rows": 108
   },
   "data/sensors/2026/12/2026-12-08_erddap-secoora.csv": {
-   "new": 92,
-   "rows": 256
+   "new": 196,
+   "rows": 452
   },
   "data/sensors/2026/12/2026-12-08_ndbc.csv": {
    "new": 8,
-   "rows": 26
+   "rows": 34
   },
   "data/sensors/2026/12/2026-12-08_usgs.csv": {
-   "new": 248,
-   "rows": 893
+   "new": 228,
+   "rows": 1121
   }
  },
- "finished": "2026-12-08T04:19:47Z",
+ "finished": "2026-12-08T05:23:52Z",
  "sensor_window": [
-  "2026-12-07T04:17:18Z",
-  "2026-12-08T04:17:18Z"
+  "2026-12-07T05:23:03Z",
+  "2026-12-08T05:23:03Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
-   "readings": 720,
-   "seconds": 0.6,
+   "readings": 717,
+   "seconds": 0.4,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
-   "errors": {
-    "erddap-secoora:gov-ndbc-lonf1": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/gov-ndbc-lonf1.csv?time,z,sea_surface_temperature&time%3E=2026-12-07T04%3A17%3A18Z&time%3C=202",
-    "erddap-secoora:gulf-star-marina": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/gulf-star-marina.csv?time,z,sea_water_practical_salinity,sea_water_temperature&time%3E=2026-12",
-    "erddap-secoora:new-pass-bridge": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/new-pass-bridge.csv?time,z,sea_water_practical_salinity,sea_water_temperature&time%3E=2026-12-",
-    "erddap-secoora:sanibel-dock": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/sanibel-dock.csv?time,z,sea_water_practical_salinity,sea_water_temperature&time%3E=2026-12-07T"
-   },
-   "readings": 3122,
-   "seconds": 145.4,
+   "errors": {},
+   "readings": 3904,
+   "seconds": 46.9,
    "stations_queried": 58,
-   "stations_reporting": 52
+   "stations_reporting": 55
   },
   "goes19": {
-   "added": 1,
+   "added": 0,
    "errors": {},
-   "missing_before_run": 1,
-   "seconds": 3.7,
+   "missing_before_run": 0,
+   "seconds": 0.2,
    "server_first": "2026-12-03T17:00:00Z",
    "server_last": "2026-12-07T23:00:00Z",
    "store": "release"
@@ -62,18 +53,18 @@
   "ndbc": {
    "errors": {},
    "readings": 182,
-   "seconds": 0.9,
+   "seconds": 0.6,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5705,
+   "readings": 5681,
    "seconds": 1.4,
    "stations_queried": 21,
    "stations_reporting": 19
   }
  },
- "started": "2026-12-08T04:17:15Z",
- "total_readings": 9729
+ "started": "2026-12-08T05:23:02Z",
+ "total_readings": 10484
 }
