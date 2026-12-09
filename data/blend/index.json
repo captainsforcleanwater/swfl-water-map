@@ -5873,7 +5873,7 @@
   },
   "2026-12-09": {
    "asset": "swfl_blend_hourly_2026-12-09.bin.gz",
-   "bytes": 2214289,
+   "bytes": 2331458,
    "hours": {
     "00": {
      "blended": "2026-12-09T08:00:20Z",
@@ -6012,40 +6012,48 @@
      "v": 2
     },
     "17": {
-     "blended": "2026-12-09T20:35:27Z",
-     "goes_newest": "2026-12-09T16:00:00Z",
+     "blended": "2026-12-09T22:24:10Z",
+     "goes_newest": "2026-12-09T17:00:00Z",
      "n_sal": 55,
      "n_temp": 63,
-     "sig": "4f8b6a949cad",
+     "sig": "f1e880300fa8",
      "v": 2
     },
     "18": {
-     "blended": "2026-12-09T20:35:25Z",
-     "goes_newest": "2026-12-09T16:00:00Z",
-     "n_sal": 53,
-     "n_temp": 61,
-     "sig": "e75b8fec480b",
+     "blended": "2026-12-09T22:24:09Z",
+     "goes_newest": "2026-12-09T18:00:00Z",
+     "n_sal": 54,
+     "n_temp": 63,
+     "sig": "0650ebffd58d",
      "v": 2
     },
     "19": {
-     "blended": "2026-12-09T20:35:24Z",
-     "goes_newest": "2026-12-09T16:00:00Z",
-     "n_sal": 14,
-     "n_temp": 24,
-     "sig": "91ba61649a70",
+     "blended": "2026-12-09T22:24:09Z",
+     "goes_newest": "2026-12-09T18:00:00Z",
+     "n_sal": 55,
+     "n_temp": 63,
+     "sig": "94121303b79f",
      "v": 2
     },
     "20": {
-     "blended": "2026-12-09T20:35:24Z",
-     "goes_newest": "2026-12-09T16:00:00Z",
-     "n_sal": 12,
-     "n_temp": 22,
-     "sig": "ab21d88f64c4",
+     "blended": "2026-12-09T22:24:08Z",
+     "goes_newest": "2026-12-09T18:00:00Z",
+     "n_sal": 53,
+     "n_temp": 61,
+     "sig": "c885289ce8d5",
+     "v": 2
+    },
+    "21": {
+     "blended": "2026-12-09T22:24:07Z",
+     "goes_newest": "2026-12-09T18:00:00Z",
+     "n_sal": 14,
+     "n_temp": 24,
+     "sig": "fb336a162de7",
      "v": 2
     }
    },
    "release_tag": "blend-hourly-2026-12",
-   "updated": "2026-12-09T20:35:39Z",
+   "updated": "2026-12-09T22:24:20Z",
    "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2026-12/swfl_blend_hourly_2026-12-09.bin.gz"
   }
  },
