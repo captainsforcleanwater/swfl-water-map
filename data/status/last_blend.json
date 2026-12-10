@@ -5,7 +5,7 @@
    "flatline": 288,
    "flatline_long": 452,
    "from_flagged_conductance": 2,
-   "hold": 189,
+   "hold": 191,
    "missing": 0,
    "neighbor": 0,
    "provider": 0,
@@ -15,81 +15,83 @@
    "time": 0
   },
   "files_changed": {
-   "data/clean/2026/12/2026-12-09.csv": 3320,
+   "data/clean/2026/12/2026-12-09.csv": 3576,
+   "data/clean/2026/12/2026-12-10.csv": 50,
    "data/clean/stations.csv": 80,
-   "data/qc/2026/12/2026-12-09_flags.csv": 88
+   "data/qc/2026/12/2026-12-09_flags.csv": 90,
+   "data/qc/2026/12/2026-12-10_flags.csv": 0
   },
-  "good": 98385,
+  "good": 99439,
   "holds": {
    "erddap-secoora:gov-nps-ever-hcef1": "Highway Creek: offset from neighbouring stations grew to about +4 C in November 2026, day and night alike, the largest in 18 months of record. Held while CFCW reviews docs/florida_bay_offsets.md."
   },
-  "hourly_values": 28925,
+  "hourly_values": 29231,
   "merge_checks": {
    "erddap-gcoos:USF_COMPS_C13 + erddap-secoora:42023-c13-wfs-south-buoy-50m-": {
     "agree": true,
     "salinity": {
-     "hours": 188,
+     "hours": 190,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 188,
+     "hours": 190,
      "median_abs_diff": 0.0
     }
    },
    "erddap-gcoos:USF_COMPS_C13 + erddap-secoora:c13-water-velocity-wfs-south-buo": {
     "agree": true,
     "salinity": {
-     "hours": 188,
+     "hours": 190,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 188,
+     "hours": 190,
      "median_abs_diff": 0.0
     }
    },
    "erddap-gcoos:USF_COMPS_C22 + erddap-secoora:42026-c22-loop-current-pressu": {
     "agree": true,
     "salinity": {
-     "hours": 190,
+     "hours": 192,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 190,
+     "hours": 192,
      "median_abs_diff": 0.0
     }
    },
    "erddap-secoora:42023-c13-wfs-south-buoy-50m- + erddap-secoora:c13-water-velocity-wfs-south-buo": {
     "agree": true,
     "salinity": {
-     "hours": 189,
+     "hours": 191,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 189,
+     "hours": 191,
      "median_abs_diff": 0.0
     }
    },
    "erddap-secoora:c27-water-velocity-wfs-south-buo + erddap-secoora:c27-wfs-south-buoy-inner-shelf-2": {
     "agree": true,
     "salinity": {
-     "hours": 190,
+     "hours": 192,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 190,
+     "hours": 192,
      "median_abs_diff": 0.0
     }
    },
    "usgs:251253080320100 + erddap-secoora:gov-nps-ever-tcvf1": {
     "agree": true,
     "temp": {
-     "hours": 189,
+     "hours": 191,
      "median_abs_diff": 0.12
     }
    }
   },
   "neighbor_flags": {},
-  "raw_readings": 91192,
+  "raw_readings": 92160,
   "salinity_from_conductance_replacing_whole_psu": [
    "usgs:250802081035500 (surface)",
    "usgs:251003080435500 (bottom)",
@@ -97,22 +99,22 @@
    "usgs:255534081324000 (bottom)",
    "usgs:255726081303700 (bottom)"
   ],
-  "seconds": 3.0,
+  "seconds": 3.9,
   "stale_stations": [],
-  "suspect": 492
+  "suspect": 494
  },
  "errors": {},
- "finished": "2026-12-09T22:24:20Z",
+ "finished": "2026-12-10T00:20:29Z",
  "hours_blended": 5,
  "hours_considered": 121,
  "hours_to_blend": 5,
- "now": "2026-12-09T22:23:57Z",
+ "now": "2026-12-10T00:20:04Z",
  "out_of_time": false,
- "seconds": 22.5,
- "started": "2026-12-09T22:23:57Z",
+ "seconds": 25.0,
+ "started": "2026-12-10T00:20:04Z",
  "store": "release",
  "window": [
-  "2026-12-04T21:00:00Z",
-  "2026-12-09T21:00:00Z"
+  "2026-12-04T23:00:00Z",
+  "2026-12-09T23:00:00Z"
  ]
 }
