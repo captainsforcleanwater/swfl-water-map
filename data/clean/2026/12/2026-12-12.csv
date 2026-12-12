@@ -7,7 +7,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,coops:8723970,water_temp_c,surface,23.81,10,,
 2026-12-12T06:00:00Z,coops:8723970,water_temp_c,surface,23.8,10,,
 2026-12-12T07:00:00Z,coops:8723970,water_temp_c,surface,23.68,10,,
-2026-12-12T08:00:00Z,coops:8723970,water_temp_c,surface,23.55,2,,
+2026-12-12T08:00:00Z,coops:8723970,water_temp_c,surface,23.45,10,,
+2026-12-12T09:00:00Z,coops:8723970,water_temp_c,surface,23.38,10,,
 2026-12-12T00:00:00Z,coops:8724580,water_temp_c,surface,26.13,10,,
 2026-12-12T01:00:00Z,coops:8724580,water_temp_c,surface,26,10,,
 2026-12-12T02:00:00Z,coops:8724580,water_temp_c,surface,26.1,10,,
@@ -16,7 +17,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,coops:8724580,water_temp_c,surface,25.95,10,,
 2026-12-12T06:00:00Z,coops:8724580,water_temp_c,surface,25.66,10,,
 2026-12-12T07:00:00Z,coops:8724580,water_temp_c,surface,25.69,10,,
-2026-12-12T08:00:00Z,coops:8724580,water_temp_c,surface,25.7,2,,
+2026-12-12T08:00:00Z,coops:8724580,water_temp_c,surface,25.72,10,,
+2026-12-12T09:00:00Z,coops:8724580,water_temp_c,surface,25.78,10,,
 2026-12-12T00:00:00Z,coops:8725520,water_temp_c,surface,24.13,10,,
 2026-12-12T01:00:00Z,coops:8725520,water_temp_c,surface,24.07,10,,
 2026-12-12T02:00:00Z,coops:8725520,water_temp_c,surface,23.96,10,,
@@ -25,7 +27,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,coops:8725520,water_temp_c,surface,23.41,10,,
 2026-12-12T06:00:00Z,coops:8725520,water_temp_c,surface,23.4,10,,
 2026-12-12T07:00:00Z,coops:8725520,water_temp_c,surface,23.4,10,,
-2026-12-12T08:00:00Z,coops:8725520,water_temp_c,surface,23.4,2,,
+2026-12-12T08:00:00Z,coops:8725520,water_temp_c,surface,23.4,10,,
+2026-12-12T09:00:00Z,coops:8725520,water_temp_c,surface,23.4,10,,
 2026-12-12T00:00:00Z,erddap-gcoos:SCCF_11,salinity_psu,surface,27.65,1,0,
 2026-12-12T01:00:00Z,erddap-gcoos:SCCF_11,salinity_psu,surface,26.8,1,0,
 2026-12-12T02:00:00Z,erddap-gcoos:SCCF_11,salinity_psu,surface,26.6,1,0,
@@ -33,6 +36,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:SCCF_11,salinity_psu,surface,26.52,1,0,
 2026-12-12T05:00:00Z,erddap-gcoos:SCCF_11,salinity_psu,surface,26.52,1,0,
 2026-12-12T06:00:00Z,erddap-gcoos:SCCF_11,salinity_psu,surface,26.87,1,0,
+2026-12-12T07:00:00Z,erddap-gcoos:SCCF_11,salinity_psu,surface,27.34,1,0,
+2026-12-12T08:00:00Z,erddap-gcoos:SCCF_11,salinity_psu,surface,27.44,1,0,
 2026-12-12T00:00:00Z,erddap-gcoos:SCCF_11,water_temp_c,surface,22.77,1,0,
 2026-12-12T01:00:00Z,erddap-gcoos:SCCF_11,water_temp_c,surface,22.45,1,0,
 2026-12-12T02:00:00Z,erddap-gcoos:SCCF_11,water_temp_c,surface,22.33,1,0,
@@ -40,6 +45,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:SCCF_11,water_temp_c,surface,22.62,1,0,
 2026-12-12T05:00:00Z,erddap-gcoos:SCCF_11,water_temp_c,surface,22.49,1,0,
 2026-12-12T06:00:00Z,erddap-gcoos:SCCF_11,water_temp_c,surface,22.37,1,0,
+2026-12-12T07:00:00Z,erddap-gcoos:SCCF_11,water_temp_c,surface,22.47,1,0,
+2026-12-12T08:00:00Z,erddap-gcoos:SCCF_11,water_temp_c,surface,22.13,1,0,
 2026-12-12T00:00:00Z,erddap-gcoos:SCCF_1111,water_temp_c,surface,24.52,1,0,
 2026-12-12T01:00:00Z,erddap-gcoos:SCCF_1111,water_temp_c,surface,24.44,1,0,
 2026-12-12T02:00:00Z,erddap-gcoos:SCCF_1111,water_temp_c,surface,24.29,1,0,
@@ -47,6 +54,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:SCCF_1111,water_temp_c,surface,24.23,1,0,
 2026-12-12T05:00:00Z,erddap-gcoos:SCCF_1111,water_temp_c,surface,24.22,1,0,
 2026-12-12T06:00:00Z,erddap-gcoos:SCCF_1111,water_temp_c,surface,24.18,1,0,
+2026-12-12T07:00:00Z,erddap-gcoos:SCCF_1111,water_temp_c,surface,24.15,1,0,
+2026-12-12T08:00:00Z,erddap-gcoos:SCCF_1111,water_temp_c,surface,24.08,1,0,
 2026-12-12T00:00:00Z,erddap-gcoos:SCCF_13,salinity_psu,surface,24.67,1,0,
 2026-12-12T01:00:00Z,erddap-gcoos:SCCF_13,salinity_psu,surface,25.26,1,0,
 2026-12-12T02:00:00Z,erddap-gcoos:SCCF_13,salinity_psu,surface,25.95,1,0,
@@ -54,6 +63,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:SCCF_13,salinity_psu,surface,26.21,1,0,
 2026-12-12T05:00:00Z,erddap-gcoos:SCCF_13,salinity_psu,surface,27.03,1,0,
 2026-12-12T06:00:00Z,erddap-gcoos:SCCF_13,salinity_psu,surface,27.72,1,0,
+2026-12-12T07:00:00Z,erddap-gcoos:SCCF_13,salinity_psu,surface,28.5,1,0,
+2026-12-12T08:00:00Z,erddap-gcoos:SCCF_13,salinity_psu,surface,28.64,1,0,
 2026-12-12T00:00:00Z,erddap-gcoos:SCCF_13,water_temp_c,surface,23.94,1,0,
 2026-12-12T01:00:00Z,erddap-gcoos:SCCF_13,water_temp_c,surface,23.92,1,0,
 2026-12-12T02:00:00Z,erddap-gcoos:SCCF_13,water_temp_c,surface,23.83,1,0,
@@ -61,6 +72,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:SCCF_13,water_temp_c,surface,23.25,1,0,
 2026-12-12T05:00:00Z,erddap-gcoos:SCCF_13,water_temp_c,surface,23.39,1,0,
 2026-12-12T06:00:00Z,erddap-gcoos:SCCF_13,water_temp_c,surface,23.15,1,0,
+2026-12-12T07:00:00Z,erddap-gcoos:SCCF_13,water_temp_c,surface,23.11,1,0,
+2026-12-12T08:00:00Z,erddap-gcoos:SCCF_13,water_temp_c,surface,22.98,1,0,
 2026-12-12T00:00:00Z,erddap-gcoos:SCCF_18,salinity_psu,surface,0.38,1,0,
 2026-12-12T01:00:00Z,erddap-gcoos:SCCF_18,salinity_psu,surface,0.38,1,0,
 2026-12-12T02:00:00Z,erddap-gcoos:SCCF_18,salinity_psu,surface,0.38,1,0,
@@ -68,6 +81,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:SCCF_18,salinity_psu,surface,0.39,1,0,
 2026-12-12T05:00:00Z,erddap-gcoos:SCCF_18,salinity_psu,surface,0.39,1,0,
 2026-12-12T06:00:00Z,erddap-gcoos:SCCF_18,salinity_psu,surface,0.39,1,0,
+2026-12-12T07:00:00Z,erddap-gcoos:SCCF_18,salinity_psu,surface,0.39,1,0,
+2026-12-12T08:00:00Z,erddap-gcoos:SCCF_18,salinity_psu,surface,0.42,1,0,
 2026-12-12T00:00:00Z,erddap-gcoos:SCCF_18,water_temp_c,surface,26.17,1,0,
 2026-12-12T01:00:00Z,erddap-gcoos:SCCF_18,water_temp_c,surface,26.08,1,0,
 2026-12-12T02:00:00Z,erddap-gcoos:SCCF_18,water_temp_c,surface,25.8,1,0,
@@ -75,6 +90,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:SCCF_18,water_temp_c,surface,25.68,1,0,
 2026-12-12T05:00:00Z,erddap-gcoos:SCCF_18,water_temp_c,surface,25.55,1,0,
 2026-12-12T06:00:00Z,erddap-gcoos:SCCF_18,water_temp_c,surface,25.1,1,0,
+2026-12-12T07:00:00Z,erddap-gcoos:SCCF_18,water_temp_c,surface,24.44,1,0,
+2026-12-12T08:00:00Z,erddap-gcoos:SCCF_18,water_temp_c,surface,24.07,1,0,
 2026-12-12T00:00:00Z,erddap-gcoos:SCCF_53,salinity_psu,surface,1.83,1,0,
 2026-12-12T01:00:00Z,erddap-gcoos:SCCF_53,salinity_psu,surface,1.69,1,0,
 2026-12-12T02:00:00Z,erddap-gcoos:SCCF_53,salinity_psu,surface,1.85,1,0,
@@ -82,6 +99,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:SCCF_53,salinity_psu,surface,2.23,1,0,
 2026-12-12T05:00:00Z,erddap-gcoos:SCCF_53,salinity_psu,surface,2.49,1,0,
 2026-12-12T06:00:00Z,erddap-gcoos:SCCF_53,salinity_psu,surface,2.69,1,0,
+2026-12-12T07:00:00Z,erddap-gcoos:SCCF_53,salinity_psu,surface,3.19,1,0,
+2026-12-12T08:00:00Z,erddap-gcoos:SCCF_53,salinity_psu,surface,3.28,1,0,
 2026-12-12T00:00:00Z,erddap-gcoos:SCCF_53,water_temp_c,surface,24.28,1,0,
 2026-12-12T01:00:00Z,erddap-gcoos:SCCF_53,water_temp_c,surface,24.04,1,0,
 2026-12-12T02:00:00Z,erddap-gcoos:SCCF_53,water_temp_c,surface,24,1,0,
@@ -89,6 +108,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:SCCF_53,water_temp_c,surface,23.84,1,0,
 2026-12-12T05:00:00Z,erddap-gcoos:SCCF_53,water_temp_c,surface,23.52,1,0,
 2026-12-12T06:00:00Z,erddap-gcoos:SCCF_53,water_temp_c,surface,23.46,1,0,
+2026-12-12T07:00:00Z,erddap-gcoos:SCCF_53,water_temp_c,surface,22.78,1,0,
+2026-12-12T08:00:00Z,erddap-gcoos:SCCF_53,water_temp_c,surface,22.57,1,0,
 2026-12-12T00:00:00Z,erddap-gcoos:SCCF_56,salinity_psu,surface,29.39,1,0,
 2026-12-12T01:00:00Z,erddap-gcoos:SCCF_56,salinity_psu,surface,29.43,1,0,
 2026-12-12T02:00:00Z,erddap-gcoos:SCCF_56,salinity_psu,surface,29.2,1,0,
@@ -96,6 +117,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:SCCF_56,salinity_psu,surface,28.04,1,0,
 2026-12-12T05:00:00Z,erddap-gcoos:SCCF_56,salinity_psu,surface,27.8,1,0,
 2026-12-12T06:00:00Z,erddap-gcoos:SCCF_56,salinity_psu,surface,27.43,1,0,
+2026-12-12T07:00:00Z,erddap-gcoos:SCCF_56,salinity_psu,surface,28.08,1,0,
+2026-12-12T08:00:00Z,erddap-gcoos:SCCF_56,salinity_psu,surface,28.04,1,0,
 2026-12-12T00:00:00Z,erddap-gcoos:SCCF_56,water_temp_c,surface,22.13,1,0,
 2026-12-12T01:00:00Z,erddap-gcoos:SCCF_56,water_temp_c,surface,21.68,1,0,
 2026-12-12T02:00:00Z,erddap-gcoos:SCCF_56,water_temp_c,surface,21.7,1,0,
@@ -103,6 +126,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:SCCF_56,water_temp_c,surface,21.58,1,0,
 2026-12-12T05:00:00Z,erddap-gcoos:SCCF_56,water_temp_c,surface,21.53,1,0,
 2026-12-12T06:00:00Z,erddap-gcoos:SCCF_56,water_temp_c,surface,21.47,1,0,
+2026-12-12T07:00:00Z,erddap-gcoos:SCCF_56,water_temp_c,surface,20.98,1,0,
+2026-12-12T08:00:00Z,erddap-gcoos:SCCF_56,water_temp_c,surface,21,1,0,
 2026-12-12T00:00:00Z,erddap-gcoos:USF_COMPS_C10,salinity_psu,surface,36.56,2,,
 2026-12-12T01:00:00Z,erddap-gcoos:USF_COMPS_C10,salinity_psu,surface,36.57,2,,
 2026-12-12T02:00:00Z,erddap-gcoos:USF_COMPS_C10,salinity_psu,surface,36.565,2,,
@@ -110,7 +135,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:USF_COMPS_C10,salinity_psu,surface,36.575,2,,
 2026-12-12T05:00:00Z,erddap-gcoos:USF_COMPS_C10,salinity_psu,surface,36.6,2,,
 2026-12-12T06:00:00Z,erddap-gcoos:USF_COMPS_C10,salinity_psu,surface,36.605,2,,
-2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C10,salinity_psu,surface,36.6,1,,
+2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C10,salinity_psu,surface,36.575,2,,
+2026-12-12T08:00:00Z,erddap-gcoos:USF_COMPS_C10,salinity_psu,surface,36.58,2,,
+2026-12-12T09:00:00Z,erddap-gcoos:USF_COMPS_C10,salinity_psu,surface,36.56,1,,
 2026-12-12T00:00:00Z,erddap-gcoos:USF_COMPS_C10,water_temp_c,surface,22.62,2,,
 2026-12-12T01:00:00Z,erddap-gcoos:USF_COMPS_C10,water_temp_c,surface,22.61,2,,
 2026-12-12T02:00:00Z,erddap-gcoos:USF_COMPS_C10,water_temp_c,surface,22.62,2,,
@@ -118,7 +145,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:USF_COMPS_C10,water_temp_c,surface,22.61,2,,
 2026-12-12T05:00:00Z,erddap-gcoos:USF_COMPS_C10,water_temp_c,surface,22.58,2,,
 2026-12-12T06:00:00Z,erddap-gcoos:USF_COMPS_C10,water_temp_c,surface,22.57,2,,
-2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C10,water_temp_c,surface,22.58,1,,
+2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C10,water_temp_c,surface,22.56,2,,
+2026-12-12T08:00:00Z,erddap-gcoos:USF_COMPS_C10,water_temp_c,surface,22.55,2,,
+2026-12-12T09:00:00Z,erddap-gcoos:USF_COMPS_C10,water_temp_c,surface,22.53,1,,
 2026-12-12T00:00:00Z,erddap-gcoos:USF_COMPS_C12,salinity_psu,surface,36.55,2,,
 2026-12-12T01:00:00Z,erddap-gcoos:USF_COMPS_C12,salinity_psu,surface,36.515,2,,
 2026-12-12T02:00:00Z,erddap-gcoos:USF_COMPS_C12,salinity_psu,surface,36.515,2,,
@@ -126,7 +155,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:USF_COMPS_C12,salinity_psu,surface,36.55,2,,
 2026-12-12T05:00:00Z,erddap-gcoos:USF_COMPS_C12,salinity_psu,surface,36.54,2,,
 2026-12-12T06:00:00Z,erddap-gcoos:USF_COMPS_C12,salinity_psu,surface,36.54,2,,
-2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C12,salinity_psu,surface,36.51,1,,
+2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C12,salinity_psu,surface,36.53,2,,
+2026-12-12T08:00:00Z,erddap-gcoos:USF_COMPS_C12,salinity_psu,surface,36.51,2,,
+2026-12-12T09:00:00Z,erddap-gcoos:USF_COMPS_C12,salinity_psu,surface,36.49,1,,
 2026-12-12T00:00:00Z,erddap-gcoos:USF_COMPS_C12,water_temp_c,surface,21.98,2,,
 2026-12-12T01:00:00Z,erddap-gcoos:USF_COMPS_C12,water_temp_c,surface,21.98,2,,
 2026-12-12T02:00:00Z,erddap-gcoos:USF_COMPS_C12,water_temp_c,surface,21.98,2,,
@@ -134,14 +165,17 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:USF_COMPS_C12,water_temp_c,surface,21.89,2,,
 2026-12-12T05:00:00Z,erddap-gcoos:USF_COMPS_C12,water_temp_c,surface,21.85,2,,
 2026-12-12T06:00:00Z,erddap-gcoos:USF_COMPS_C12,water_temp_c,surface,21.8,2,,
-2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C12,water_temp_c,surface,21.84,1,,
+2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C12,water_temp_c,surface,21.87,2,,
+2026-12-12T08:00:00Z,erddap-gcoos:USF_COMPS_C12,water_temp_c,surface,21.98,2,,
+2026-12-12T09:00:00Z,erddap-gcoos:USF_COMPS_C12,water_temp_c,surface,22.05,1,,
 2026-12-12T00:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,bottom,36.14,2,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T01:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,bottom,36.14,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T02:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,bottom,36.12,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T03:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,bottom,36.08,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T05:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,bottom,36.14,2,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T06:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,bottom,36.13,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
-2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,bottom,36.14,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
+2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,bottom,36.14,2,30,erddap-secoora:c13-water-velocity-wfs-south-buo
+2026-12-12T08:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,bottom,36.13,2,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T00:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,surface,36.485,2,,
 2026-12-12T01:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,surface,36.51,1,,
 2026-12-12T02:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,surface,36.48,1,,
@@ -149,13 +183,17 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,surface,36.5,1,,
 2026-12-12T05:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,surface,36.465,2,,
 2026-12-12T06:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,surface,36.475,2,,
-2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,surface,36.46,1,,
+2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,surface,36.465,2,,
+2026-12-12T08:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,surface,36.505,2,,
+2026-12-12T09:00:00Z,erddap-gcoos:USF_COMPS_C13,salinity_psu,surface,36.51,1,,
 2026-12-12T00:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,bottom,24.4,2,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T01:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,bottom,24.38,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T02:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,bottom,24.35,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T03:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,bottom,24.4,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T05:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,bottom,24.81,2,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T06:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,bottom,24.81,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
+2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,bottom,24.79,1,30,erddap-secoora:c13-water-velocity-wfs-south-buo
+2026-12-12T08:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,bottom,24.77,2,30,erddap-secoora:c13-water-velocity-wfs-south-buo
 2026-12-12T00:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,surface,24.95,2,,
 2026-12-12T01:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,surface,24.91,1,,
 2026-12-12T02:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,surface,24.86,1,,
@@ -163,7 +201,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,surface,24.83,1,,
 2026-12-12T05:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,surface,24.79,2,,
 2026-12-12T06:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,surface,24.77,2,,
-2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,surface,24.79,1,,
+2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,surface,24.79,2,,
+2026-12-12T08:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,surface,24.73,2,,
+2026-12-12T09:00:00Z,erddap-gcoos:USF_COMPS_C13,water_temp_c,surface,24.73,1,,
 2026-12-12T00:00:00Z,erddap-gcoos:USF_COMPS_C22,salinity_psu,surface,36.45,2,,
 2026-12-12T01:00:00Z,erddap-gcoos:USF_COMPS_C22,salinity_psu,surface,36.47,2,,
 2026-12-12T02:00:00Z,erddap-gcoos:USF_COMPS_C22,salinity_psu,surface,36.47,2,,
@@ -171,7 +211,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:USF_COMPS_C22,salinity_psu,surface,36.46,2,,
 2026-12-12T05:00:00Z,erddap-gcoos:USF_COMPS_C22,salinity_psu,surface,36.49,2,,
 2026-12-12T06:00:00Z,erddap-gcoos:USF_COMPS_C22,salinity_psu,surface,36.435,2,,
-2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C22,salinity_psu,surface,36.45,1,,
+2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C22,salinity_psu,surface,36.45,2,,
+2026-12-12T08:00:00Z,erddap-gcoos:USF_COMPS_C22,salinity_psu,surface,36.475,2,,
+2026-12-12T09:00:00Z,erddap-gcoos:USF_COMPS_C22,salinity_psu,surface,36.45,1,,
 2026-12-12T00:00:00Z,erddap-gcoos:USF_COMPS_C22,water_temp_c,surface,26,2,,
 2026-12-12T01:00:00Z,erddap-gcoos:USF_COMPS_C22,water_temp_c,surface,25.98,2,,
 2026-12-12T02:00:00Z,erddap-gcoos:USF_COMPS_C22,water_temp_c,surface,25.98,2,,
@@ -179,7 +221,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-gcoos:USF_COMPS_C22,water_temp_c,surface,25.95,2,,
 2026-12-12T05:00:00Z,erddap-gcoos:USF_COMPS_C22,water_temp_c,surface,25.95,2,,
 2026-12-12T06:00:00Z,erddap-gcoos:USF_COMPS_C22,water_temp_c,surface,25.93,2,,
-2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C22,water_temp_c,surface,25.91,1,,
+2026-12-12T07:00:00Z,erddap-gcoos:USF_COMPS_C22,water_temp_c,surface,25.91,2,,
+2026-12-12T08:00:00Z,erddap-gcoos:USF_COMPS_C22,water_temp_c,surface,25.88,2,,
+2026-12-12T09:00:00Z,erddap-gcoos:USF_COMPS_C22,water_temp_c,surface,25.91,1,,
 2026-12-12T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,bottom,36.62,2,19,
 2026-12-12T01:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,bottom,36.64,2,19,
 2026-12-12T02:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,bottom,36.62,2,19,
@@ -187,7 +231,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,bottom,36.625,2,19,
 2026-12-12T05:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,bottom,36.56,1,19,
 2026-12-12T06:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,bottom,36.58,1,19,
-2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,bottom,36.6,1,19,
+2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,bottom,36.57,2,19,
+2026-12-12T08:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,bottom,36.55,2,19,
+2026-12-12T09:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,bottom,36.56,1,19,
 2026-12-12T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,mid,36.635,2,10,
 2026-12-12T01:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,mid,36.575,2,10,
 2026-12-12T02:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,mid,36.585,2,10,
@@ -195,7 +241,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,mid,36.565,2,10,
 2026-12-12T05:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,mid,36.56,1,10,
 2026-12-12T06:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,mid,36.52,1,10,
-2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,mid,36.53,1,10,
+2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,mid,36.535,2,10,
+2026-12-12T08:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,mid,36.555,2,10,
+2026-12-12T09:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,mid,36.57,1,10,
 2026-12-12T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,surface,36.655,2,1,
 2026-12-12T01:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,surface,36.635,2,1,
 2026-12-12T02:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,surface,36.62,2,1,
@@ -203,7 +251,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,surface,36.62,2,1,
 2026-12-12T05:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,surface,36.57,1,1,
 2026-12-12T06:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,surface,36.55,1,1,
-2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,surface,36.55,1,1,
+2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,surface,36.555,2,1,
+2026-12-12T08:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,surface,36.585,2,1,
+2026-12-12T09:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,salinity_psu,surface,36.58,1,1,
 2026-12-12T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,bottom,24.12,2,19,
 2026-12-12T01:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,bottom,24.1,2,19,
 2026-12-12T02:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,bottom,24.08,2,19,
@@ -211,7 +261,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,bottom,24.02,2,19,
 2026-12-12T05:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,bottom,24.01,1,19,
 2026-12-12T06:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,bottom,23.99,1,19,
-2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,bottom,23.97,1,19,
+2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,bottom,23.96,2,19,
+2026-12-12T08:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,bottom,23.94,2,19,
+2026-12-12T09:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,bottom,23.92,1,19,
 2026-12-12T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,mid,24.12,2,10,
 2026-12-12T01:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,mid,24.09,2,10,
 2026-12-12T02:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,mid,24.08,2,10,
@@ -219,7 +271,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,mid,24.02,2,10,
 2026-12-12T05:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,mid,24.02,1,10,
 2026-12-12T06:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,mid,23.97,1,10,
-2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,mid,23.96,1,10,
+2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,mid,23.95,2,10,
+2026-12-12T08:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,mid,23.93,2,10,
+2026-12-12T09:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,mid,23.91,1,10,
 2026-12-12T00:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,surface,24.09,2,1,
 2026-12-12T01:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,surface,24.07,2,1,
 2026-12-12T02:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,surface,24.04,2,1,
@@ -227,7 +281,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,surface,23.99,2,1,
 2026-12-12T05:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,surface,24.01,1,1,
 2026-12-12T06:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,surface,23.94,1,1,
-2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,surface,23.94,1,1,
+2026-12-12T07:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,surface,23.94,2,1,
+2026-12-12T08:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,surface,23.89,2,1,
+2026-12-12T09:00:00Z,erddap-secoora:c27-water-velocity-wfs-south-buo,water_temp_c,surface,23.9,1,1,
 2026-12-12T00:00:00Z,erddap-secoora:gov-nps-ever-bdvf1,salinity_psu,surface,0.669,1,0,
 2026-12-12T01:00:00Z,erddap-secoora:gov-nps-ever-bdvf1,salinity_psu,surface,0.68,1,0,
 2026-12-12T02:00:00Z,erddap-secoora:gov-nps-ever-bdvf1,salinity_psu,surface,0.696,1,0,
@@ -709,7 +765,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,ndbc:RKQF1,salinity_psu,surface,32.425,4,1.27,
 2026-12-12T05:00:00Z,ndbc:RKQF1,salinity_psu,surface,32.55,4,1.4,
 2026-12-12T06:00:00Z,ndbc:RKQF1,salinity_psu,surface,33.2,4,1.48,
-2026-12-12T07:00:00Z,ndbc:RKQF1,salinity_psu,surface,33.367,3,1.5,
+2026-12-12T07:00:00Z,ndbc:RKQF1,salinity_psu,surface,33.325,4,1.5,
+2026-12-12T08:00:00Z,ndbc:RKQF1,salinity_psu,surface,32.025,4,1.5,
+2026-12-12T09:00:00Z,ndbc:RKQF1,salinity_psu,surface,32.167,3,1.4,
 2026-12-12T00:00:00Z,ndbc:RKQF1,water_temp_c,surface,24.18,4,1.1,
 2026-12-12T01:00:00Z,ndbc:RKQF1,water_temp_c,surface,24.12,4,1.1,
 2026-12-12T02:00:00Z,ndbc:RKQF1,water_temp_c,surface,24.23,4,1.1,
@@ -717,7 +775,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,ndbc:RKQF1,water_temp_c,surface,23.5,4,1.27,
 2026-12-12T05:00:00Z,ndbc:RKQF1,water_temp_c,surface,23.15,4,1.4,
 2026-12-12T06:00:00Z,ndbc:RKQF1,water_temp_c,surface,23.1,4,1.48,
-2026-12-12T07:00:00Z,ndbc:RKQF1,water_temp_c,surface,23.03,3,1.5,
+2026-12-12T07:00:00Z,ndbc:RKQF1,water_temp_c,surface,23,4,1.5,
+2026-12-12T08:00:00Z,ndbc:RKQF1,water_temp_c,surface,22.48,4,1.5,
+2026-12-12T09:00:00Z,ndbc:RKQF1,water_temp_c,surface,22.6,3,1.4,
 2026-12-12T00:00:00Z,usgs:022908295,salinity_psu,surface,0.2,4,,
 2026-12-12T01:00:00Z,usgs:022908295,salinity_psu,surface,0.2,4,,
 2026-12-12T02:00:00Z,usgs:022908295,salinity_psu,surface,0.2,4,,
@@ -726,7 +786,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:022908295,salinity_psu,surface,0.2,4,,
 2026-12-12T06:00:00Z,usgs:022908295,salinity_psu,surface,0.2,4,,
 2026-12-12T07:00:00Z,usgs:022908295,salinity_psu,surface,0.2,4,,
-2026-12-12T08:00:00Z,usgs:022908295,salinity_psu,surface,0.2,1,,
+2026-12-12T08:00:00Z,usgs:022908295,salinity_psu,surface,0.2,4,,
+2026-12-12T09:00:00Z,usgs:022908295,salinity_psu,surface,0.2,1,,
 2026-12-12T00:00:00Z,usgs:022908295,water_temp_c,surface,22.75,4,,
 2026-12-12T01:00:00Z,usgs:022908295,water_temp_c,surface,22.48,4,,
 2026-12-12T02:00:00Z,usgs:022908295,water_temp_c,surface,22.25,4,,
@@ -735,7 +796,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:022908295,water_temp_c,surface,21.85,4,,
 2026-12-12T06:00:00Z,usgs:022908295,water_temp_c,surface,21.68,4,,
 2026-12-12T07:00:00Z,usgs:022908295,water_temp_c,surface,21.55,4,,
-2026-12-12T08:00:00Z,usgs:022908295,water_temp_c,surface,21.4,1,,
+2026-12-12T08:00:00Z,usgs:022908295,water_temp_c,surface,21.35,4,,
+2026-12-12T09:00:00Z,usgs:022908295,water_temp_c,surface,21.2,1,,
 2026-12-12T00:00:00Z,usgs:02290878,salinity_psu,mid,2,4,,
 2026-12-12T01:00:00Z,usgs:02290878,salinity_psu,mid,2,4,,
 2026-12-12T02:00:00Z,usgs:02290878,salinity_psu,mid,2,4,,
@@ -744,7 +806,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:02290878,salinity_psu,mid,2,4,,
 2026-12-12T06:00:00Z,usgs:02290878,salinity_psu,mid,2,4,,
 2026-12-12T07:00:00Z,usgs:02290878,salinity_psu,mid,2.075,4,,
-2026-12-12T08:00:00Z,usgs:02290878,salinity_psu,mid,2.1,1,,
+2026-12-12T08:00:00Z,usgs:02290878,salinity_psu,mid,2.075,4,,
+2026-12-12T09:00:00Z,usgs:02290878,salinity_psu,mid,2,1,,
 2026-12-12T00:00:00Z,usgs:02290878,water_temp_c,mid,24.48,4,,
 2026-12-12T01:00:00Z,usgs:02290878,water_temp_c,mid,24.12,4,,
 2026-12-12T02:00:00Z,usgs:02290878,water_temp_c,mid,23.9,4,,
@@ -753,7 +816,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:02290878,water_temp_c,mid,23.62,4,,
 2026-12-12T06:00:00Z,usgs:02290878,water_temp_c,mid,23.48,4,,
 2026-12-12T07:00:00Z,usgs:02290878,water_temp_c,mid,23.52,4,,
-2026-12-12T08:00:00Z,usgs:02290878,water_temp_c,mid,23.6,1,,
+2026-12-12T08:00:00Z,usgs:02290878,water_temp_c,mid,23.6,4,,
+2026-12-12T09:00:00Z,usgs:02290878,water_temp_c,mid,23.6,1,,
 2026-12-12T00:00:00Z,usgs:02290930,salinity_psu,surface,12,4,,
 2026-12-12T01:00:00Z,usgs:02290930,salinity_psu,surface,11,4,,
 2026-12-12T02:00:00Z,usgs:02290930,salinity_psu,surface,9.375,4,,
@@ -761,7 +825,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:02290930,salinity_psu,surface,8.625,4,,
 2026-12-12T05:00:00Z,usgs:02290930,salinity_psu,surface,8.3,4,,
 2026-12-12T06:00:00Z,usgs:02290930,salinity_psu,surface,9.2,4,,
-2026-12-12T07:00:00Z,usgs:02290930,salinity_psu,surface,11,1,,
+2026-12-12T07:00:00Z,usgs:02290930,salinity_psu,surface,14.25,4,,
+2026-12-12T08:00:00Z,usgs:02290930,salinity_psu,surface,19.5,4,,
+2026-12-12T09:00:00Z,usgs:02290930,salinity_psu,surface,21.5,2,,
 2026-12-12T00:00:00Z,usgs:02290930,water_temp_c,surface,24.9,4,,
 2026-12-12T01:00:00Z,usgs:02290930,water_temp_c,surface,24.7,4,,
 2026-12-12T02:00:00Z,usgs:02290930,water_temp_c,surface,23.93,4,,
@@ -769,7 +835,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:02290930,water_temp_c,surface,23.52,4,,
 2026-12-12T05:00:00Z,usgs:02290930,water_temp_c,surface,23.25,4,,
 2026-12-12T06:00:00Z,usgs:02290930,water_temp_c,surface,23.45,4,,
-2026-12-12T07:00:00Z,usgs:02290930,water_temp_c,surface,23.35,2,,
+2026-12-12T07:00:00Z,usgs:02290930,water_temp_c,surface,23.25,4,,
+2026-12-12T08:00:00Z,usgs:02290930,water_temp_c,surface,22.98,4,,
+2026-12-12T09:00:00Z,usgs:02290930,water_temp_c,surface,22.65,2,,
 2026-12-12T00:00:00Z,usgs:02297460,salinity_psu,bottom,0.215,4,,PSS-78 from conductance
 2026-12-12T01:00:00Z,usgs:02297460,salinity_psu,bottom,0.207,4,,PSS-78 from conductance
 2026-12-12T02:00:00Z,usgs:02297460,salinity_psu,bottom,0.2,3,,PSS-78 from conductance
@@ -790,6 +858,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:250802081035500,salinity_psu,surface,27.048,4,,PSS-78 from conductance
 2026-12-12T06:00:00Z,usgs:250802081035500,salinity_psu,surface,28.505,4,,PSS-78 from conductance
 2026-12-12T07:00:00Z,usgs:250802081035500,salinity_psu,surface,32.881,4,,PSS-78 from conductance
+2026-12-12T08:00:00Z,usgs:250802081035500,salinity_psu,surface,33.561,4,,PSS-78 from conductance
+2026-12-12T09:00:00Z,usgs:250802081035500,salinity_psu,surface,31.6,4,,PSS-78 from conductance
 2026-12-12T00:00:00Z,usgs:250802081035500,water_temp_c,surface,24.3,4,,
 2026-12-12T01:00:00Z,usgs:250802081035500,water_temp_c,surface,23.15,4,,
 2026-12-12T02:00:00Z,usgs:250802081035500,water_temp_c,surface,22.38,4,,
@@ -798,6 +868,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:250802081035500,water_temp_c,surface,21.42,4,,
 2026-12-12T06:00:00Z,usgs:250802081035500,water_temp_c,surface,21.97,4,,
 2026-12-12T07:00:00Z,usgs:250802081035500,water_temp_c,surface,23.55,4,,
+2026-12-12T08:00:00Z,usgs:250802081035500,water_temp_c,surface,23.7,4,,
+2026-12-12T09:00:00Z,usgs:250802081035500,water_temp_c,surface,22.82,4,,
 2026-12-12T00:00:00Z,usgs:251003080435500,salinity_psu,bottom,15.987,4,,PSS-78 from conductance
 2026-12-12T01:00:00Z,usgs:251003080435500,salinity_psu,bottom,15.653,4,,PSS-78 from conductance
 2026-12-12T02:00:00Z,usgs:251003080435500,salinity_psu,bottom,15.603,4,,PSS-78 from conductance
@@ -805,7 +877,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:251003080435500,salinity_psu,bottom,15.653,4,,PSS-78 from conductance
 2026-12-12T05:00:00Z,usgs:251003080435500,salinity_psu,bottom,15.686,4,,PSS-78 from conductance
 2026-12-12T06:00:00Z,usgs:251003080435500,salinity_psu,bottom,15.72,4,,PSS-78 from conductance
-2026-12-12T07:00:00Z,usgs:251003080435500,salinity_psu,bottom,15.692,3,,PSS-78 from conductance
+2026-12-12T07:00:00Z,usgs:251003080435500,salinity_psu,bottom,15.686,4,,PSS-78 from conductance
+2026-12-12T08:00:00Z,usgs:251003080435500,salinity_psu,bottom,15.686,4,,PSS-78 from conductance
+2026-12-12T09:00:00Z,usgs:251003080435500,salinity_psu,bottom,15.625,3,,PSS-78 from conductance
 2026-12-12T00:00:00Z,usgs:251003080435500,water_temp_c,bottom,23.62,4,,
 2026-12-12T01:00:00Z,usgs:251003080435500,water_temp_c,bottom,23.55,4,,
 2026-12-12T02:00:00Z,usgs:251003080435500,water_temp_c,bottom,23.38,4,,
@@ -813,7 +887,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:251003080435500,water_temp_c,bottom,22.93,4,,
 2026-12-12T05:00:00Z,usgs:251003080435500,water_temp_c,bottom,22.73,4,,
 2026-12-12T06:00:00Z,usgs:251003080435500,water_temp_c,bottom,22.48,4,,
-2026-12-12T07:00:00Z,usgs:251003080435500,water_temp_c,bottom,22.27,3,,
+2026-12-12T07:00:00Z,usgs:251003080435500,water_temp_c,bottom,22.25,4,,
+2026-12-12T08:00:00Z,usgs:251003080435500,water_temp_c,bottom,22,4,,
+2026-12-12T09:00:00Z,usgs:251003080435500,water_temp_c,bottom,21.83,3,,
 2026-12-12T00:00:00Z,usgs:251253080320100,salinity_psu,bottom,2.05,4,,
 2026-12-12T01:00:00Z,usgs:251253080320100,salinity_psu,bottom,2.1,4,,
 2026-12-12T02:00:00Z,usgs:251253080320100,salinity_psu,bottom,2.175,4,,
@@ -821,7 +897,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:251253080320100,salinity_psu,bottom,2.375,4,,
 2026-12-12T05:00:00Z,usgs:251253080320100,salinity_psu,bottom,2.5,4,,
 2026-12-12T06:00:00Z,usgs:251253080320100,salinity_psu,bottom,2.275,4,,
-2026-12-12T07:00:00Z,usgs:251253080320100,salinity_psu,bottom,2.15,2,,
+2026-12-12T07:00:00Z,usgs:251253080320100,salinity_psu,bottom,2.125,4,,
+2026-12-12T08:00:00Z,usgs:251253080320100,salinity_psu,bottom,2.225,4,,
+2026-12-12T09:00:00Z,usgs:251253080320100,salinity_psu,bottom,2.3,2,,
 2026-12-12T00:00:00Z,usgs:251253080320100,salinity_psu,surface,1.544,1,0,erddap-secoora:gov-nps-ever-tcvf1
 2026-12-12T01:00:00Z,usgs:251253080320100,salinity_psu,surface,1.522,1,0,erddap-secoora:gov-nps-ever-tcvf1
 2026-12-12T02:00:00Z,usgs:251253080320100,salinity_psu,surface,1.478,1,0,erddap-secoora:gov-nps-ever-tcvf1
@@ -835,7 +913,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:251253080320100,water_temp_c,bottom,21.85,4,,
 2026-12-12T05:00:00Z,usgs:251253080320100,water_temp_c,bottom,21.62,4,,
 2026-12-12T06:00:00Z,usgs:251253080320100,water_temp_c,bottom,21.5,4,,
-2026-12-12T07:00:00Z,usgs:251253080320100,water_temp_c,bottom,21.35,2,,
+2026-12-12T07:00:00Z,usgs:251253080320100,water_temp_c,bottom,21.3,4,,
+2026-12-12T08:00:00Z,usgs:251253080320100,water_temp_c,bottom,21.02,4,,
+2026-12-12T09:00:00Z,usgs:251253080320100,water_temp_c,bottom,20.8,2,,
 2026-12-12T00:00:00Z,usgs:251253080320100,water_temp_c,surface,22.75,1,0,erddap-secoora:gov-nps-ever-tcvf1
 2026-12-12T01:00:00Z,usgs:251253080320100,water_temp_c,surface,22.42,1,0,erddap-secoora:gov-nps-ever-tcvf1
 2026-12-12T02:00:00Z,usgs:251253080320100,water_temp_c,surface,22.14,1,0,erddap-secoora:gov-nps-ever-tcvf1
@@ -850,6 +930,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:254729080393601,salinity_psu,surface,0.272,4,,PSS-78 from conductance
 2026-12-12T06:00:00Z,usgs:254729080393601,salinity_psu,surface,0.272,4,,PSS-78 from conductance
 2026-12-12T07:00:00Z,usgs:254729080393601,salinity_psu,surface,0.272,4,,PSS-78 from conductance
+2026-12-12T08:00:00Z,usgs:254729080393601,salinity_psu,surface,0.272,4,,PSS-78 from conductance
+2026-12-12T09:00:00Z,usgs:254729080393601,salinity_psu,surface,0.272,4,,PSS-78 from conductance
 2026-12-12T00:00:00Z,usgs:254729080393601,water_temp_c,surface,21.65,4,,
 2026-12-12T01:00:00Z,usgs:254729080393601,water_temp_c,surface,21.38,4,,
 2026-12-12T02:00:00Z,usgs:254729080393601,water_temp_c,surface,21.18,4,,
@@ -858,6 +940,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:254729080393601,water_temp_c,surface,20.75,4,,
 2026-12-12T06:00:00Z,usgs:254729080393601,water_temp_c,surface,20.6,4,,
 2026-12-12T07:00:00Z,usgs:254729080393601,water_temp_c,surface,20.45,4,,
+2026-12-12T08:00:00Z,usgs:254729080393601,water_temp_c,surface,20.27,4,,
+2026-12-12T09:00:00Z,usgs:254729080393601,water_temp_c,surface,20.12,4,,
 2026-12-12T00:00:00Z,usgs:254760080395601,salinity_psu,surface,0.284,4,,PSS-78 from conductance
 2026-12-12T01:00:00Z,usgs:254760080395601,salinity_psu,surface,0.284,4,,PSS-78 from conductance
 2026-12-12T02:00:00Z,usgs:254760080395601,salinity_psu,surface,0.285,4,,PSS-78 from conductance
@@ -866,6 +950,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:254760080395601,salinity_psu,surface,0.285,4,,PSS-78 from conductance
 2026-12-12T06:00:00Z,usgs:254760080395601,salinity_psu,surface,0.284,4,,PSS-78 from conductance
 2026-12-12T07:00:00Z,usgs:254760080395601,salinity_psu,surface,0.284,4,,PSS-78 from conductance
+2026-12-12T08:00:00Z,usgs:254760080395601,salinity_psu,surface,0.284,4,,PSS-78 from conductance
+2026-12-12T09:00:00Z,usgs:254760080395601,salinity_psu,surface,0.284,4,,PSS-78 from conductance
 2026-12-12T00:00:00Z,usgs:254760080395601,water_temp_c,surface,21.6,4,,
 2026-12-12T01:00:00Z,usgs:254760080395601,water_temp_c,surface,21.15,4,,
 2026-12-12T02:00:00Z,usgs:254760080395601,water_temp_c,surface,20.95,4,,
@@ -874,6 +960,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:254760080395601,water_temp_c,surface,20.65,4,,
 2026-12-12T06:00:00Z,usgs:254760080395601,water_temp_c,surface,20.5,4,,
 2026-12-12T07:00:00Z,usgs:254760080395601,water_temp_c,surface,20.3,4,,
+2026-12-12T08:00:00Z,usgs:254760080395601,water_temp_c,surface,20.1,4,,
+2026-12-12T09:00:00Z,usgs:254760080395601,water_temp_c,surface,19.9,4,,
 2026-12-12T00:00:00Z,usgs:254923080384901,salinity_psu,surface,0.303,4,,PSS-78 from conductance
 2026-12-12T01:00:00Z,usgs:254923080384901,salinity_psu,surface,0.303,4,,PSS-78 from conductance
 2026-12-12T02:00:00Z,usgs:254923080384901,salinity_psu,surface,0.303,4,,PSS-78 from conductance
@@ -881,7 +969,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:254923080384901,salinity_psu,surface,0.303,4,,PSS-78 from conductance
 2026-12-12T05:00:00Z,usgs:254923080384901,salinity_psu,surface,0.305,4,,PSS-78 from conductance
 2026-12-12T06:00:00Z,usgs:254923080384901,salinity_psu,surface,0.305,4,,PSS-78 from conductance
-2026-12-12T07:00:00Z,usgs:254923080384901,salinity_psu,surface,0.306,3,,PSS-78 from conductance
+2026-12-12T07:00:00Z,usgs:254923080384901,salinity_psu,surface,0.306,4,,PSS-78 from conductance
+2026-12-12T08:00:00Z,usgs:254923080384901,salinity_psu,surface,0.306,4,,PSS-78 from conductance
+2026-12-12T09:00:00Z,usgs:254923080384901,salinity_psu,surface,0.307,3,,PSS-78 from conductance
 2026-12-12T00:00:00Z,usgs:254923080384901,water_temp_c,surface,21.35,4,,
 2026-12-12T01:00:00Z,usgs:254923080384901,water_temp_c,surface,21.07,4,,
 2026-12-12T02:00:00Z,usgs:254923080384901,water_temp_c,surface,20.85,4,,
@@ -889,7 +979,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:254923080384901,water_temp_c,surface,20.4,4,,
 2026-12-12T05:00:00Z,usgs:254923080384901,water_temp_c,surface,20.2,4,,
 2026-12-12T06:00:00Z,usgs:254923080384901,water_temp_c,surface,19.95,4,,
-2026-12-12T07:00:00Z,usgs:254923080384901,water_temp_c,surface,19.8,3,,
+2026-12-12T07:00:00Z,usgs:254923080384901,water_temp_c,surface,19.77,4,,
+2026-12-12T08:00:00Z,usgs:254923080384901,water_temp_c,surface,19.62,4,,
+2026-12-12T09:00:00Z,usgs:254923080384901,water_temp_c,surface,19.5,3,,
 2026-12-12T00:00:00Z,usgs:255138081321701,salinity_psu,bottom,32.293,4,,PSS-78 from conductance
 2026-12-12T01:00:00Z,usgs:255138081321701,salinity_psu,bottom,32.183,4,,PSS-78 from conductance
 2026-12-12T02:00:00Z,usgs:255138081321701,salinity_psu,bottom,32.055,4,,PSS-78 from conductance
@@ -898,7 +990,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:255138081321701,salinity_psu,bottom,33.137,4,,PSS-78 from conductance
 2026-12-12T06:00:00Z,usgs:255138081321701,salinity_psu,bottom,33.524,4,,PSS-78 from conductance
 2026-12-12T07:00:00Z,usgs:255138081321701,salinity_psu,bottom,33.542,4,,PSS-78 from conductance
-2026-12-12T08:00:00Z,usgs:255138081321701,salinity_psu,bottom,33.616,1,,PSS-78 from conductance
+2026-12-12T08:00:00Z,usgs:255138081321701,salinity_psu,bottom,33.542,4,,PSS-78 from conductance
+2026-12-12T09:00:00Z,usgs:255138081321701,salinity_psu,bottom,33.321,1,,PSS-78 from conductance
 2026-12-12T00:00:00Z,usgs:255138081321701,salinity_psu,surface,32,4,,
 2026-12-12T01:00:00Z,usgs:255138081321701,salinity_psu,surface,32,4,,
 2026-12-12T02:00:00Z,usgs:255138081321701,salinity_psu,surface,32,4,,
@@ -907,7 +1000,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:255138081321701,salinity_psu,surface,33,4,,
 2026-12-12T06:00:00Z,usgs:255138081321701,salinity_psu,surface,34,4,,
 2026-12-12T07:00:00Z,usgs:255138081321701,salinity_psu,surface,33.75,4,,
-2026-12-12T08:00:00Z,usgs:255138081321701,salinity_psu,surface,34,1,,
+2026-12-12T08:00:00Z,usgs:255138081321701,salinity_psu,surface,34,4,,
+2026-12-12T09:00:00Z,usgs:255138081321701,salinity_psu,surface,33,1,,
 2026-12-12T00:00:00Z,usgs:255138081321701,water_temp_c,bottom,23.92,4,,
 2026-12-12T01:00:00Z,usgs:255138081321701,water_temp_c,bottom,23.88,4,,
 2026-12-12T02:00:00Z,usgs:255138081321701,water_temp_c,bottom,23.82,4,,
@@ -916,7 +1010,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:255138081321701,water_temp_c,bottom,23.1,4,,
 2026-12-12T06:00:00Z,usgs:255138081321701,water_temp_c,bottom,22.93,4,,
 2026-12-12T07:00:00Z,usgs:255138081321701,water_temp_c,bottom,22.65,4,,
-2026-12-12T08:00:00Z,usgs:255138081321701,water_temp_c,bottom,22.9,1,,
+2026-12-12T08:00:00Z,usgs:255138081321701,water_temp_c,bottom,22.82,4,,
+2026-12-12T09:00:00Z,usgs:255138081321701,water_temp_c,bottom,22.5,1,,
 2026-12-12T00:00:00Z,usgs:255151080371501,salinity_psu,surface,0.3,4,,
 2026-12-12T01:00:00Z,usgs:255151080371501,salinity_psu,surface,0.3,4,,
 2026-12-12T02:00:00Z,usgs:255151080371501,salinity_psu,surface,0.3,4,,
@@ -924,7 +1019,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:255151080371501,salinity_psu,surface,0.3,4,,
 2026-12-12T05:00:00Z,usgs:255151080371501,salinity_psu,surface,0.3,4,,
 2026-12-12T06:00:00Z,usgs:255151080371501,salinity_psu,surface,0.3,4,,
-2026-12-12T07:00:00Z,usgs:255151080371501,salinity_psu,surface,0.3,2,,
+2026-12-12T07:00:00Z,usgs:255151080371501,salinity_psu,surface,0.3,4,,
+2026-12-12T08:00:00Z,usgs:255151080371501,salinity_psu,surface,0.3,4,,
+2026-12-12T09:00:00Z,usgs:255151080371501,salinity_psu,surface,0.3,2,,
 2026-12-12T00:00:00Z,usgs:255151080371501,water_temp_c,surface,24.68,4,,
 2026-12-12T01:00:00Z,usgs:255151080371501,water_temp_c,surface,24.55,4,,
 2026-12-12T02:00:00Z,usgs:255151080371501,water_temp_c,surface,24.42,4,,
@@ -932,7 +1029,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:255151080371501,water_temp_c,surface,24.23,4,,
 2026-12-12T05:00:00Z,usgs:255151080371501,water_temp_c,surface,24.12,4,,
 2026-12-12T06:00:00Z,usgs:255151080371501,water_temp_c,surface,24,4,,
-2026-12-12T07:00:00Z,usgs:255151080371501,water_temp_c,surface,23.9,2,,
+2026-12-12T07:00:00Z,usgs:255151080371501,water_temp_c,surface,23.88,4,,
+2026-12-12T08:00:00Z,usgs:255151080371501,water_temp_c,surface,23.75,4,,
+2026-12-12T09:00:00Z,usgs:255151080371501,water_temp_c,surface,23.65,2,,
 2026-12-12T00:00:00Z,usgs:255327081275900,salinity_psu,bottom,29.799,4,,PSS-78 from conductance
 2026-12-12T01:00:00Z,usgs:255327081275900,salinity_psu,bottom,29.238,4,,PSS-78 from conductance
 2026-12-12T02:00:00Z,usgs:255327081275900,salinity_psu,bottom,29.527,4,,PSS-78 from conductance
@@ -940,7 +1039,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:255327081275900,salinity_psu,bottom,29.78,4,,PSS-78 from conductance
 2026-12-12T05:00:00Z,usgs:255327081275900,salinity_psu,bottom,29.817,4,,PSS-78 from conductance
 2026-12-12T06:00:00Z,usgs:255327081275900,salinity_psu,bottom,29.69,4,,PSS-78 from conductance
-2026-12-12T07:00:00Z,usgs:255327081275900,salinity_psu,bottom,29.599,2,,PSS-78 from conductance
+2026-12-12T07:00:00Z,usgs:255327081275900,salinity_psu,bottom,29.726,4,,PSS-78 from conductance
+2026-12-12T08:00:00Z,usgs:255327081275900,salinity_psu,bottom,30.342,4,,PSS-78 from conductance
+2026-12-12T09:00:00Z,usgs:255327081275900,salinity_psu,bottom,30.651,2,,PSS-78 from conductance
 2026-12-12T00:00:00Z,usgs:255327081275900,water_temp_c,bottom,24.52,4,,
 2026-12-12T01:00:00Z,usgs:255327081275900,water_temp_c,bottom,23.75,4,,
 2026-12-12T02:00:00Z,usgs:255327081275900,water_temp_c,bottom,23.27,4,,
@@ -948,7 +1049,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:255327081275900,water_temp_c,bottom,23.02,4,,
 2026-12-12T05:00:00Z,usgs:255327081275900,water_temp_c,bottom,22.92,4,,
 2026-12-12T06:00:00Z,usgs:255327081275900,water_temp_c,bottom,22.7,4,,
-2026-12-12T07:00:00Z,usgs:255327081275900,water_temp_c,bottom,22.6,2,,
+2026-12-12T07:00:00Z,usgs:255327081275900,water_temp_c,bottom,22.62,4,,
+2026-12-12T08:00:00Z,usgs:255327081275900,water_temp_c,bottom,22.8,4,,
+2026-12-12T09:00:00Z,usgs:255327081275900,water_temp_c,bottom,22.8,2,,
 2026-12-12T00:00:00Z,usgs:255432081303900,salinity_psu,bottom,26.25,4,,
 2026-12-12T01:00:00Z,usgs:255432081303900,salinity_psu,bottom,23.75,4,,
 2026-12-12T02:00:00Z,usgs:255432081303900,salinity_psu,bottom,18.5,4,,
@@ -956,7 +1059,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:255432081303900,salinity_psu,bottom,15.25,4,,
 2026-12-12T05:00:00Z,usgs:255432081303900,salinity_psu,bottom,20,4,,
 2026-12-12T06:00:00Z,usgs:255432081303900,salinity_psu,bottom,25.5,4,,
-2026-12-12T07:00:00Z,usgs:255432081303900,salinity_psu,bottom,27,2,,
+2026-12-12T07:00:00Z,usgs:255432081303900,salinity_psu,bottom,27.5,4,,
+2026-12-12T08:00:00Z,usgs:255432081303900,salinity_psu,bottom,28.5,4,,
+2026-12-12T09:00:00Z,usgs:255432081303900,salinity_psu,bottom,29,2,,
 2026-12-12T00:00:00Z,usgs:255432081303900,water_temp_c,bottom,24.62,4,,
 2026-12-12T01:00:00Z,usgs:255432081303900,water_temp_c,bottom,24.55,4,,
 2026-12-12T02:00:00Z,usgs:255432081303900,water_temp_c,bottom,24.2,4,,
@@ -964,7 +1069,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:255432081303900,water_temp_c,bottom,23.7,4,,
 2026-12-12T05:00:00Z,usgs:255432081303900,water_temp_c,bottom,23.85,4,,
 2026-12-12T06:00:00Z,usgs:255432081303900,water_temp_c,bottom,23.6,4,,
-2026-12-12T07:00:00Z,usgs:255432081303900,water_temp_c,bottom,23.35,2,,
+2026-12-12T07:00:00Z,usgs:255432081303900,water_temp_c,bottom,23.23,4,,
+2026-12-12T08:00:00Z,usgs:255432081303900,water_temp_c,bottom,22.85,4,,
+2026-12-12T09:00:00Z,usgs:255432081303900,water_temp_c,bottom,22.8,2,,
 2026-12-12T00:00:00Z,usgs:255534081324000,salinity_psu,bottom,31.088,4,,PSS-78 from conductance
 2026-12-12T01:00:00Z,usgs:255534081324000,salinity_psu,bottom,31.069,4,,PSS-78 from conductance
 2026-12-12T02:00:00Z,usgs:255534081324000,salinity_psu,bottom,31.16,4,,PSS-78 from conductance
@@ -973,6 +1080,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:255534081324000,salinity_psu,bottom,31.051,4,,PSS-78 from conductance
 2026-12-12T06:00:00Z,usgs:255534081324000,salinity_psu,bottom,30.906,4,,PSS-78 from conductance
 2026-12-12T07:00:00Z,usgs:255534081324000,salinity_psu,bottom,30.742,4,,PSS-78 from conductance
+2026-12-12T08:00:00Z,usgs:255534081324000,salinity_psu,bottom,31.033,4,,PSS-78 from conductance
+2026-12-12T09:00:00Z,usgs:255534081324000,salinity_psu,bottom,30.997,4,,PSS-78 from conductance
 2026-12-12T00:00:00Z,usgs:255534081324000,water_temp_c,bottom,25.55,4,,
 2026-12-12T01:00:00Z,usgs:255534081324000,water_temp_c,bottom,25.55,4,,
 2026-12-12T02:00:00Z,usgs:255534081324000,water_temp_c,bottom,25.5,4,,
@@ -981,6 +1090,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:255534081324000,water_temp_c,bottom,25.3,4,,
 2026-12-12T06:00:00Z,usgs:255534081324000,water_temp_c,bottom,25.02,4,,
 2026-12-12T07:00:00Z,usgs:255534081324000,water_temp_c,bottom,24.07,4,,
+2026-12-12T08:00:00Z,usgs:255534081324000,water_temp_c,bottom,22.82,4,,
+2026-12-12T09:00:00Z,usgs:255534081324000,water_temp_c,bottom,22.7,4,,
 2026-12-12T00:00:00Z,usgs:255654081350200,salinity_psu,bottom,16.5,4,,
 2026-12-12T01:00:00Z,usgs:255654081350200,salinity_psu,bottom,15,4,,
 2026-12-12T02:00:00Z,usgs:255654081350200,salinity_psu,bottom,14,4,,
@@ -988,7 +1099,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:255654081350200,salinity_psu,bottom,15,4,,
 2026-12-12T05:00:00Z,usgs:255654081350200,salinity_psu,bottom,18,4,,
 2026-12-12T06:00:00Z,usgs:255654081350200,salinity_psu,bottom,22.75,4,,
-2026-12-12T07:00:00Z,usgs:255654081350200,salinity_psu,bottom,24,3,,
+2026-12-12T07:00:00Z,usgs:255654081350200,salinity_psu,bottom,24.25,4,,
+2026-12-12T08:00:00Z,usgs:255654081350200,salinity_psu,bottom,26,4,,
+2026-12-12T09:00:00Z,usgs:255654081350200,salinity_psu,bottom,26,3,,
 2026-12-12T00:00:00Z,usgs:255654081350200,water_temp_c,bottom,24.8,4,,
 2026-12-12T01:00:00Z,usgs:255654081350200,water_temp_c,bottom,24.4,4,,
 2026-12-12T02:00:00Z,usgs:255654081350200,water_temp_c,bottom,24.12,4,,
@@ -996,7 +1109,9 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T04:00:00Z,usgs:255654081350200,water_temp_c,bottom,24.15,4,,
 2026-12-12T05:00:00Z,usgs:255654081350200,water_temp_c,bottom,24.52,4,,
 2026-12-12T06:00:00Z,usgs:255654081350200,water_temp_c,bottom,24.68,4,,
-2026-12-12T07:00:00Z,usgs:255654081350200,water_temp_c,bottom,24.53,3,,
+2026-12-12T07:00:00Z,usgs:255654081350200,water_temp_c,bottom,24.5,4,,
+2026-12-12T08:00:00Z,usgs:255654081350200,water_temp_c,bottom,24.27,4,,
+2026-12-12T09:00:00Z,usgs:255654081350200,water_temp_c,bottom,24.2,3,,
 2026-12-12T00:00:00Z,usgs:255726081303700,salinity_psu,bottom,26.834,4,,PSS-78 from conductance
 2026-12-12T01:00:00Z,usgs:255726081303700,salinity_psu,bottom,26.959,4,,PSS-78 from conductance
 2026-12-12T02:00:00Z,usgs:255726081303700,salinity_psu,bottom,26.211,4,,PSS-78 from conductance
@@ -1005,6 +1120,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:255726081303700,salinity_psu,bottom,27.8,4,,PSS-78 from conductance
 2026-12-12T06:00:00Z,usgs:255726081303700,salinity_psu,bottom,27.781,4,,PSS-78 from conductance
 2026-12-12T07:00:00Z,usgs:255726081303700,salinity_psu,bottom,27.817,4,,PSS-78 from conductance
+2026-12-12T08:00:00Z,usgs:255726081303700,salinity_psu,bottom,28.086,4,,PSS-78 from conductance
+2026-12-12T09:00:00Z,usgs:255726081303700,salinity_psu,bottom,27.441,4,,PSS-78 from conductance
 2026-12-12T00:00:00Z,usgs:255726081303700,salinity_psu,surface,11.75,4,,
 2026-12-12T01:00:00Z,usgs:255726081303700,salinity_psu,surface,11,4,,
 2026-12-12T02:00:00Z,usgs:255726081303700,salinity_psu,surface,11,4,,
@@ -1013,6 +1130,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:255726081303700,salinity_psu,surface,10.525,4,,
 2026-12-12T06:00:00Z,usgs:255726081303700,salinity_psu,surface,9.2,4,,
 2026-12-12T07:00:00Z,usgs:255726081303700,salinity_psu,surface,9.975,4,,
+2026-12-12T08:00:00Z,usgs:255726081303700,salinity_psu,surface,8.525,4,,
+2026-12-12T09:00:00Z,usgs:255726081303700,salinity_psu,surface,8.5,4,,
 2026-12-12T00:00:00Z,usgs:255726081303700,water_temp_c,bottom,26.8,4,,
 2026-12-12T01:00:00Z,usgs:255726081303700,water_temp_c,bottom,26.82,4,,
 2026-12-12T02:00:00Z,usgs:255726081303700,water_temp_c,bottom,26.85,4,,
@@ -1021,6 +1140,8 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:255726081303700,water_temp_c,bottom,26.77,4,,
 2026-12-12T06:00:00Z,usgs:255726081303700,water_temp_c,bottom,26.7,4,,
 2026-12-12T07:00:00Z,usgs:255726081303700,water_temp_c,bottom,26.7,4,,
+2026-12-12T08:00:00Z,usgs:255726081303700,water_temp_c,bottom,26.7,4,,
+2026-12-12T09:00:00Z,usgs:255726081303700,water_temp_c,bottom,26.7,4,,
 2026-12-12T00:00:00Z,usgs:255726081303700,water_temp_c,surface,23.5,4,,
 2026-12-12T01:00:00Z,usgs:255726081303700,water_temp_c,surface,22.62,4,,
 2026-12-12T02:00:00Z,usgs:255726081303700,water_temp_c,surface,22.62,4,,
@@ -1029,3 +1150,5 @@ time_utc,station,variable,layer,value,n,depth_m,source
 2026-12-12T05:00:00Z,usgs:255726081303700,water_temp_c,surface,21.68,4,,
 2026-12-12T06:00:00Z,usgs:255726081303700,water_temp_c,surface,20.93,4,,
 2026-12-12T07:00:00Z,usgs:255726081303700,water_temp_c,surface,21.2,4,,
+2026-12-12T08:00:00Z,usgs:255726081303700,water_temp_c,surface,19.35,4,,
+2026-12-12T09:00:00Z,usgs:255726081303700,water_temp_c,surface,19.1,4,,
