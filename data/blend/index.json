@@ -6476,7 +6476,7 @@
   },
   "2026-12-12": {
    "asset": "swfl_blend_hourly_2026-12-12.bin.gz",
-   "bytes": 2490216,
+   "bytes": 2702237,
    "hours": {
     "00": {
      "blended": "2026-12-12T07:45:38Z",
@@ -6615,40 +6615,56 @@
      "v": 2
     },
     "17": {
-     "blended": "2026-12-12T21:17:48Z",
-     "goes_newest": "2026-12-12T16:00:00Z",
+     "blended": "2026-12-12T22:30:34Z",
+     "goes_newest": "2026-12-12T17:00:00Z",
      "n_sal": 54,
-     "n_temp": 61,
-     "sig": "1a4e8f6514e0",
+     "n_temp": 62,
+     "sig": "a528246b1dbe",
      "v": 2
     },
     "18": {
-     "blended": "2026-12-12T21:17:47Z",
-     "goes_newest": "2026-12-12T16:00:00Z",
+     "blended": "2026-12-12T22:30:33Z",
+     "goes_newest": "2026-12-12T18:00:00Z",
      "n_sal": 54,
      "n_temp": 61,
-     "sig": "c4242635a0dc",
+     "sig": "7c288191df4c",
      "v": 2
     },
     "19": {
-     "blended": "2026-12-12T21:17:46Z",
-     "goes_newest": "2026-12-12T16:00:00Z",
-     "n_sal": 52,
-     "n_temp": 59,
-     "sig": "0527963839ed",
+     "blended": "2026-12-12T22:30:32Z",
+     "goes_newest": "2026-12-12T18:00:00Z",
+     "n_sal": 54,
+     "n_temp": 61,
+     "sig": "bf46ca1cfcfc",
      "v": 2
     },
     "20": {
-     "blended": "2026-12-12T21:17:45Z",
-     "goes_newest": "2026-12-12T16:00:00Z",
+     "blended": "2026-12-12T22:30:31Z",
+     "goes_newest": "2026-12-12T18:00:00Z",
+     "n_sal": 52,
+     "n_temp": 59,
+     "sig": "aae5064ee51b",
+     "v": 2
+    },
+    "21": {
+     "blended": "2026-12-12T22:30:31Z",
+     "goes_newest": "2026-12-12T18:00:00Z",
      "n_sal": 13,
      "n_temp": 22,
-     "sig": "6eed4740f743",
+     "sig": "09ac6d697ea4",
+     "v": 2
+    },
+    "22": {
+     "blended": "2026-12-12T22:30:31Z",
+     "goes_newest": "2026-12-12T18:00:00Z",
+     "n_sal": 11,
+     "n_temp": 19,
+     "sig": "c5b1f087792e",
      "v": 2
     }
    },
    "release_tag": "blend-hourly-2026-12",
-   "updated": "2026-12-12T21:18:07Z",
+   "updated": "2026-12-12T22:30:46Z",
    "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2026-12/swfl_blend_hourly_2026-12-12.bin.gz"
   }
  },
