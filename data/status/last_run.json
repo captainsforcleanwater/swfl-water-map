@@ -1,77 +1,70 @@
 {
- "discovery": {
-  "errors": {},
-  "seconds": 28.8,
-  "stations": 96
- },
  "files_changed": {
   "data/sensors/2026/12/2026-12-12_coops.csv": {
-   "new": 51,
-   "rows": 336
+   "new": 33,
+   "rows": 369
   },
   "data/sensors/2026/12/2026-12-12_erddap-gcoos.csv": {
-   "new": 23,
-   "rows": 258
+   "new": 27,
+   "rows": 285
   },
   "data/sensors/2026/12/2026-12-12_erddap-secoora.csv": {
-   "new": 500,
-   "rows": 1573
+   "new": 208,
+   "rows": 1781
   },
   "data/sensors/2026/12/2026-12-12_ndbc.csv": {
    "new": 8,
-   "rows": 82
+   "rows": 90
   },
   "data/sensors/2026/12/2026-12-12_usgs.csv": {
-   "new": 348,
-   "rows": 2409
+   "new": 220,
+   "rows": 2629
   }
  },
- "finished": "2026-12-12T11:18:26Z",
+ "finished": "2026-12-12T12:22:46Z",
  "sensor_window": [
-  "2026-12-11T11:17:16Z",
-  "2026-12-12T11:17:16Z"
+  "2026-12-11T12:22:01Z",
+  "2026-12-12T12:22:01Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
    "readings": 717,
-   "seconds": 0.2,
+   "seconds": 0.4,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
-   "errors": {
-    "erddap-secoora:sanibel-dock": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/sanibel-dock.csv?time,z,sea_water_practical_salinity,sea_water_temperature&time%3E=2026-12-11T"
-   },
-   "readings": 3855,
-   "seconds": 68.0,
+   "errors": {},
+   "readings": 4135,
+   "seconds": 42.3,
    "stations_queried": 58,
-   "stations_reporting": 54
+   "stations_reporting": 55
   },
   "goes19": {
-   "added": 3,
+   "added": 2,
    "errors": {},
-   "missing_before_run": 3,
-   "seconds": 5.4,
+   "missing_before_run": 2,
+   "seconds": 4.3,
    "server_first": "2026-12-07T11:00:00Z",
-   "server_last": "2026-12-12T06:00:00Z",
+   "server_last": "2026-12-12T08:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
    "readings": 174,
-   "seconds": 0.6,
+   "seconds": 0.7,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5521,
-   "seconds": 1.0,
+   "readings": 5489,
+   "seconds": 1.4,
    "stations_queried": 19,
    "stations_reporting": 19
   }
  },
- "started": "2026-12-12T11:16:42Z",
- "total_readings": 10267
+ "started": "2026-12-12T12:21:57Z",
+ "total_readings": 10515
 }
