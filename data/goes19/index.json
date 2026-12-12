@@ -879,7 +879,7 @@
   },
   "2026-12-11": {
    "asset": "goes19_sst_hourly_2026-12-11.nc",
-   "bytes": 181253,
+   "bytes": 181527,
    "hours": [
     "00",
     "01",
@@ -903,12 +903,24 @@
     "19",
     "20",
     "21",
-    "22"
+    "22",
+    "23"
    ],
-   "n_hours": 23,
+   "n_hours": 24,
    "release_tag": "goes19-sst-hourly-2026-12",
-   "updated": "2026-12-12T03:37:12Z",
+   "updated": "2026-12-12T05:41:04Z",
    "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/goes19-sst-hourly-2026-12/goes19_sst_hourly_2026-12-11.nc"
+  },
+  "2026-12-12": {
+   "asset": "goes19_sst_hourly_2026-12-12.nc",
+   "bytes": 18848,
+   "hours": [
+    "00"
+   ],
+   "n_hours": 1,
+   "release_tag": "goes19-sst-hourly-2026-12",
+   "updated": "2026-12-12T05:41:05Z",
+   "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/goes19-sst-hourly-2026-12/goes19_sst_hourly_2026-12-12.nc"
   }
  },
  "grid": {

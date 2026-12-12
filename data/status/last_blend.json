@@ -11,72 +11,72 @@
    "provider": 0,
    "range": 0,
    "range_suspect": 0,
-   "spike": 22,
+   "spike": 21,
    "time": 0
   },
   "files_changed": {
-   "data/clean/2026/12/2026-12-12.csv": 290,
+   "data/clean/2026/12/2026-12-12.csv": 454,
    "data/clean/stations.csv": 79,
-   "data/qc/2026/12/2026-12-12_flags.csv": 1
+   "data/qc/2026/12/2026-12-12_flags.csv": 0
   },
-  "good": 88200,
+  "good": 89028,
   "holds": {
    "erddap-secoora:gov-nps-ever-hcef1": "Highway Creek: offset from neighbouring stations grew to about +4 C in November 2026, day and night alike, the largest in 18 months of record. Held while CFCW reviews docs/florida_bay_offsets.md."
   },
-  "hourly_values": 25850,
+  "hourly_values": 26014,
   "merge_checks": {
    "erddap-gcoos:USF_COMPS_C13 + erddap-secoora:42023-c13-wfs-south-buoy-50m-": {
     "agree": true,
     "salinity": {
-     "hours": 169,
+     "hours": 173,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 169,
+     "hours": 173,
      "median_abs_diff": 0.0
     }
    },
    "erddap-gcoos:USF_COMPS_C13 + erddap-secoora:c13-water-velocity-wfs-south-buo": {
     "agree": true,
     "salinity": {
-     "hours": 169,
+     "hours": 173,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 169,
+     "hours": 173,
      "median_abs_diff": 0.0
     }
    },
    "erddap-gcoos:USF_COMPS_C22 + erddap-secoora:42026-c22-loop-current-pressu": {
     "agree": true,
     "salinity": {
-     "hours": 171,
+     "hours": 174,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 171,
+     "hours": 174,
      "median_abs_diff": 0.0
     }
    },
    "erddap-secoora:42023-c13-wfs-south-buoy-50m- + erddap-secoora:c13-water-velocity-wfs-south-buo": {
     "agree": true,
     "salinity": {
-     "hours": 171,
+     "hours": 173,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 171,
+     "hours": 173,
      "median_abs_diff": 0.0
     }
    },
    "erddap-secoora:c27-water-velocity-wfs-south-buo + erddap-secoora:c27-wfs-south-buoy-inner-shelf-2": {
     "agree": true,
     "salinity": {
-     "hours": 172,
+     "hours": 174,
      "median_abs_diff": 0.0
     },
     "temp": {
-     "hours": 172,
+     "hours": 174,
      "median_abs_diff": 0.0
     }
    },
@@ -89,7 +89,7 @@
    }
   },
   "neighbor_flags": {},
-  "raw_readings": 81690,
+  "raw_readings": 82445,
   "salinity_from_conductance_replacing_whole_psu": [
    "usgs:250802081035500 (surface)",
    "usgs:251003080435500 (bottom)",
@@ -97,25 +97,25 @@
    "usgs:255534081324000 (bottom)",
    "usgs:255726081303700 (bottom)"
   ],
-  "seconds": 3.5,
+  "seconds": 5.0,
   "stale_stations": [
    "usgs:252654080220201",
    "usgs:252653080273001"
   ],
-  "suspect": 533
+  "suspect": 532
  },
  "errors": {},
- "finished": "2026-12-12T03:38:31Z",
+ "finished": "2026-12-12T05:42:27Z",
  "hours_blended": 7,
  "hours_considered": 121,
  "hours_to_blend": 7,
- "now": "2026-12-12T03:37:58Z",
+ "now": "2026-12-12T05:41:52Z",
  "out_of_time": false,
- "seconds": 32.8,
- "started": "2026-12-12T03:37:58Z",
+ "seconds": 35.3,
+ "started": "2026-12-12T05:41:52Z",
  "store": "release",
  "window": [
-  "2026-12-07T03:00:00Z",
-  "2026-12-12T03:00:00Z"
+  "2026-12-07T05:00:00Z",
+  "2026-12-12T05:00:00Z"
  ]
 }
