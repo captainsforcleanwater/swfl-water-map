@@ -6677,7 +6677,7 @@
   },
   "2026-12-13": {
    "asset": "swfl_blend_hourly_2026-12-13.bin.gz",
-   "bytes": 1945070,
+   "bytes": 2164972,
    "hours": {
     "00": {
      "blended": "2026-12-13T08:10:59Z",
@@ -6784,40 +6784,56 @@
      "v": 2
     },
     "13": {
-     "blended": "2026-12-13T17:20:10Z",
-     "goes_newest": "2026-12-13T12:00:00Z",
+     "blended": "2026-12-13T19:22:54Z",
+     "goes_newest": "2026-12-13T13:00:00Z",
      "n_sal": 54,
      "n_temp": 62,
-     "sig": "db2d79f4b532",
+     "sig": "d38bdb67feb0",
      "v": 2
     },
     "14": {
-     "blended": "2026-12-13T17:20:09Z",
-     "goes_newest": "2026-12-13T12:00:00Z",
+     "blended": "2026-12-13T19:22:53Z",
+     "goes_newest": "2026-12-13T14:00:00Z",
      "n_sal": 54,
      "n_temp": 62,
-     "sig": "0e24b5ffe56f",
+     "sig": "cf57413b2930",
      "v": 2
     },
     "15": {
-     "blended": "2026-12-13T17:20:09Z",
-     "goes_newest": "2026-12-13T12:00:00Z",
-     "n_sal": 52,
-     "n_temp": 60,
-     "sig": "3918a8ac0ea6",
+     "blended": "2026-12-13T19:22:52Z",
+     "goes_newest": "2026-12-13T14:00:00Z",
+     "n_sal": 54,
+     "n_temp": 62,
+     "sig": "319663eadc58",
      "v": 2
     },
     "16": {
-     "blended": "2026-12-13T17:20:08Z",
-     "goes_newest": "2026-12-13T12:00:00Z",
+     "blended": "2026-12-13T19:22:52Z",
+     "goes_newest": "2026-12-13T14:00:00Z",
+     "n_sal": 54,
+     "n_temp": 62,
+     "sig": "1c13a2a2e91c",
+     "v": 2
+    },
+    "17": {
+     "blended": "2026-12-13T19:22:51Z",
+     "goes_newest": "2026-12-13T14:00:00Z",
+     "n_sal": 52,
+     "n_temp": 60,
+     "sig": "e4807f71e550",
+     "v": 2
+    },
+    "18": {
+     "blended": "2026-12-13T19:22:50Z",
+     "goes_newest": "2026-12-13T14:00:00Z",
      "n_sal": 13,
      "n_temp": 23,
-     "sig": "a49f71f02fc2",
+     "sig": "b396da1aaf75",
      "v": 2
     }
    },
    "release_tag": "blend-hourly-2026-12",
-   "updated": "2026-12-13T17:20:22Z",
+   "updated": "2026-12-13T19:23:03Z",
    "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2026-12/swfl_blend_hourly_2026-12-13.bin.gz"
   }
  },
