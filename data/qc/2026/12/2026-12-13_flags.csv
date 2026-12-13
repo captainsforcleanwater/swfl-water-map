@@ -1,2 +1,8 @@
 time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
+2026-12-13T00:20:00Z,erddap-secoora:sanibel-dock,salinity_psu,surface,sea_water_practical_salinity,0,25.09,3,spike
+2026-12-13T00:30:00Z,erddap-secoora:sanibel-dock,salinity_psu,surface,sea_water_practical_salinity,0,23.98,3,spike
 2026-12-13T00:00:00Z,usgs:251003080435500,water_temp_c,bottom,BOTTOM,,22.7,3,neighbor
+2026-12-13T00:15:00Z,usgs:251003080435500,water_temp_c,bottom,BOTTOM,,22.7,3,neighbor
+2026-12-13T00:30:00Z,usgs:251003080435500,water_temp_c,bottom,BOTTOM,,22.6,3,neighbor
+2026-12-13T00:45:00Z,usgs:251003080435500,water_temp_c,bottom,BOTTOM,,22.6,3,neighbor
+2026-12-13T01:00:00Z,usgs:251003080435500,water_temp_c,bottom,BOTTOM,,22.6,3,neighbor
