@@ -39,7 +39,7 @@ Setting: `coastal` stations (tidal water) feed the temperature and salinity grid
 |---|---|---|---:|---:|---|---:|---|---|---|---|---|
 | [West Florida Central Buoy](https://erddap.gcoos.org/erddap/tabledap/USF_COMPS_C12.html) | USF COMPS | `erddap-gcoos:USF_COMPS_C12` | 27.4980 | -83.7360 | yes | 30.0 | surface | yes | yes | coastal | edge anchor outside area |
 | [Navy-2](https://erddap.gcoos.org/erddap/tabledap/USF_COMPS_C10.html) | USF COMPS | `erddap-gcoos:USF_COMPS_C10` | 27.1690 | -82.9260 | yes | 30.0 | surface | yes | yes | coastal | edge anchor outside area |
-| [Peace River At Harbour Heights Fl](https://waterdata.usgs.gov/monitoring-location/02297460/) | USGS | `usgs:02297460` | 26.9876 | -81.9943 | yes | 15.0 | surface, bottom | yes | conductance | coastal |  |
+| [Peace River At Harbour Heights Fl](https://waterdata.usgs.gov/monitoring-location/02297460/) | USGS | `usgs:02297460` | 26.9876 | -81.9943 | yes | 15.0 | bottom, surface | yes | conductance | coastal |  |
 | [SCCF 1111 - SCCF RECON Alva](https://erddap.gcoos.org/erddap/tabledap/SCCF_1111.html) | SCCF RECON | `erddap-gcoos:SCCF_1111` | 26.7200 | -81.6546 | yes | 60.0 | surface 0 m | yes | yes | inland | Caloosahatchee at Alva, upstream of the S-79 Franklin Lock: fresh river, not tidal |
 | [SCCF 18 - SCCF RECON Beautiful Island](https://erddap.gcoos.org/erddap/tabledap/SCCF_18.html) | SCCF RECON | `erddap-gcoos:SCCF_18` | 26.6955 | -81.8138 | yes | 60.0 | surface 0 m | yes | yes | coastal |  |
 | [SCCF 53 - SCCF RECON Fort Myers](https://erddap.gcoos.org/erddap/tabledap/SCCF_53.html) | SCCF RECON | `erddap-gcoos:SCCF_53` | 26.6493 | -81.8810 | yes | 60.0 | surface 0 m | yes | yes | coastal |  |
