@@ -1,74 +1,70 @@
 {
  "files_changed": {
-  "data/sensors/2026/12/2026-12-15_erddap-secoora.csv": {
-   "new": 74,
-   "rows": 3791
-  },
   "data/sensors/2026/12/2026-12-16_coops.csv": {
-   "new": 339,
-   "rows": 516
+   "new": 186,
+   "rows": 702
   },
   "data/sensors/2026/12/2026-12-16_erddap-gcoos.csv": {
-   "new": 278,
-   "rows": 412
+   "new": 146,
+   "rows": 558
   },
   "data/sensors/2026/12/2026-12-16_erddap-secoora.csv": {
-   "new": 2096,
-   "rows": 2548
+   "new": 946,
+   "rows": 3494
   },
   "data/sensors/2026/12/2026-12-16_ndbc.csv": {
-   "new": 88,
-   "rows": 130
+   "new": 56,
+   "rows": 186
   },
   "data/sensors/2026/12/2026-12-16_usgs.csv": {
-   "new": 2860,
-   "rows": 4211
+   "new": 1532,
+   "rows": 5743
   }
  },
- "finished": "2026-12-16T17:13:10Z",
+ "finished": "2026-12-16T23:27:12Z",
  "sensor_window": [
-  "2026-12-15T17:12:10Z",
-  "2026-12-16T17:12:10Z"
+  "2026-12-15T23:26:24Z",
+  "2026-12-16T23:26:24Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
-   "readings": 720,
-   "seconds": 0.3,
+   "readings": 717,
+   "seconds": 0.4,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 4132,
-   "seconds": 58.4,
+   "readings": 4104,
+   "seconds": 45.2,
    "stations_queried": 58,
    "stations_reporting": 55
   },
   "goes19": {
-   "added": 10,
+   "added": 6,
    "errors": {},
-   "missing_before_run": 10,
-   "seconds": 8.5,
-   "server_first": "2026-12-11T17:00:00Z",
-   "server_last": "2026-12-16T12:00:00Z",
+   "missing_before_run": 6,
+   "seconds": 9.3,
+   "server_first": "2026-12-12T17:00:00Z",
+   "server_last": "2026-12-16T18:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 176,
+   "readings": 190,
    "seconds": 0.6,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5966,
-   "seconds": 1.3,
+   "readings": 5873,
+   "seconds": 0.7,
    "stations_queried": 19,
    "stations_reporting": 19
   }
  },
- "started": "2026-12-16T17:12:01Z",
- "total_readings": 10994
+ "started": "2026-12-16T23:26:15Z",
+ "total_readings": 10884
 }
