@@ -1,79 +1,70 @@
 {
- "discovery": {
-  "errors": {},
-  "seconds": 24.2,
-  "stations": 96
- },
  "files_changed": {
-  "data/sensors/2026/12/2026-12-16_erddap-secoora.csv": {
-   "new": 74,
-   "rows": 3702
-  },
   "data/sensors/2026/12/2026-12-17_coops.csv": {
-   "new": 213,
-   "rows": 387
+   "new": 165,
+   "rows": 552
   },
   "data/sensors/2026/12/2026-12-17_erddap-gcoos.csv": {
-   "new": 187,
-   "rows": 314
+   "new": 135,
+   "rows": 449
   },
   "data/sensors/2026/12/2026-12-17_erddap-secoora.csv": {
-   "new": 1365,
-   "rows": 1777
+   "new": 947,
+   "rows": 2724
   },
   "data/sensors/2026/12/2026-12-17_ndbc.csv": {
-   "new": 56,
-   "rows": 98
+   "new": 24,
+   "rows": 122
   },
   "data/sensors/2026/12/2026-12-17_usgs.csv": {
-   "new": 1788,
-   "rows": 3111
+   "new": 1368,
+   "rows": 4479
   }
  },
- "finished": "2026-12-17T13:00:30Z",
+ "finished": "2026-12-17T18:26:40Z",
  "sensor_window": [
-  "2026-12-16T12:59:41Z",
-  "2026-12-17T12:59:41Z"
+  "2026-12-16T18:25:47Z",
+  "2026-12-17T18:25:47Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
    "readings": 717,
-   "seconds": 0.3,
+   "seconds": 0.6,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 4040,
-   "seconds": 46.5,
+   "readings": 4088,
+   "seconds": 50.5,
    "stations_queried": 58,
    "stations_reporting": 55
   },
   "goes19": {
-   "added": 8,
+   "added": 6,
    "errors": {},
-   "missing_before_run": 8,
-   "seconds": 14.0,
+   "missing_before_run": 6,
+   "seconds": 7.3,
    "server_first": "2026-12-12T17:00:00Z",
-   "server_last": "2026-12-17T08:00:00Z",
+   "server_last": "2026-12-17T14:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 186,
-   "seconds": 0.6,
+   "readings": 166,
+   "seconds": 0.7,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5883,
-   "seconds": 1.1,
+   "readings": 5865,
+   "seconds": 1.4,
    "stations_queried": 19,
    "stations_reporting": 19
   }
  },
- "started": "2026-12-17T12:59:03Z",
- "total_readings": 10826
+ "started": "2026-12-17T18:25:40Z",
+ "total_readings": 10836
 }
