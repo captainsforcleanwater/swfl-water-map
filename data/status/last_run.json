@@ -1,30 +1,50 @@
 {
  "files_changed": {
   "data/sensors/2026/12/2026-12-17_coops.csv": {
-   "new": 132,
-   "rows": 684
+   "new": 36,
+   "rows": 720
   },
   "data/sensors/2026/12/2026-12-17_erddap-gcoos.csv": {
-   "new": 125,
-   "rows": 574
+   "new": 46,
+   "rows": 620
   },
   "data/sensors/2026/12/2026-12-17_erddap-secoora.csv": {
-   "new": 620,
-   "rows": 3344
+   "new": 280,
+   "rows": 3624
   },
   "data/sensors/2026/12/2026-12-17_ndbc.csv": {
-   "new": 40,
-   "rows": 162
+   "new": 14,
+   "rows": 176
   },
   "data/sensors/2026/12/2026-12-17_usgs.csv": {
-   "new": 1108,
-   "rows": 5587
+   "new": 435,
+   "rows": 6022
+  },
+  "data/sensors/2026/12/2026-12-18_coops.csv": {
+   "new": 69,
+   "rows": 69
+  },
+  "data/sensors/2026/12/2026-12-18_erddap-gcoos.csv": {
+   "new": 27,
+   "rows": 27
+  },
+  "data/sensors/2026/12/2026-12-18_erddap-secoora.csv": {
+   "new": 176,
+   "rows": 176
+  },
+  "data/sensors/2026/12/2026-12-18_ndbc.csv": {
+   "new": 10,
+   "rows": 10
+  },
+  "data/sensors/2026/12/2026-12-18_usgs.csv": {
+   "new": 441,
+   "rows": 441
   }
  },
- "finished": "2026-12-17T22:49:37Z",
+ "finished": "2026-12-18T02:18:17Z",
  "sensor_window": [
-  "2026-12-16T22:48:46Z",
-  "2026-12-17T22:48:46Z"
+  "2026-12-17T02:17:29Z",
+  "2026-12-18T02:17:29Z"
  ],
  "sources": {
   "coops": {
@@ -36,35 +56,35 @@
   },
   "erddap": {
    "errors": {},
-   "readings": 4083,
-   "seconds": 47.7,
+   "readings": 3978,
+   "seconds": 45.4,
    "stations_queried": 58,
    "stations_reporting": 54
   },
   "goes19": {
-   "added": 4,
+   "added": 2,
    "errors": {},
-   "missing_before_run": 4,
-   "seconds": 7.4,
+   "missing_before_run": 2,
+   "seconds": 4.9,
    "server_first": "2026-12-13T17:00:00Z",
-   "server_last": "2026-12-17T18:00:00Z",
+   "server_last": "2026-12-17T20:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 170,
+   "readings": 166,
    "seconds": 0.7,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5765,
-   "seconds": 1.5,
+   "readings": 5773,
+   "seconds": 1.4,
    "stations_queried": 19,
    "stations_reporting": 18
   }
  },
- "started": "2026-12-17T22:48:39Z",
- "total_readings": 10738
+ "started": "2026-12-18T02:17:24Z",
+ "total_readings": 10637
 }
