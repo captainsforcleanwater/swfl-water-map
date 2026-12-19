@@ -7883,7 +7883,7 @@
   },
   "2026-12-19": {
    "asset": "swfl_blend_hourly_2026-12-19.bin.gz",
-   "bytes": 2026567,
+   "bytes": 2321954,
    "hours": {
     "00": {
      "blended": "2026-12-19T12:01:23Z",
@@ -8022,32 +8022,56 @@
      "v": 2
     },
     "17": {
-     "blended": "2026-12-19T20:17:09Z",
-     "goes_newest": "2026-12-19T16:00:00Z",
+     "blended": "2026-12-19T23:05:30Z",
+     "goes_newest": "2026-12-19T17:00:00Z",
      "n_sal": 53,
      "n_temp": 62,
-     "sig": "ef9ba50b7f1d",
+     "sig": "bc3451861fb6",
      "v": 2
     },
     "18": {
-     "blended": "2026-12-19T20:17:09Z",
-     "goes_newest": "2026-12-19T16:00:00Z",
-     "n_sal": 51,
-     "n_temp": 60,
-     "sig": "ea99db0cfa26",
+     "blended": "2026-12-19T23:05:29Z",
+     "goes_newest": "2026-12-19T18:00:00Z",
+     "n_sal": 53,
+     "n_temp": 62,
+     "sig": "3ab2f94159db",
      "v": 2
     },
     "19": {
-     "blended": "2026-12-19T20:17:08Z",
-     "goes_newest": "2026-12-19T16:00:00Z",
+     "blended": "2026-12-19T23:05:28Z",
+     "goes_newest": "2026-12-19T18:00:00Z",
+     "n_sal": 53,
+     "n_temp": 62,
+     "sig": "3c056ba11fc8",
+     "v": 2
+    },
+    "20": {
+     "blended": "2026-12-19T23:05:28Z",
+     "goes_newest": "2026-12-19T18:00:00Z",
+     "n_sal": 51,
+     "n_temp": 60,
+     "sig": "56258973f7c6",
+     "v": 2
+    },
+    "21": {
+     "blended": "2026-12-19T23:05:27Z",
+     "goes_newest": "2026-12-19T18:00:00Z",
+     "n_sal": 18,
+     "n_temp": 28,
+     "sig": "d29cd0decc86",
+     "v": 2
+    },
+    "22": {
+     "blended": "2026-12-19T23:05:27Z",
+     "goes_newest": "2026-12-19T18:00:00Z",
      "n_sal": 13,
      "n_temp": 23,
-     "sig": "bb81cee79ea9",
+     "sig": "6632c5a6933f",
      "v": 2
     }
    },
    "release_tag": "blend-hourly-2026-12",
-   "updated": "2026-12-19T20:17:24Z",
+   "updated": "2026-12-19T23:05:41Z",
    "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2026-12/swfl_blend_hourly_2026-12-19.bin.gz"
   }
  },
