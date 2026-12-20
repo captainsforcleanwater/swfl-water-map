@@ -1,70 +1,96 @@
 {
  "files_changed": {
   "data/sensors/2026/12/2026-12-19_coops.csv": {
-   "new": 84,
-   "rows": 690
+   "new": 30,
+   "rows": 720
   },
   "data/sensors/2026/12/2026-12-19_erddap-gcoos.csv": {
-   "new": 81,
-   "rows": 590
+   "new": 54,
+   "rows": 644
   },
   "data/sensors/2026/12/2026-12-19_erddap-secoora.csv": {
-   "new": 344,
-   "rows": 3426
+   "new": 172,
+   "rows": 3598
   },
   "data/sensors/2026/12/2026-12-19_ndbc.csv": {
-   "new": 24,
-   "rows": 178
+   "new": 14,
+   "rows": 192
   },
   "data/sensors/2026/12/2026-12-19_usgs.csv": {
-   "new": 612,
-   "rows": 5043
+   "new": 333,
+   "rows": 5376
+  },
+  "data/sensors/2026/12/2026-12-20_coops.csv": {
+   "new": 57,
+   "rows": 57
+  },
+  "data/sensors/2026/12/2026-12-20_erddap-gcoos.csv": {
+   "new": 27,
+   "rows": 27
+  },
+  "data/sensors/2026/12/2026-12-20_erddap-secoora.csv": {
+   "new": 31,
+   "rows": 31
+  },
+  "data/sensors/2026/12/2026-12-20_ndbc.csv": {
+   "new": 10,
+   "rows": 10
+  },
+  "data/sensors/2026/12/2026-12-20_usgs.csv": {
+   "new": 327,
+   "rows": 327
   }
  },
- "finished": "2026-12-19T23:05:16Z",
+ "finished": "2026-12-20T01:57:47Z",
  "sensor_window": [
-  "2026-12-18T23:04:27Z",
-  "2026-12-19T23:04:27Z"
+  "2026-12-19T01:54:59Z",
+  "2026-12-20T01:54:59Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
-   "readings": 717,
+   "readings": 720,
    "seconds": 0.3,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
-   "errors": {},
-   "readings": 4112,
-   "seconds": 46.4,
+   "errors": {
+    "erddap-secoora:gov-ndbc-lonf1": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/gov-ndbc-lonf1.csv?time,z,sea_surface_temperature&time%3E=2026-12-19T01%3A54%3A59Z&time%3C=202",
+    "erddap-secoora:gulf-star-marina": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/gulf-star-marina.csv?time,z,sea_water_practical_salinity,sea_water_temperature&time%3E=2026-12",
+    "erddap-secoora:key-largo-fl": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/key-largo-fl.csv?time,z,sea_water_practical_salinity,sea_water_temperature&time%3E=2026-12-19T",
+    "erddap-secoora:new-pass-bridge": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/new-pass-bridge.csv?time,z,sea_water_practical_salinity,sea_water_temperature&time%3E=2026-12-",
+    "erddap-secoora:sanibel-dock": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/sanibel-dock.csv?time,z,sea_water_practical_salinity,sea_water_temperature&time%3E=2026-12-19T"
+   },
+   "readings": 2798,
+   "seconds": 165.1,
    "stations_queried": 58,
-   "stations_reporting": 54
+   "stations_reporting": 50
   },
   "goes19": {
    "added": 2,
    "errors": {},
    "missing_before_run": 2,
-   "seconds": 4.1,
+   "seconds": 4.8,
    "server_first": "2026-12-15T17:00:00Z",
-   "server_last": "2026-12-19T18:00:00Z",
+   "server_last": "2026-12-19T20:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 184,
-   "seconds": 0.6,
+   "readings": 186,
+   "seconds": 0.7,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5211,
-   "seconds": 1.9,
+   "readings": 5255,
+   "seconds": 1.6,
    "stations_queried": 19,
    "stations_reporting": 16
   }
  },
- "started": "2026-12-19T23:04:23Z",
- "total_readings": 10224
+ "started": "2026-12-20T01:54:55Z",
+ "total_readings": 8959
 }
