@@ -1,90 +1,80 @@
 {
  "files_changed": {
-  "data/sensors/2026/12/2026-12-20_coops.csv": {
-   "new": 15,
-   "rows": 720
-  },
-  "data/sensors/2026/12/2026-12-20_erddap-gcoos.csv": {
-   "new": 54,
-   "rows": 624
-  },
   "data/sensors/2026/12/2026-12-20_erddap-secoora.csv": {
-   "new": 146,
-   "rows": 3665
-  },
-  "data/sensors/2026/12/2026-12-20_ndbc.csv": {
-   "new": 14,
-   "rows": 184
+   "new": 74,
+   "rows": 3739
   },
   "data/sensors/2026/12/2026-12-20_usgs.csv": {
-   "new": 181,
-   "rows": 5376
+   "new": 208,
+   "rows": 5584
   },
   "data/sensors/2026/12/2026-12-21_coops.csv": {
-   "new": 168,
-   "rows": 168
+   "new": 288,
+   "rows": 456
   },
   "data/sensors/2026/12/2026-12-21_erddap-gcoos.csv": {
-   "new": 108,
-   "rows": 108
+   "new": 270,
+   "rows": 378
   },
   "data/sensors/2026/12/2026-12-21_erddap-secoora.csv": {
-   "new": 452,
-   "rows": 452
+   "new": 1638,
+   "rows": 2090
   },
   "data/sensors/2026/12/2026-12-21_ndbc.csv": {
-   "new": 42,
-   "rows": 42
+   "new": 72,
+   "rows": 114
   },
   "data/sensors/2026/12/2026-12-21_usgs.csv": {
-   "new": 1163,
-   "rows": 1163
+   "new": 2456,
+   "rows": 3619
   }
  },
- "finished": "2026-12-21T05:36:53Z",
+ "finished": "2026-12-21T15:13:43Z",
  "sensor_window": [
-  "2026-12-20T05:36:03Z",
-  "2026-12-21T05:36:03Z"
+  "2026-12-20T15:12:11Z",
+  "2026-12-21T15:12:11Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
    "readings": 720,
-   "seconds": 0.3,
+   "seconds": 0.8,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
-   "errors": {},
-   "readings": 3769,
-   "seconds": 46.9,
+   "errors": {
+    "erddap-secoora:sanibel-dock": "HTTPSConnectionPool(host='erddap.secoora.org', port=443): Max retries exceeded with url: /erddap/tabledap/sanibel-dock.csv?time,z,sea_water_practical_salinity,sea_water_temperature&time%3E=2026-12-20T"
+   },
+   "readings": 3812,
+   "seconds": 88.6,
    "stations_queried": 58,
-   "stations_reporting": 54
+   "stations_reporting": 53
   },
   "goes19": {
-   "added": 6,
+   "added": 9,
    "errors": {},
-   "missing_before_run": 6,
-   "seconds": 9.0,
+   "missing_before_run": 9,
+   "seconds": 8.4,
    "server_first": "2026-12-16T17:00:00Z",
-   "server_last": "2026-12-21T00:00:00Z",
+   "server_last": "2026-12-21T09:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 188,
-   "seconds": 0.5,
+   "readings": 184,
+   "seconds": 0.7,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5251,
-   "seconds": 1.8,
+   "readings": 5787,
+   "seconds": 1.6,
    "stations_queried": 19,
-   "stations_reporting": 16
+   "stations_reporting": 18
   }
  },
- "started": "2026-12-21T05:35:54Z",
- "total_readings": 9928
+ "started": "2026-12-21T15:12:03Z",
+ "total_readings": 10503
 }
