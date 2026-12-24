@@ -2,193 +2,2045 @@ time_utc,station_uid,variable,value,depth_m,depth_tag,sensor,qc
 2026-12-24T00:00:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T08:00:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T08:15:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T08:30:00Z,usgs:022908295,salinity_psu,0.2,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:022908295,spec_cond_us_cm,371,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:022908295,spec_cond_us_cm,371,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:022908295,spec_cond_us_cm,371,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:022908295,spec_cond_us_cm,371,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:022908295,spec_cond_us_cm,371,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:022908295,spec_cond_us_cm,371,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:022908295,spec_cond_us_cm,371,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:022908295,spec_cond_us_cm,370,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:022908295,spec_cond_us_cm,370,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:022908295,spec_cond_us_cm,370,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:022908295,spec_cond_us_cm,369,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:022908295,spec_cond_us_cm,369,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:022908295,spec_cond_us_cm,370,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:022908295,spec_cond_us_cm,370,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:022908295,spec_cond_us_cm,370,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:022908295,spec_cond_us_cm,371,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:022908295,spec_cond_us_cm,371,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:022908295,spec_cond_us_cm,372,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:022908295,spec_cond_us_cm,372,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:022908295,spec_cond_us_cm,372,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:022908295,spec_cond_us_cm,373,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:022908295,spec_cond_us_cm,373,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:022908295,spec_cond_us_cm,373,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:022908295,spec_cond_us_cm,374,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:022908295,spec_cond_us_cm,374,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:022908295,spec_cond_us_cm,374,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:022908295,spec_cond_us_cm,374,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:022908295,spec_cond_us_cm,374,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:022908295,spec_cond_us_cm,375,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:022908295,spec_cond_us_cm,375,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:022908295,spec_cond_us_cm,375,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:022908295,spec_cond_us_cm,375,,surface,,Provisional
+2026-12-24T08:00:00Z,usgs:022908295,spec_cond_us_cm,375,,surface,,Provisional
+2026-12-24T08:15:00Z,usgs:022908295,spec_cond_us_cm,376,,surface,,Provisional
+2026-12-24T08:30:00Z,usgs:022908295,spec_cond_us_cm,377,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:022908295,water_temp_c,23.1,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:022908295,water_temp_c,23.1,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:022908295,water_temp_c,23.1,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:022908295,water_temp_c,23.1,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:022908295,water_temp_c,23.1,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:022908295,water_temp_c,23.2,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:022908295,water_temp_c,23.2,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:022908295,water_temp_c,23.2,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:022908295,water_temp_c,23.2,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:022908295,water_temp_c,23.3,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:022908295,water_temp_c,23.3,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:022908295,water_temp_c,23.3,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:022908295,water_temp_c,23.4,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:022908295,water_temp_c,23.4,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:022908295,water_temp_c,23.4,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:022908295,water_temp_c,23.4,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:022908295,water_temp_c,23.5,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:022908295,water_temp_c,23.5,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:022908295,water_temp_c,23.5,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T08:00:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T08:15:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
+2026-12-24T08:30:00Z,usgs:022908295,water_temp_c,23.6,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
 2026-12-24T00:15:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
 2026-12-24T00:30:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T00:45:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T01:00:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T01:15:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T01:30:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T01:45:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T02:00:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T02:15:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T02:30:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T02:45:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T03:00:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T03:15:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T03:30:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T03:45:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T04:00:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T04:15:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T04:30:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T04:45:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T05:00:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T05:15:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T05:30:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T05:45:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T06:00:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T06:15:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T06:30:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T06:45:00Z,usgs:02290878,salinity_psu,2.2,,mid,MIDDLE,Provisional
+2026-12-24T07:00:00Z,usgs:02290878,salinity_psu,3.1,,mid,MIDDLE,Provisional
+2026-12-24T07:15:00Z,usgs:02290878,salinity_psu,6,,mid,MIDDLE,Provisional
+2026-12-24T07:30:00Z,usgs:02290878,salinity_psu,7.9,,mid,MIDDLE,Provisional
+2026-12-24T07:45:00Z,usgs:02290878,salinity_psu,9.3,,mid,MIDDLE,Provisional
+2026-12-24T08:00:00Z,usgs:02290878,salinity_psu,10,,mid,MIDDLE,Provisional
+2026-12-24T08:15:00Z,usgs:02290878,salinity_psu,10,,mid,MIDDLE,Provisional
+2026-12-24T08:30:00Z,usgs:02290878,salinity_psu,10,,mid,MIDDLE,Provisional
 2026-12-24T00:00:00Z,usgs:02290878,spec_cond_us_cm,4200,,mid,MIDDLE,Provisional
 2026-12-24T00:15:00Z,usgs:02290878,spec_cond_us_cm,4200,,mid,MIDDLE,Provisional
 2026-12-24T00:30:00Z,usgs:02290878,spec_cond_us_cm,4200,,mid,MIDDLE,Provisional
+2026-12-24T00:45:00Z,usgs:02290878,spec_cond_us_cm,4190,,mid,MIDDLE,Provisional
+2026-12-24T01:00:00Z,usgs:02290878,spec_cond_us_cm,4200,,mid,MIDDLE,Provisional
+2026-12-24T01:15:00Z,usgs:02290878,spec_cond_us_cm,4200,,mid,MIDDLE,Provisional
+2026-12-24T01:30:00Z,usgs:02290878,spec_cond_us_cm,4200,,mid,MIDDLE,Provisional
+2026-12-24T01:45:00Z,usgs:02290878,spec_cond_us_cm,4210,,mid,MIDDLE,Provisional
+2026-12-24T02:00:00Z,usgs:02290878,spec_cond_us_cm,4210,,mid,MIDDLE,Provisional
+2026-12-24T02:15:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T02:30:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T02:45:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T03:00:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T03:15:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T03:30:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T03:45:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T04:00:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T04:15:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T04:30:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T04:45:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T05:00:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T05:15:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T05:30:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T05:45:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T06:00:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T06:15:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T06:30:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T06:45:00Z,usgs:02290878,spec_cond_us_cm,4220,,mid,MIDDLE,Provisional
+2026-12-24T07:00:00Z,usgs:02290878,spec_cond_us_cm,5670,,mid,MIDDLE,Provisional
+2026-12-24T07:15:00Z,usgs:02290878,spec_cond_us_cm,10600,,mid,MIDDLE,Provisional
+2026-12-24T07:30:00Z,usgs:02290878,spec_cond_us_cm,13700,,mid,MIDDLE,Provisional
+2026-12-24T07:45:00Z,usgs:02290878,spec_cond_us_cm,15900,,mid,MIDDLE,Provisional
+2026-12-24T08:00:00Z,usgs:02290878,spec_cond_us_cm,17300,,mid,MIDDLE,Provisional
+2026-12-24T08:15:00Z,usgs:02290878,spec_cond_us_cm,17800,,mid,MIDDLE,Provisional
+2026-12-24T08:30:00Z,usgs:02290878,spec_cond_us_cm,17500,,mid,MIDDLE,Provisional
 2026-12-24T00:00:00Z,usgs:02290878,water_temp_c,21.6,,mid,MIDDLE,Provisional
 2026-12-24T00:15:00Z,usgs:02290878,water_temp_c,21.6,,mid,MIDDLE,Provisional
 2026-12-24T00:30:00Z,usgs:02290878,water_temp_c,21.6,,mid,MIDDLE,Provisional
+2026-12-24T00:45:00Z,usgs:02290878,water_temp_c,21.6,,mid,MIDDLE,Provisional
+2026-12-24T01:00:00Z,usgs:02290878,water_temp_c,21.7,,mid,MIDDLE,Provisional
+2026-12-24T01:15:00Z,usgs:02290878,water_temp_c,21.7,,mid,MIDDLE,Provisional
+2026-12-24T01:30:00Z,usgs:02290878,water_temp_c,21.8,,mid,MIDDLE,Provisional
+2026-12-24T01:45:00Z,usgs:02290878,water_temp_c,21.8,,mid,MIDDLE,Provisional
+2026-12-24T02:00:00Z,usgs:02290878,water_temp_c,21.9,,mid,MIDDLE,Provisional
+2026-12-24T02:15:00Z,usgs:02290878,water_temp_c,22,,mid,MIDDLE,Provisional
+2026-12-24T02:30:00Z,usgs:02290878,water_temp_c,22,,mid,MIDDLE,Provisional
+2026-12-24T02:45:00Z,usgs:02290878,water_temp_c,22,,mid,MIDDLE,Provisional
+2026-12-24T03:00:00Z,usgs:02290878,water_temp_c,22,,mid,MIDDLE,Provisional
+2026-12-24T03:15:00Z,usgs:02290878,water_temp_c,22.1,,mid,MIDDLE,Provisional
+2026-12-24T03:30:00Z,usgs:02290878,water_temp_c,22.1,,mid,MIDDLE,Provisional
+2026-12-24T03:45:00Z,usgs:02290878,water_temp_c,22,,mid,MIDDLE,Provisional
+2026-12-24T04:00:00Z,usgs:02290878,water_temp_c,22,,mid,MIDDLE,Provisional
+2026-12-24T04:15:00Z,usgs:02290878,water_temp_c,22,,mid,MIDDLE,Provisional
+2026-12-24T04:30:00Z,usgs:02290878,water_temp_c,21.9,,mid,MIDDLE,Provisional
+2026-12-24T04:45:00Z,usgs:02290878,water_temp_c,21.8,,mid,MIDDLE,Provisional
+2026-12-24T05:00:00Z,usgs:02290878,water_temp_c,21.8,,mid,MIDDLE,Provisional
+2026-12-24T05:15:00Z,usgs:02290878,water_temp_c,21.8,,mid,MIDDLE,Provisional
+2026-12-24T05:30:00Z,usgs:02290878,water_temp_c,21.7,,mid,MIDDLE,Provisional
+2026-12-24T05:45:00Z,usgs:02290878,water_temp_c,21.7,,mid,MIDDLE,Provisional
+2026-12-24T06:00:00Z,usgs:02290878,water_temp_c,21.6,,mid,MIDDLE,Provisional
+2026-12-24T06:15:00Z,usgs:02290878,water_temp_c,21.6,,mid,MIDDLE,Provisional
+2026-12-24T06:30:00Z,usgs:02290878,water_temp_c,21.6,,mid,MIDDLE,Provisional
+2026-12-24T06:45:00Z,usgs:02290878,water_temp_c,21.6,,mid,MIDDLE,Provisional
+2026-12-24T07:00:00Z,usgs:02290878,water_temp_c,21.6,,mid,MIDDLE,Provisional
+2026-12-24T07:15:00Z,usgs:02290878,water_temp_c,21.7,,mid,MIDDLE,Provisional
+2026-12-24T07:30:00Z,usgs:02290878,water_temp_c,21.8,,mid,MIDDLE,Provisional
+2026-12-24T07:45:00Z,usgs:02290878,water_temp_c,21.9,,mid,MIDDLE,Provisional
+2026-12-24T08:00:00Z,usgs:02290878,water_temp_c,21.9,,mid,MIDDLE,Provisional
+2026-12-24T08:15:00Z,usgs:02290878,water_temp_c,21.9,,mid,MIDDLE,Provisional
+2026-12-24T08:30:00Z,usgs:02290878,water_temp_c,21.9,,mid,MIDDLE,Provisional
 2026-12-24T00:00:00Z,usgs:02290930,salinity_psu,20,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:02290930,salinity_psu,19,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:02290930,salinity_psu,18,,surface,,Provisional
 2026-12-24T00:45:00Z,usgs:02290930,salinity_psu,17,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:02290930,salinity_psu,17,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:02290930,salinity_psu,16,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:02290930,salinity_psu,16,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:02290930,salinity_psu,15,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:02290930,salinity_psu,15,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:02290930,salinity_psu,15,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:02290930,salinity_psu,15,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:02290930,salinity_psu,14,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:02290930,salinity_psu,15,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:02290930,salinity_psu,15,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:02290930,salinity_psu,15,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:02290930,salinity_psu,15,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:02290930,salinity_psu,16,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:02290930,salinity_psu,17,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:02290930,salinity_psu,18,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:02290930,salinity_psu,19,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:02290930,salinity_psu,20,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:02290930,salinity_psu,22,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:02290930,salinity_psu,23,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:02290930,salinity_psu,23,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:02290930,salinity_psu,23,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:02290930,salinity_psu,24,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:02290930,salinity_psu,24,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:02290930,salinity_psu,25,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:02290930,salinity_psu,25,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:02290930,salinity_psu,25,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:02290930,salinity_psu,25,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:02290930,salinity_psu,25,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:02290930,spec_cond_us_cm,32000,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:02290930,spec_cond_us_cm,30700,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:02290930,spec_cond_us_cm,29300,,surface,,Provisional
 2026-12-24T00:45:00Z,usgs:02290930,spec_cond_us_cm,28100,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:02290930,spec_cond_us_cm,27000,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:02290930,spec_cond_us_cm,26000,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:02290930,spec_cond_us_cm,25600,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:02290930,spec_cond_us_cm,25300,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:02290930,spec_cond_us_cm,24900,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:02290930,spec_cond_us_cm,24400,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:02290930,spec_cond_us_cm,24200,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:02290930,spec_cond_us_cm,23800,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:02290930,spec_cond_us_cm,24300,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:02290930,spec_cond_us_cm,24300,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:02290930,spec_cond_us_cm,24000,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:02290930,spec_cond_us_cm,25300,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:02290930,spec_cond_us_cm,26300,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:02290930,spec_cond_us_cm,27500,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:02290930,spec_cond_us_cm,29300,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:02290930,spec_cond_us_cm,31100,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:02290930,spec_cond_us_cm,32600,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:02290930,spec_cond_us_cm,34600,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:02290930,spec_cond_us_cm,35800,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:02290930,spec_cond_us_cm,36400,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:02290930,spec_cond_us_cm,36900,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:02290930,spec_cond_us_cm,37300,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:02290930,spec_cond_us_cm,38000,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:02290930,spec_cond_us_cm,38700,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:02290930,spec_cond_us_cm,39000,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:02290930,spec_cond_us_cm,39400,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:02290930,spec_cond_us_cm,39500,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:02290930,spec_cond_us_cm,39600,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:02290930,water_temp_c,22.9,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
 2026-12-24T00:45:00Z,usgs:02290930,water_temp_c,22.9,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:02290930,water_temp_c,22.9,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:02290930,water_temp_c,22.9,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:02290930,water_temp_c,22.9,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:02290930,water_temp_c,22.8,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:02290930,water_temp_c,22.7,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:02290930,water_temp_c,22.7,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:02290930,water_temp_c,22.6,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:02290930,water_temp_c,22.6,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:02290930,water_temp_c,22.6,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:02297460,spec_cond_us_cm,267,,bottom,BOTTOM,Provisional
 2026-12-24T00:15:00Z,usgs:02297460,spec_cond_us_cm,272,,bottom,BOTTOM,Provisional
 2026-12-24T00:30:00Z,usgs:02297460,spec_cond_us_cm,272,,bottom,BOTTOM,Provisional
 2026-12-24T00:45:00Z,usgs:02297460,spec_cond_us_cm,269,,bottom,BOTTOM,Provisional
 2026-12-24T01:00:00Z,usgs:02297460,spec_cond_us_cm,256,,bottom,BOTTOM,Provisional
+2026-12-24T01:15:00Z,usgs:02297460,spec_cond_us_cm,252,,bottom,BOTTOM,Provisional
+2026-12-24T01:30:00Z,usgs:02297460,spec_cond_us_cm,240,,bottom,BOTTOM,Provisional
+2026-12-24T01:45:00Z,usgs:02297460,spec_cond_us_cm,235,,bottom,BOTTOM,Provisional
+2026-12-24T02:00:00Z,usgs:02297460,spec_cond_us_cm,234,,bottom,BOTTOM,Provisional
+2026-12-24T02:15:00Z,usgs:02297460,spec_cond_us_cm,234,,bottom,BOTTOM,Provisional
+2026-12-24T02:30:00Z,usgs:02297460,spec_cond_us_cm,235,,bottom,BOTTOM,Provisional
+2026-12-24T02:45:00Z,usgs:02297460,spec_cond_us_cm,237,,bottom,BOTTOM,Provisional
+2026-12-24T03:00:00Z,usgs:02297460,spec_cond_us_cm,243,,bottom,BOTTOM,Provisional
+2026-12-24T03:15:00Z,usgs:02297460,spec_cond_us_cm,249,,bottom,BOTTOM,Provisional
+2026-12-24T03:30:00Z,usgs:02297460,spec_cond_us_cm,247,,bottom,BOTTOM,Provisional
+2026-12-24T03:45:00Z,usgs:02297460,spec_cond_us_cm,245,,bottom,BOTTOM,Provisional
+2026-12-24T04:00:00Z,usgs:02297460,spec_cond_us_cm,243,,bottom,BOTTOM,Provisional
+2026-12-24T04:15:00Z,usgs:02297460,spec_cond_us_cm,242,,bottom,BOTTOM,Provisional
+2026-12-24T04:30:00Z,usgs:02297460,spec_cond_us_cm,242,,bottom,BOTTOM,Provisional
+2026-12-24T04:45:00Z,usgs:02297460,spec_cond_us_cm,243,,bottom,BOTTOM,Provisional
+2026-12-24T05:00:00Z,usgs:02297460,spec_cond_us_cm,244,,bottom,BOTTOM,Provisional
+2026-12-24T05:15:00Z,usgs:02297460,spec_cond_us_cm,244,,bottom,BOTTOM,Provisional
+2026-12-24T05:30:00Z,usgs:02297460,spec_cond_us_cm,244,,bottom,BOTTOM,Provisional
+2026-12-24T05:45:00Z,usgs:02297460,spec_cond_us_cm,244,,bottom,BOTTOM,Provisional
+2026-12-24T06:00:00Z,usgs:02297460,spec_cond_us_cm,245,,bottom,BOTTOM,Provisional
+2026-12-24T06:15:00Z,usgs:02297460,spec_cond_us_cm,245,,bottom,BOTTOM,Provisional
+2026-12-24T06:30:00Z,usgs:02297460,spec_cond_us_cm,245,,bottom,BOTTOM,Provisional
+2026-12-24T06:45:00Z,usgs:02297460,spec_cond_us_cm,245,,bottom,BOTTOM,Provisional
+2026-12-24T07:00:00Z,usgs:02297460,spec_cond_us_cm,246,,bottom,BOTTOM,Provisional
+2026-12-24T07:15:00Z,usgs:02297460,spec_cond_us_cm,248,,bottom,BOTTOM,Provisional
+2026-12-24T07:30:00Z,usgs:02297460,spec_cond_us_cm,248,,bottom,BOTTOM,Provisional
+2026-12-24T07:45:00Z,usgs:02297460,spec_cond_us_cm,249,,bottom,BOTTOM,Provisional
+2026-12-24T08:00:00Z,usgs:02297460,spec_cond_us_cm,247,,bottom,BOTTOM,Provisional
 2026-12-24T00:00:00Z,usgs:02297460,spec_cond_us_cm,261,,surface,TOP,Provisional
 2026-12-24T00:15:00Z,usgs:02297460,spec_cond_us_cm,264,,surface,TOP,Provisional
 2026-12-24T00:30:00Z,usgs:02297460,spec_cond_us_cm,265,,surface,TOP,Provisional
 2026-12-24T00:45:00Z,usgs:02297460,spec_cond_us_cm,264,,surface,TOP,Provisional
 2026-12-24T01:00:00Z,usgs:02297460,spec_cond_us_cm,257,,surface,TOP,Provisional
+2026-12-24T01:15:00Z,usgs:02297460,spec_cond_us_cm,259,,surface,TOP,Provisional
+2026-12-24T01:30:00Z,usgs:02297460,spec_cond_us_cm,234,,surface,TOP,Provisional
+2026-12-24T01:45:00Z,usgs:02297460,spec_cond_us_cm,232,,surface,TOP,Provisional
+2026-12-24T02:00:00Z,usgs:02297460,spec_cond_us_cm,230,,surface,TOP,Provisional
+2026-12-24T02:15:00Z,usgs:02297460,spec_cond_us_cm,231,,surface,TOP,Provisional
+2026-12-24T02:30:00Z,usgs:02297460,spec_cond_us_cm,229,,surface,TOP,Provisional
+2026-12-24T02:45:00Z,usgs:02297460,spec_cond_us_cm,235,,surface,TOP,Provisional
+2026-12-24T03:00:00Z,usgs:02297460,spec_cond_us_cm,239,,surface,TOP,Provisional
+2026-12-24T03:15:00Z,usgs:02297460,spec_cond_us_cm,246,,surface,TOP,Provisional
+2026-12-24T03:30:00Z,usgs:02297460,spec_cond_us_cm,236,,surface,TOP,Provisional
+2026-12-24T03:45:00Z,usgs:02297460,spec_cond_us_cm,237,,surface,TOP,Provisional
+2026-12-24T04:00:00Z,usgs:02297460,spec_cond_us_cm,233,,surface,TOP,Provisional
+2026-12-24T04:15:00Z,usgs:02297460,spec_cond_us_cm,234,,surface,TOP,Provisional
+2026-12-24T04:30:00Z,usgs:02297460,spec_cond_us_cm,237,,surface,TOP,Provisional
+2026-12-24T04:45:00Z,usgs:02297460,spec_cond_us_cm,238,,surface,TOP,Provisional
+2026-12-24T05:00:00Z,usgs:02297460,spec_cond_us_cm,239,,surface,TOP,Provisional
+2026-12-24T05:15:00Z,usgs:02297460,spec_cond_us_cm,239,,surface,TOP,Provisional
+2026-12-24T05:30:00Z,usgs:02297460,spec_cond_us_cm,240,,surface,TOP,Provisional
+2026-12-24T05:45:00Z,usgs:02297460,spec_cond_us_cm,241,,surface,TOP,Provisional
+2026-12-24T06:00:00Z,usgs:02297460,spec_cond_us_cm,242,,surface,TOP,Provisional
+2026-12-24T06:15:00Z,usgs:02297460,spec_cond_us_cm,242,,surface,TOP,Provisional
+2026-12-24T06:30:00Z,usgs:02297460,spec_cond_us_cm,242,,surface,TOP,Provisional
+2026-12-24T06:45:00Z,usgs:02297460,spec_cond_us_cm,242,,surface,TOP,Provisional
+2026-12-24T07:00:00Z,usgs:02297460,spec_cond_us_cm,242,,surface,TOP,Provisional
+2026-12-24T07:15:00Z,usgs:02297460,spec_cond_us_cm,243,,surface,TOP,Provisional
+2026-12-24T07:30:00Z,usgs:02297460,spec_cond_us_cm,242,,surface,TOP,Provisional
+2026-12-24T07:45:00Z,usgs:02297460,spec_cond_us_cm,244,,surface,TOP,Provisional
+2026-12-24T08:00:00Z,usgs:02297460,spec_cond_us_cm,241,,surface,TOP,Provisional
 2026-12-24T00:00:00Z,usgs:02297460,water_temp_c,20.1,,bottom,BOTTOM,Provisional
 2026-12-24T00:15:00Z,usgs:02297460,water_temp_c,20.2,,bottom,BOTTOM,Provisional
 2026-12-24T00:30:00Z,usgs:02297460,water_temp_c,20.2,,bottom,BOTTOM,Provisional
 2026-12-24T00:45:00Z,usgs:02297460,water_temp_c,20.2,,bottom,BOTTOM,Provisional
 2026-12-24T01:00:00Z,usgs:02297460,water_temp_c,20,,bottom,BOTTOM,Provisional
+2026-12-24T01:15:00Z,usgs:02297460,water_temp_c,20.1,,bottom,BOTTOM,Provisional
+2026-12-24T01:30:00Z,usgs:02297460,water_temp_c,19.7,,bottom,BOTTOM,Provisional
+2026-12-24T01:45:00Z,usgs:02297460,water_temp_c,19.7,,bottom,BOTTOM,Provisional
+2026-12-24T02:00:00Z,usgs:02297460,water_temp_c,19.6,,bottom,BOTTOM,Provisional
+2026-12-24T02:15:00Z,usgs:02297460,water_temp_c,19.6,,bottom,BOTTOM,Provisional
+2026-12-24T02:30:00Z,usgs:02297460,water_temp_c,19.6,,bottom,BOTTOM,Provisional
+2026-12-24T02:45:00Z,usgs:02297460,water_temp_c,19.7,,bottom,BOTTOM,Provisional
+2026-12-24T03:00:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T03:15:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T03:30:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T03:45:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T04:00:00Z,usgs:02297460,water_temp_c,19.7,,bottom,BOTTOM,Provisional
+2026-12-24T04:15:00Z,usgs:02297460,water_temp_c,19.7,,bottom,BOTTOM,Provisional
+2026-12-24T04:30:00Z,usgs:02297460,water_temp_c,19.7,,bottom,BOTTOM,Provisional
+2026-12-24T04:45:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T05:00:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T05:15:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T05:30:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T05:45:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T06:00:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T06:15:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T06:30:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T06:45:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T07:00:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T07:15:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T07:30:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T07:45:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
+2026-12-24T08:00:00Z,usgs:02297460,water_temp_c,19.8,,bottom,BOTTOM,Provisional
 2026-12-24T00:00:00Z,usgs:02297460,water_temp_c,20.1,,surface,TOP,Provisional
 2026-12-24T00:15:00Z,usgs:02297460,water_temp_c,20.2,,surface,TOP,Provisional
 2026-12-24T00:30:00Z,usgs:02297460,water_temp_c,20.2,,surface,TOP,Provisional
 2026-12-24T00:45:00Z,usgs:02297460,water_temp_c,20.2,,surface,TOP,Provisional
 2026-12-24T01:00:00Z,usgs:02297460,water_temp_c,20.1,,surface,TOP,Provisional
+2026-12-24T01:15:00Z,usgs:02297460,water_temp_c,20.2,,surface,TOP,Provisional
+2026-12-24T01:30:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T01:45:00Z,usgs:02297460,water_temp_c,19.7,,surface,TOP,Provisional
+2026-12-24T02:00:00Z,usgs:02297460,water_temp_c,19.7,,surface,TOP,Provisional
+2026-12-24T02:15:00Z,usgs:02297460,water_temp_c,19.7,,surface,TOP,Provisional
+2026-12-24T02:30:00Z,usgs:02297460,water_temp_c,19.6,,surface,TOP,Provisional
+2026-12-24T02:45:00Z,usgs:02297460,water_temp_c,19.7,,surface,TOP,Provisional
+2026-12-24T03:00:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T03:15:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T03:30:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T03:45:00Z,usgs:02297460,water_temp_c,19.7,,surface,TOP,Provisional
+2026-12-24T04:00:00Z,usgs:02297460,water_temp_c,19.7,,surface,TOP,Provisional
+2026-12-24T04:15:00Z,usgs:02297460,water_temp_c,19.7,,surface,TOP,Provisional
+2026-12-24T04:30:00Z,usgs:02297460,water_temp_c,19.7,,surface,TOP,Provisional
+2026-12-24T04:45:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T05:00:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T05:15:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T05:30:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T05:45:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T06:00:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T06:15:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T06:30:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T06:45:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T07:00:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T07:15:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T07:30:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T07:45:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
+2026-12-24T08:00:00Z,usgs:02297460,water_temp_c,19.8,,surface,TOP,Provisional
 2026-12-24T00:00:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
 2026-12-24T00:15:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
 2026-12-24T00:30:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
 2026-12-24T00:45:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
 2026-12-24T01:00:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T01:15:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T01:30:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T01:45:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T02:00:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T02:15:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T02:30:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T02:45:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T03:00:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T03:15:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T03:30:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T03:45:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T04:00:00Z,usgs:251003080435500,salinity_psu,12,,bottom,BOTTOM,Provisional
+2026-12-24T04:15:00Z,usgs:251003080435500,salinity_psu,12,,bottom,BOTTOM,Provisional
+2026-12-24T04:30:00Z,usgs:251003080435500,salinity_psu,12,,bottom,BOTTOM,Provisional
+2026-12-24T04:45:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T05:00:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T05:15:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T05:30:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T05:45:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T06:00:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T06:15:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T06:30:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T06:45:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T07:00:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T07:15:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T07:30:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T07:45:00Z,usgs:251003080435500,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T08:00:00Z,usgs:251003080435500,salinity_psu,14,,bottom,BOTTOM,Provisional
 2026-12-24T00:00:00Z,usgs:251003080435500,spec_cond_us_cm,22300,,bottom,BOTTOM,Provisional
 2026-12-24T00:15:00Z,usgs:251003080435500,spec_cond_us_cm,22400,,bottom,BOTTOM,Provisional
 2026-12-24T00:30:00Z,usgs:251003080435500,spec_cond_us_cm,22400,,bottom,BOTTOM,Provisional
 2026-12-24T00:45:00Z,usgs:251003080435500,spec_cond_us_cm,22400,,bottom,BOTTOM,Provisional
 2026-12-24T01:00:00Z,usgs:251003080435500,spec_cond_us_cm,22200,,bottom,BOTTOM,Provisional
+2026-12-24T01:15:00Z,usgs:251003080435500,spec_cond_us_cm,22100,,bottom,BOTTOM,Provisional
+2026-12-24T01:30:00Z,usgs:251003080435500,spec_cond_us_cm,22100,,bottom,BOTTOM,Provisional
+2026-12-24T01:45:00Z,usgs:251003080435500,spec_cond_us_cm,22200,,bottom,BOTTOM,Provisional
+2026-12-24T02:00:00Z,usgs:251003080435500,spec_cond_us_cm,22100,,bottom,BOTTOM,Provisional
+2026-12-24T02:15:00Z,usgs:251003080435500,spec_cond_us_cm,21900,,bottom,BOTTOM,Provisional
+2026-12-24T02:30:00Z,usgs:251003080435500,spec_cond_us_cm,22000,,bottom,BOTTOM,Provisional
+2026-12-24T02:45:00Z,usgs:251003080435500,spec_cond_us_cm,21900,,bottom,BOTTOM,Provisional
+2026-12-24T03:00:00Z,usgs:251003080435500,spec_cond_us_cm,22000,,bottom,BOTTOM,Provisional
+2026-12-24T03:15:00Z,usgs:251003080435500,spec_cond_us_cm,21700,,bottom,BOTTOM,Provisional
+2026-12-24T03:30:00Z,usgs:251003080435500,spec_cond_us_cm,21700,,bottom,BOTTOM,Provisional
+2026-12-24T03:45:00Z,usgs:251003080435500,spec_cond_us_cm,21200,,bottom,BOTTOM,Provisional
+2026-12-24T04:00:00Z,usgs:251003080435500,spec_cond_us_cm,20400,,bottom,BOTTOM,Provisional
+2026-12-24T04:15:00Z,usgs:251003080435500,spec_cond_us_cm,20400,,bottom,BOTTOM,Provisional
+2026-12-24T04:30:00Z,usgs:251003080435500,spec_cond_us_cm,20800,,bottom,BOTTOM,Provisional
+2026-12-24T04:45:00Z,usgs:251003080435500,spec_cond_us_cm,21000,,bottom,BOTTOM,Provisional
+2026-12-24T05:00:00Z,usgs:251003080435500,spec_cond_us_cm,21000,,bottom,BOTTOM,Provisional
+2026-12-24T05:15:00Z,usgs:251003080435500,spec_cond_us_cm,21200,,bottom,BOTTOM,Provisional
+2026-12-24T05:30:00Z,usgs:251003080435500,spec_cond_us_cm,21200,,bottom,BOTTOM,Provisional
+2026-12-24T05:45:00Z,usgs:251003080435500,spec_cond_us_cm,21200,,bottom,BOTTOM,Provisional
+2026-12-24T06:00:00Z,usgs:251003080435500,spec_cond_us_cm,21000,,bottom,BOTTOM,Provisional
+2026-12-24T06:15:00Z,usgs:251003080435500,spec_cond_us_cm,21400,,bottom,BOTTOM,Provisional
+2026-12-24T06:30:00Z,usgs:251003080435500,spec_cond_us_cm,21100,,bottom,BOTTOM,Provisional
+2026-12-24T06:45:00Z,usgs:251003080435500,spec_cond_us_cm,21500,,bottom,BOTTOM,Provisional
+2026-12-24T07:00:00Z,usgs:251003080435500,spec_cond_us_cm,21900,,bottom,BOTTOM,Provisional
+2026-12-24T07:15:00Z,usgs:251003080435500,spec_cond_us_cm,21900,,bottom,BOTTOM,Provisional
+2026-12-24T07:30:00Z,usgs:251003080435500,spec_cond_us_cm,22100,,bottom,BOTTOM,Provisional
+2026-12-24T07:45:00Z,usgs:251003080435500,spec_cond_us_cm,22300,,bottom,BOTTOM,Provisional
+2026-12-24T08:00:00Z,usgs:251003080435500,spec_cond_us_cm,22400,,bottom,BOTTOM,Provisional
 2026-12-24T00:00:00Z,usgs:251003080435500,water_temp_c,24.5,,bottom,BOTTOM,Provisional
 2026-12-24T00:15:00Z,usgs:251003080435500,water_temp_c,24.5,,bottom,BOTTOM,Provisional
 2026-12-24T00:30:00Z,usgs:251003080435500,water_temp_c,24.5,,bottom,BOTTOM,Provisional
 2026-12-24T00:45:00Z,usgs:251003080435500,water_temp_c,24.7,,bottom,BOTTOM,Provisional
 2026-12-24T01:00:00Z,usgs:251003080435500,water_temp_c,25.1,,bottom,BOTTOM,Provisional
+2026-12-24T01:15:00Z,usgs:251003080435500,water_temp_c,25.2,,bottom,BOTTOM,Provisional
+2026-12-24T01:30:00Z,usgs:251003080435500,water_temp_c,25.3,,bottom,BOTTOM,Provisional
+2026-12-24T01:45:00Z,usgs:251003080435500,water_temp_c,25.3,,bottom,BOTTOM,Provisional
+2026-12-24T02:00:00Z,usgs:251003080435500,water_temp_c,25.3,,bottom,BOTTOM,Provisional
+2026-12-24T02:15:00Z,usgs:251003080435500,water_temp_c,25.3,,bottom,BOTTOM,Provisional
+2026-12-24T02:30:00Z,usgs:251003080435500,water_temp_c,25.3,,bottom,BOTTOM,Provisional
+2026-12-24T02:45:00Z,usgs:251003080435500,water_temp_c,25.3,,bottom,BOTTOM,Provisional
+2026-12-24T03:00:00Z,usgs:251003080435500,water_temp_c,25.2,,bottom,BOTTOM,Provisional
+2026-12-24T03:15:00Z,usgs:251003080435500,water_temp_c,25.2,,bottom,BOTTOM,Provisional
+2026-12-24T03:30:00Z,usgs:251003080435500,water_temp_c,25.1,,bottom,BOTTOM,Provisional
+2026-12-24T03:45:00Z,usgs:251003080435500,water_temp_c,25.1,,bottom,BOTTOM,Provisional
+2026-12-24T04:00:00Z,usgs:251003080435500,water_temp_c,25.1,,bottom,BOTTOM,Provisional
+2026-12-24T04:15:00Z,usgs:251003080435500,water_temp_c,25,,bottom,BOTTOM,Provisional
+2026-12-24T04:30:00Z,usgs:251003080435500,water_temp_c,25,,bottom,BOTTOM,Provisional
+2026-12-24T04:45:00Z,usgs:251003080435500,water_temp_c,25,,bottom,BOTTOM,Provisional
+2026-12-24T05:00:00Z,usgs:251003080435500,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T05:15:00Z,usgs:251003080435500,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T05:30:00Z,usgs:251003080435500,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T05:45:00Z,usgs:251003080435500,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T06:00:00Z,usgs:251003080435500,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T06:15:00Z,usgs:251003080435500,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T06:30:00Z,usgs:251003080435500,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T06:45:00Z,usgs:251003080435500,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T07:00:00Z,usgs:251003080435500,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T07:15:00Z,usgs:251003080435500,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T07:30:00Z,usgs:251003080435500,water_temp_c,24.8,,bottom,BOTTOM,Provisional
+2026-12-24T07:45:00Z,usgs:251003080435500,water_temp_c,24.8,,bottom,BOTTOM,Provisional
+2026-12-24T08:00:00Z,usgs:251003080435500,water_temp_c,24.8,,bottom,BOTTOM,Provisional
 2026-12-24T00:00:00Z,usgs:251253080320100,salinity_psu,7.1,,bottom,BOTTOM,Provisional
 2026-12-24T00:15:00Z,usgs:251253080320100,salinity_psu,7.4,,bottom,BOTTOM,Provisional
 2026-12-24T00:30:00Z,usgs:251253080320100,salinity_psu,7.5,,bottom,BOTTOM,Provisional
 2026-12-24T00:45:00Z,usgs:251253080320100,salinity_psu,7.1,,bottom,BOTTOM,Provisional
+2026-12-24T01:00:00Z,usgs:251253080320100,salinity_psu,6.8,,bottom,BOTTOM,Provisional
+2026-12-24T01:15:00Z,usgs:251253080320100,salinity_psu,6.9,,bottom,BOTTOM,Provisional
+2026-12-24T01:30:00Z,usgs:251253080320100,salinity_psu,10,,bottom,BOTTOM,Provisional
+2026-12-24T01:45:00Z,usgs:251253080320100,salinity_psu,10,,bottom,BOTTOM,Provisional
+2026-12-24T02:00:00Z,usgs:251253080320100,salinity_psu,11,,bottom,BOTTOM,Provisional
+2026-12-24T02:15:00Z,usgs:251253080320100,salinity_psu,11,,bottom,BOTTOM,Provisional
+2026-12-24T02:30:00Z,usgs:251253080320100,salinity_psu,12,,bottom,BOTTOM,Provisional
+2026-12-24T02:45:00Z,usgs:251253080320100,salinity_psu,12,,bottom,BOTTOM,Provisional
+2026-12-24T03:00:00Z,usgs:251253080320100,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T03:15:00Z,usgs:251253080320100,salinity_psu,13,,bottom,BOTTOM,Provisional
+2026-12-24T03:30:00Z,usgs:251253080320100,salinity_psu,11,,bottom,BOTTOM,Provisional
+2026-12-24T03:45:00Z,usgs:251253080320100,salinity_psu,9.3,,bottom,BOTTOM,Provisional
+2026-12-24T04:00:00Z,usgs:251253080320100,salinity_psu,8.8,,bottom,BOTTOM,Provisional
+2026-12-24T04:15:00Z,usgs:251253080320100,salinity_psu,8.1,,bottom,BOTTOM,Provisional
+2026-12-24T04:30:00Z,usgs:251253080320100,salinity_psu,8.1,,bottom,BOTTOM,Provisional
+2026-12-24T04:45:00Z,usgs:251253080320100,salinity_psu,7.9,,bottom,BOTTOM,Provisional
+2026-12-24T05:00:00Z,usgs:251253080320100,salinity_psu,8.2,,bottom,BOTTOM,Provisional
+2026-12-24T05:15:00Z,usgs:251253080320100,salinity_psu,8.1,,bottom,BOTTOM,Provisional
+2026-12-24T05:30:00Z,usgs:251253080320100,salinity_psu,7.8,,bottom,BOTTOM,Provisional
+2026-12-24T05:45:00Z,usgs:251253080320100,salinity_psu,7.7,,bottom,BOTTOM,Provisional
+2026-12-24T06:00:00Z,usgs:251253080320100,salinity_psu,7.7,,bottom,BOTTOM,Provisional
+2026-12-24T06:15:00Z,usgs:251253080320100,salinity_psu,8.2,,bottom,BOTTOM,Provisional
+2026-12-24T06:30:00Z,usgs:251253080320100,salinity_psu,8.7,,bottom,BOTTOM,Provisional
+2026-12-24T06:45:00Z,usgs:251253080320100,salinity_psu,7.9,,bottom,BOTTOM,Provisional
+2026-12-24T07:00:00Z,usgs:251253080320100,salinity_psu,8.1,,bottom,BOTTOM,Provisional
+2026-12-24T07:15:00Z,usgs:251253080320100,salinity_psu,8.5,,bottom,BOTTOM,Provisional
+2026-12-24T07:30:00Z,usgs:251253080320100,salinity_psu,11,,bottom,BOTTOM,Provisional
+2026-12-24T07:45:00Z,usgs:251253080320100,salinity_psu,15,,bottom,BOTTOM,Provisional
 2026-12-24T00:00:00Z,usgs:251253080320100,spec_cond_us_cm,12400,,bottom,BOTTOM,Provisional
 2026-12-24T00:15:00Z,usgs:251253080320100,spec_cond_us_cm,12800,,bottom,BOTTOM,Provisional
 2026-12-24T00:30:00Z,usgs:251253080320100,spec_cond_us_cm,13000,,bottom,BOTTOM,Provisional
 2026-12-24T00:45:00Z,usgs:251253080320100,spec_cond_us_cm,12500,,bottom,BOTTOM,Provisional
+2026-12-24T01:00:00Z,usgs:251253080320100,spec_cond_us_cm,12000,,bottom,BOTTOM,Provisional
+2026-12-24T01:15:00Z,usgs:251253080320100,spec_cond_us_cm,12100,,bottom,BOTTOM,Provisional
+2026-12-24T01:30:00Z,usgs:251253080320100,spec_cond_us_cm,17800,,bottom,BOTTOM,Provisional
+2026-12-24T01:45:00Z,usgs:251253080320100,spec_cond_us_cm,17300,,bottom,BOTTOM,Provisional
+2026-12-24T02:00:00Z,usgs:251253080320100,spec_cond_us_cm,18200,,bottom,BOTTOM,Provisional
+2026-12-24T02:15:00Z,usgs:251253080320100,spec_cond_us_cm,19000,,bottom,BOTTOM,Provisional
+2026-12-24T02:30:00Z,usgs:251253080320100,spec_cond_us_cm,20100,,bottom,BOTTOM,Provisional
+2026-12-24T02:45:00Z,usgs:251253080320100,spec_cond_us_cm,20700,,bottom,BOTTOM,Provisional
+2026-12-24T03:00:00Z,usgs:251253080320100,spec_cond_us_cm,21100,,bottom,BOTTOM,Provisional
+2026-12-24T03:15:00Z,usgs:251253080320100,spec_cond_us_cm,21600,,bottom,BOTTOM,Provisional
+2026-12-24T03:30:00Z,usgs:251253080320100,spec_cond_us_cm,19000,,bottom,BOTTOM,Provisional
+2026-12-24T03:45:00Z,usgs:251253080320100,spec_cond_us_cm,15900,,bottom,BOTTOM,Provisional
+2026-12-24T04:00:00Z,usgs:251253080320100,spec_cond_us_cm,15200,,bottom,BOTTOM,Provisional
+2026-12-24T04:15:00Z,usgs:251253080320100,spec_cond_us_cm,14000,,bottom,BOTTOM,Provisional
+2026-12-24T04:30:00Z,usgs:251253080320100,spec_cond_us_cm,14000,,bottom,BOTTOM,Provisional
+2026-12-24T04:45:00Z,usgs:251253080320100,spec_cond_us_cm,13600,,bottom,BOTTOM,Provisional
+2026-12-24T05:00:00Z,usgs:251253080320100,spec_cond_us_cm,14100,,bottom,BOTTOM,Provisional
+2026-12-24T05:15:00Z,usgs:251253080320100,spec_cond_us_cm,14000,,bottom,BOTTOM,Provisional
+2026-12-24T05:30:00Z,usgs:251253080320100,spec_cond_us_cm,13500,,bottom,BOTTOM,Provisional
+2026-12-24T05:45:00Z,usgs:251253080320100,spec_cond_us_cm,13400,,bottom,BOTTOM,Provisional
+2026-12-24T06:00:00Z,usgs:251253080320100,spec_cond_us_cm,13400,,bottom,BOTTOM,Provisional
+2026-12-24T06:15:00Z,usgs:251253080320100,spec_cond_us_cm,14100,,bottom,BOTTOM,Provisional
+2026-12-24T06:30:00Z,usgs:251253080320100,spec_cond_us_cm,14900,,bottom,BOTTOM,Provisional
+2026-12-24T06:45:00Z,usgs:251253080320100,spec_cond_us_cm,13700,,bottom,BOTTOM,Provisional
+2026-12-24T07:00:00Z,usgs:251253080320100,spec_cond_us_cm,14000,,bottom,BOTTOM,Provisional
+2026-12-24T07:15:00Z,usgs:251253080320100,spec_cond_us_cm,14700,,bottom,BOTTOM,Provisional
+2026-12-24T07:30:00Z,usgs:251253080320100,spec_cond_us_cm,19100,,bottom,BOTTOM,Provisional
+2026-12-24T07:45:00Z,usgs:251253080320100,spec_cond_us_cm,24800,,bottom,BOTTOM,Provisional
 2026-12-24T00:00:00Z,usgs:251253080320100,water_temp_c,24.9,,bottom,BOTTOM,Provisional
 2026-12-24T00:15:00Z,usgs:251253080320100,water_temp_c,25,,bottom,BOTTOM,Provisional
 2026-12-24T00:30:00Z,usgs:251253080320100,water_temp_c,25,,bottom,BOTTOM,Provisional
 2026-12-24T00:45:00Z,usgs:251253080320100,water_temp_c,25,,bottom,BOTTOM,Provisional
+2026-12-24T01:00:00Z,usgs:251253080320100,water_temp_c,25,,bottom,BOTTOM,Provisional
+2026-12-24T01:15:00Z,usgs:251253080320100,water_temp_c,25,,bottom,BOTTOM,Provisional
+2026-12-24T01:30:00Z,usgs:251253080320100,water_temp_c,25,,bottom,BOTTOM,Provisional
+2026-12-24T01:45:00Z,usgs:251253080320100,water_temp_c,25,,bottom,BOTTOM,Provisional
+2026-12-24T02:00:00Z,usgs:251253080320100,water_temp_c,25,,bottom,BOTTOM,Provisional
+2026-12-24T02:15:00Z,usgs:251253080320100,water_temp_c,25,,bottom,BOTTOM,Provisional
+2026-12-24T02:30:00Z,usgs:251253080320100,water_temp_c,25,,bottom,BOTTOM,Provisional
+2026-12-24T02:45:00Z,usgs:251253080320100,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T03:00:00Z,usgs:251253080320100,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T03:15:00Z,usgs:251253080320100,water_temp_c,24.9,,bottom,BOTTOM,Provisional
+2026-12-24T03:30:00Z,usgs:251253080320100,water_temp_c,24.8,,bottom,BOTTOM,Provisional
+2026-12-24T03:45:00Z,usgs:251253080320100,water_temp_c,24.6,,bottom,BOTTOM,Provisional
+2026-12-24T04:00:00Z,usgs:251253080320100,water_temp_c,24.6,,bottom,BOTTOM,Provisional
+2026-12-24T04:15:00Z,usgs:251253080320100,water_temp_c,24.6,,bottom,BOTTOM,Provisional
+2026-12-24T04:30:00Z,usgs:251253080320100,water_temp_c,24.6,,bottom,BOTTOM,Provisional
+2026-12-24T04:45:00Z,usgs:251253080320100,water_temp_c,24.6,,bottom,BOTTOM,Provisional
+2026-12-24T05:00:00Z,usgs:251253080320100,water_temp_c,24.5,,bottom,BOTTOM,Provisional
+2026-12-24T05:15:00Z,usgs:251253080320100,water_temp_c,24.5,,bottom,BOTTOM,Provisional
+2026-12-24T05:30:00Z,usgs:251253080320100,water_temp_c,24.5,,bottom,BOTTOM,Provisional
+2026-12-24T05:45:00Z,usgs:251253080320100,water_temp_c,24.5,,bottom,BOTTOM,Provisional
+2026-12-24T06:00:00Z,usgs:251253080320100,water_temp_c,24.5,,bottom,BOTTOM,Provisional
+2026-12-24T06:15:00Z,usgs:251253080320100,water_temp_c,24.5,,bottom,BOTTOM,Provisional
+2026-12-24T06:30:00Z,usgs:251253080320100,water_temp_c,24.5,,bottom,BOTTOM,Provisional
+2026-12-24T06:45:00Z,usgs:251253080320100,water_temp_c,24.4,,bottom,BOTTOM,Provisional
+2026-12-24T07:00:00Z,usgs:251253080320100,water_temp_c,24.4,,bottom,BOTTOM,Provisional
+2026-12-24T07:15:00Z,usgs:251253080320100,water_temp_c,24.4,,bottom,BOTTOM,Provisional
+2026-12-24T07:30:00Z,usgs:251253080320100,water_temp_c,24.4,,bottom,BOTTOM,Provisional
+2026-12-24T07:45:00Z,usgs:251253080320100,water_temp_c,24.3,,bottom,BOTTOM,Provisional
 2026-12-24T00:00:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T00:15:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T00:30:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:252653080273001,salinity_psu,0.3,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:252653080273001,spec_cond_us_cm,692,,surface,,Provisional
+2026-12-24T00:15:00Z,usgs:252653080273001,spec_cond_us_cm,692,,surface,,Provisional
+2026-12-24T00:30:00Z,usgs:252653080273001,spec_cond_us_cm,692,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:252653080273001,spec_cond_us_cm,692,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:252653080273001,spec_cond_us_cm,692,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:252653080273001,spec_cond_us_cm,692,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:252653080273001,spec_cond_us_cm,692,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:252653080273001,spec_cond_us_cm,692,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:252653080273001,spec_cond_us_cm,692,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:252653080273001,spec_cond_us_cm,692,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:252653080273001,spec_cond_us_cm,692,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:252653080273001,spec_cond_us_cm,693,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:252653080273001,spec_cond_us_cm,693,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:252653080273001,spec_cond_us_cm,693,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:252653080273001,spec_cond_us_cm,693,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:252653080273001,spec_cond_us_cm,694,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:252653080273001,spec_cond_us_cm,694,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:252653080273001,spec_cond_us_cm,694,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:252653080273001,spec_cond_us_cm,694,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:252653080273001,spec_cond_us_cm,695,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:252653080273001,spec_cond_us_cm,695,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:252653080273001,spec_cond_us_cm,695,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:252653080273001,spec_cond_us_cm,695,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:252653080273001,spec_cond_us_cm,696,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:252653080273001,spec_cond_us_cm,696,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:252653080273001,spec_cond_us_cm,696,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:252653080273001,spec_cond_us_cm,695,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:252653080273001,spec_cond_us_cm,694,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:252653080273001,spec_cond_us_cm,694,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:252653080273001,water_temp_c,25.6,,surface,,Provisional
+2026-12-24T00:15:00Z,usgs:252653080273001,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T00:30:00Z,usgs:252653080273001,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:252653080273001,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:252653080273001,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:252653080273001,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:252653080273001,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:252653080273001,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:252653080273001,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:252653080273001,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:252653080273001,water_temp_c,25.9,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:252653080273001,water_temp_c,25.9,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:252653080273001,water_temp_c,25.9,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T00:15:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T00:30:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:252654080220201,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:252654080220201,salinity_psu,0.3,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:252654080220201,salinity_psu,0.4,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:252654080220201,spec_cond_us_cm,819,,surface,,Provisional
+2026-12-24T00:15:00Z,usgs:252654080220201,spec_cond_us_cm,819,,surface,,Provisional
+2026-12-24T00:30:00Z,usgs:252654080220201,spec_cond_us_cm,817,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:252654080220201,spec_cond_us_cm,815,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:252654080220201,spec_cond_us_cm,815,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:252654080220201,spec_cond_us_cm,813,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:252654080220201,spec_cond_us_cm,810,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:252654080220201,spec_cond_us_cm,810,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:252654080220201,spec_cond_us_cm,808,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:252654080220201,spec_cond_us_cm,802,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:252654080220201,spec_cond_us_cm,798,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:252654080220201,spec_cond_us_cm,795,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:252654080220201,spec_cond_us_cm,791,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:252654080220201,spec_cond_us_cm,786,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:252654080220201,spec_cond_us_cm,783,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:252654080220201,spec_cond_us_cm,778,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:252654080220201,spec_cond_us_cm,772,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:252654080220201,spec_cond_us_cm,769,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:252654080220201,spec_cond_us_cm,766,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:252654080220201,spec_cond_us_cm,764,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:252654080220201,spec_cond_us_cm,760,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:252654080220201,spec_cond_us_cm,752,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:252654080220201,spec_cond_us_cm,750,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:252654080220201,spec_cond_us_cm,756,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:252654080220201,spec_cond_us_cm,768,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:252654080220201,spec_cond_us_cm,789,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:252654080220201,spec_cond_us_cm,794,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:252654080220201,spec_cond_us_cm,791,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:252654080220201,spec_cond_us_cm,784,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:252654080220201,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T00:15:00Z,usgs:252654080220201,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T00:30:00Z,usgs:252654080220201,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:252654080220201,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:252654080220201,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:252654080220201,water_temp_c,25.8,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:252654080220201,water_temp_c,25.7,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:254729080393601,spec_cond_us_cm,540,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:254729080393601,spec_cond_us_cm,540,,surface,,Provisional
+2026-12-24T00:30:00Z,usgs:254729080393601,spec_cond_us_cm,541,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:254729080393601,spec_cond_us_cm,541,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:254729080393601,spec_cond_us_cm,541,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:254729080393601,spec_cond_us_cm,541,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:254729080393601,spec_cond_us_cm,541,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:254729080393601,spec_cond_us_cm,541,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:254729080393601,spec_cond_us_cm,541,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:254729080393601,spec_cond_us_cm,542,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:254729080393601,spec_cond_us_cm,542,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:254729080393601,spec_cond_us_cm,542,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:254729080393601,spec_cond_us_cm,542,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:254729080393601,spec_cond_us_cm,543,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:254729080393601,spec_cond_us_cm,543,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:254729080393601,spec_cond_us_cm,543,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:254729080393601,spec_cond_us_cm,543,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:254729080393601,spec_cond_us_cm,543,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:254729080393601,spec_cond_us_cm,543,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:254729080393601,spec_cond_us_cm,543,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:254729080393601,spec_cond_us_cm,543,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:254729080393601,spec_cond_us_cm,543,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:254729080393601,spec_cond_us_cm,543,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:254729080393601,spec_cond_us_cm,544,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:254729080393601,spec_cond_us_cm,544,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:254729080393601,spec_cond_us_cm,544,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:254729080393601,spec_cond_us_cm,544,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:254729080393601,spec_cond_us_cm,545,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:254729080393601,spec_cond_us_cm,545,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:254729080393601,spec_cond_us_cm,545,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:254729080393601,spec_cond_us_cm,545,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:254729080393601,spec_cond_us_cm,545,,surface,,Provisional
+2026-12-24T08:00:00Z,usgs:254729080393601,spec_cond_us_cm,546,,surface,,Provisional
+2026-12-24T08:15:00Z,usgs:254729080393601,spec_cond_us_cm,546,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:254729080393601,water_temp_c,20.9,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:254729080393601,water_temp_c,20.9,,surface,,Provisional
+2026-12-24T00:30:00Z,usgs:254729080393601,water_temp_c,20.9,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:254729080393601,water_temp_c,20.9,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:254729080393601,water_temp_c,20.9,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:254729080393601,water_temp_c,20.9,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:254729080393601,water_temp_c,20.9,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:254729080393601,water_temp_c,20.9,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:254729080393601,water_temp_c,20.9,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T08:00:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T08:15:00Z,usgs:254729080393601,water_temp_c,20.8,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:254760080395601,spec_cond_us_cm,562,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:254760080395601,spec_cond_us_cm,562,,surface,,Provisional
+2026-12-24T00:30:00Z,usgs:254760080395601,spec_cond_us_cm,562,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:254760080395601,spec_cond_us_cm,563,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:254760080395601,spec_cond_us_cm,564,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:254760080395601,spec_cond_us_cm,564,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:254760080395601,spec_cond_us_cm,564,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:254760080395601,spec_cond_us_cm,565,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:254760080395601,spec_cond_us_cm,565,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:254760080395601,spec_cond_us_cm,566,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:254760080395601,spec_cond_us_cm,566,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:254760080395601,spec_cond_us_cm,566,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:254760080395601,spec_cond_us_cm,567,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:254760080395601,spec_cond_us_cm,567,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:254760080395601,spec_cond_us_cm,567,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:254760080395601,spec_cond_us_cm,567,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:254760080395601,spec_cond_us_cm,567,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:254760080395601,spec_cond_us_cm,567,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:254760080395601,spec_cond_us_cm,567,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:254760080395601,spec_cond_us_cm,568,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:254760080395601,spec_cond_us_cm,568,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:254760080395601,spec_cond_us_cm,567,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:254760080395601,spec_cond_us_cm,567,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:254760080395601,spec_cond_us_cm,567,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:254760080395601,spec_cond_us_cm,568,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:254760080395601,spec_cond_us_cm,568,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:254760080395601,spec_cond_us_cm,568,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:254760080395601,spec_cond_us_cm,568,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:254760080395601,spec_cond_us_cm,569,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:254760080395601,spec_cond_us_cm,569,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:254760080395601,spec_cond_us_cm,569,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:254760080395601,spec_cond_us_cm,570,,surface,,Provisional
+2026-12-24T08:00:00Z,usgs:254760080395601,spec_cond_us_cm,570,,surface,,Provisional
+2026-12-24T08:15:00Z,usgs:254760080395601,spec_cond_us_cm,571,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:254760080395601,water_temp_c,22.1,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:254760080395601,water_temp_c,22.1,,surface,,Provisional
+2026-12-24T00:30:00Z,usgs:254760080395601,water_temp_c,22,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:254760080395601,water_temp_c,22,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:254760080395601,water_temp_c,22,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:254760080395601,water_temp_c,21.9,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:254760080395601,water_temp_c,21.9,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:254760080395601,water_temp_c,21.8,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:254760080395601,water_temp_c,21.8,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:254760080395601,water_temp_c,21.8,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:254760080395601,water_temp_c,21.8,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:254760080395601,water_temp_c,21.7,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:254760080395601,water_temp_c,21.7,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:254760080395601,water_temp_c,21.7,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:254760080395601,water_temp_c,21.6,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:254760080395601,water_temp_c,21.6,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:254760080395601,water_temp_c,21.6,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:254760080395601,water_temp_c,21.6,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:254760080395601,water_temp_c,21.6,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:254760080395601,water_temp_c,21.6,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:254760080395601,water_temp_c,21.5,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:254760080395601,water_temp_c,21.5,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:254760080395601,water_temp_c,21.5,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:254760080395601,water_temp_c,21.5,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:254760080395601,water_temp_c,21.5,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:254760080395601,water_temp_c,21.5,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:254760080395601,water_temp_c,21.5,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:254760080395601,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:254760080395601,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:254760080395601,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:254760080395601,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:254760080395601,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T08:00:00Z,usgs:254760080395601,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T08:15:00Z,usgs:254760080395601,water_temp_c,21.4,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:254923080384901,spec_cond_us_cm,619,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:254923080384901,spec_cond_us_cm,619,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:254923080384901,spec_cond_us_cm,619,,surface,,Provisional
 2026-12-24T00:45:00Z,usgs:254923080384901,spec_cond_us_cm,620,,surface,,Provisional
 2026-12-24T01:00:00Z,usgs:254923080384901,spec_cond_us_cm,618,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:254923080384901,spec_cond_us_cm,619,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:254923080384901,spec_cond_us_cm,619,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:254923080384901,spec_cond_us_cm,620,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:254923080384901,spec_cond_us_cm,620,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:254923080384901,spec_cond_us_cm,620,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:254923080384901,spec_cond_us_cm,620,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:254923080384901,spec_cond_us_cm,621,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:254923080384901,spec_cond_us_cm,621,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:254923080384901,spec_cond_us_cm,621,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:254923080384901,spec_cond_us_cm,621,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:254923080384901,spec_cond_us_cm,622,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:254923080384901,spec_cond_us_cm,622,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:254923080384901,spec_cond_us_cm,623,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:254923080384901,spec_cond_us_cm,622,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:254923080384901,spec_cond_us_cm,623,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:254923080384901,spec_cond_us_cm,623,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:254923080384901,spec_cond_us_cm,623,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:254923080384901,spec_cond_us_cm,623,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:254923080384901,spec_cond_us_cm,623,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:254923080384901,spec_cond_us_cm,623,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:254923080384901,spec_cond_us_cm,624,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:254923080384901,spec_cond_us_cm,626,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:254923080384901,spec_cond_us_cm,625,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:254923080384901,spec_cond_us_cm,625,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:254923080384901,spec_cond_us_cm,626,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:254923080384901,spec_cond_us_cm,626,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:254923080384901,spec_cond_us_cm,624,,surface,,Provisional
+2026-12-24T08:00:00Z,usgs:254923080384901,spec_cond_us_cm,624,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:254923080384901,water_temp_c,20.9,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:254923080384901,water_temp_c,20.8,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:254923080384901,water_temp_c,20.8,,surface,,Provisional
 2026-12-24T00:45:00Z,usgs:254923080384901,water_temp_c,20.8,,surface,,Provisional
 2026-12-24T01:00:00Z,usgs:254923080384901,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:254923080384901,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:254923080384901,water_temp_c,20.8,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:254923080384901,water_temp_c,20.6,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:254923080384901,water_temp_c,20.6,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
+2026-12-24T08:00:00Z,usgs:254923080384901,water_temp_c,20.7,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:255138081321701,salinity_psu,29,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:255138081321701,salinity_psu,29,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:255138081321701,salinity_psu,29,,surface,,Provisional
+2026-12-24T00:45:00Z,usgs:255138081321701,salinity_psu,29,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:255138081321701,salinity_psu,30,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:255138081321701,salinity_psu,30,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:255138081321701,salinity_psu,30,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:255138081321701,salinity_psu,30,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:255138081321701,salinity_psu,30,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:255138081321701,salinity_psu,30,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:255138081321701,salinity_psu,30,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:255138081321701,salinity_psu,30,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:255138081321701,salinity_psu,31,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:255138081321701,salinity_psu,31,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:255138081321701,salinity_psu,32,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:255138081321701,salinity_psu,31,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:255138081321701,salinity_psu,31,,surface,,Provisional
+2026-12-24T08:00:00Z,usgs:255138081321701,salinity_psu,31,,surface,,Provisional
+2026-12-24T08:15:00Z,usgs:255138081321701,salinity_psu,31,,surface,,Provisional
+2026-12-24T08:30:00Z,usgs:255138081321701,salinity_psu,31,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:255138081321701,spec_cond_us_cm,45300,,bottom,BOTTOM,Provisional
 2026-12-24T00:15:00Z,usgs:255138081321701,spec_cond_us_cm,45200,,bottom,BOTTOM,Provisional
 2026-12-24T00:30:00Z,usgs:255138081321701,spec_cond_us_cm,45200,,bottom,BOTTOM,Provisional
+2026-12-24T00:45:00Z,usgs:255138081321701,spec_cond_us_cm,45200,,bottom,BOTTOM,Provisional
+2026-12-24T01:00:00Z,usgs:255138081321701,spec_cond_us_cm,45800,,bottom,BOTTOM,Provisional
+2026-12-24T01:15:00Z,usgs:255138081321701,spec_cond_us_cm,46000,,bottom,BOTTOM,Provisional
+2026-12-24T01:30:00Z,usgs:255138081321701,spec_cond_us_cm,46200,,bottom,BOTTOM,Provisional
+2026-12-24T01:45:00Z,usgs:255138081321701,spec_cond_us_cm,46500,,bottom,BOTTOM,Provisional
+2026-12-24T02:00:00Z,usgs:255138081321701,spec_cond_us_cm,46400,,bottom,BOTTOM,Provisional
+2026-12-24T02:15:00Z,usgs:255138081321701,spec_cond_us_cm,46200,,bottom,BOTTOM,Provisional
+2026-12-24T02:30:00Z,usgs:255138081321701,spec_cond_us_cm,46600,,bottom,BOTTOM,Provisional
+2026-12-24T02:45:00Z,usgs:255138081321701,spec_cond_us_cm,46800,,bottom,BOTTOM,Provisional
+2026-12-24T03:00:00Z,usgs:255138081321701,spec_cond_us_cm,47100,,bottom,BOTTOM,Provisional
+2026-12-24T03:15:00Z,usgs:255138081321701,spec_cond_us_cm,47500,,bottom,BOTTOM,Provisional
+2026-12-24T03:30:00Z,usgs:255138081321701,spec_cond_us_cm,48300,,bottom,BOTTOM,Provisional
+2026-12-24T03:45:00Z,usgs:255138081321701,spec_cond_us_cm,48800,,bottom,BOTTOM,Provisional
+2026-12-24T04:00:00Z,usgs:255138081321701,spec_cond_us_cm,48900,,bottom,BOTTOM,Provisional
+2026-12-24T04:15:00Z,usgs:255138081321701,spec_cond_us_cm,48900,,bottom,BOTTOM,Provisional
+2026-12-24T04:30:00Z,usgs:255138081321701,spec_cond_us_cm,48800,,bottom,BOTTOM,Provisional
+2026-12-24T04:45:00Z,usgs:255138081321701,spec_cond_us_cm,48900,,bottom,BOTTOM,Provisional
+2026-12-24T05:00:00Z,usgs:255138081321701,spec_cond_us_cm,49100,,bottom,BOTTOM,Provisional
+2026-12-24T05:15:00Z,usgs:255138081321701,spec_cond_us_cm,49400,,bottom,BOTTOM,Provisional
+2026-12-24T05:30:00Z,usgs:255138081321701,spec_cond_us_cm,49300,,bottom,BOTTOM,Provisional
+2026-12-24T05:45:00Z,usgs:255138081321701,spec_cond_us_cm,49200,,bottom,BOTTOM,Provisional
+2026-12-24T06:00:00Z,usgs:255138081321701,spec_cond_us_cm,49100,,bottom,BOTTOM,Provisional
+2026-12-24T06:15:00Z,usgs:255138081321701,spec_cond_us_cm,49300,,bottom,BOTTOM,Provisional
+2026-12-24T06:30:00Z,usgs:255138081321701,spec_cond_us_cm,49300,,bottom,BOTTOM,Provisional
+2026-12-24T06:45:00Z,usgs:255138081321701,spec_cond_us_cm,48700,,bottom,BOTTOM,Provisional
+2026-12-24T07:00:00Z,usgs:255138081321701,spec_cond_us_cm,48600,,bottom,BOTTOM,Provisional
+2026-12-24T07:15:00Z,usgs:255138081321701,spec_cond_us_cm,48300,,bottom,BOTTOM,Provisional
+2026-12-24T07:30:00Z,usgs:255138081321701,spec_cond_us_cm,48000,,bottom,BOTTOM,Provisional
+2026-12-24T07:45:00Z,usgs:255138081321701,spec_cond_us_cm,48000,,bottom,BOTTOM,Provisional
+2026-12-24T08:00:00Z,usgs:255138081321701,spec_cond_us_cm,47800,,bottom,BOTTOM,Provisional
+2026-12-24T08:15:00Z,usgs:255138081321701,spec_cond_us_cm,47800,,bottom,BOTTOM,Provisional
+2026-12-24T08:30:00Z,usgs:255138081321701,spec_cond_us_cm,47600,,bottom,BOTTOM,Provisional
 2026-12-24T00:00:00Z,usgs:255138081321701,water_temp_c,21.8,,bottom,BOTTOM,Provisional
 2026-12-24T00:15:00Z,usgs:255138081321701,water_temp_c,21.8,,bottom,BOTTOM,Provisional
 2026-12-24T00:30:00Z,usgs:255138081321701,water_temp_c,21.8,,bottom,BOTTOM,Provisional
+2026-12-24T00:45:00Z,usgs:255138081321701,water_temp_c,21.8,,bottom,BOTTOM,Provisional
+2026-12-24T01:00:00Z,usgs:255138081321701,water_temp_c,21.7,,bottom,BOTTOM,Provisional
+2026-12-24T01:15:00Z,usgs:255138081321701,water_temp_c,21.7,,bottom,BOTTOM,Provisional
+2026-12-24T01:30:00Z,usgs:255138081321701,water_temp_c,21.7,,bottom,BOTTOM,Provisional
+2026-12-24T01:45:00Z,usgs:255138081321701,water_temp_c,21.7,,bottom,BOTTOM,Provisional
+2026-12-24T02:00:00Z,usgs:255138081321701,water_temp_c,21.7,,bottom,BOTTOM,Provisional
+2026-12-24T02:15:00Z,usgs:255138081321701,water_temp_c,21.6,,bottom,BOTTOM,Provisional
+2026-12-24T02:30:00Z,usgs:255138081321701,water_temp_c,21.6,,bottom,BOTTOM,Provisional
+2026-12-24T02:45:00Z,usgs:255138081321701,water_temp_c,21.6,,bottom,BOTTOM,Provisional
+2026-12-24T03:00:00Z,usgs:255138081321701,water_temp_c,21.6,,bottom,BOTTOM,Provisional
+2026-12-24T03:15:00Z,usgs:255138081321701,water_temp_c,21.5,,bottom,BOTTOM,Provisional
+2026-12-24T03:30:00Z,usgs:255138081321701,water_temp_c,21.4,,bottom,BOTTOM,Provisional
+2026-12-24T03:45:00Z,usgs:255138081321701,water_temp_c,21.3,,bottom,BOTTOM,Provisional
+2026-12-24T04:00:00Z,usgs:255138081321701,water_temp_c,21.3,,bottom,BOTTOM,Provisional
+2026-12-24T04:15:00Z,usgs:255138081321701,water_temp_c,21.3,,bottom,BOTTOM,Provisional
+2026-12-24T04:30:00Z,usgs:255138081321701,water_temp_c,21.3,,bottom,BOTTOM,Provisional
+2026-12-24T04:45:00Z,usgs:255138081321701,water_temp_c,21.2,,bottom,BOTTOM,Provisional
+2026-12-24T05:00:00Z,usgs:255138081321701,water_temp_c,21.2,,bottom,BOTTOM,Provisional
+2026-12-24T05:15:00Z,usgs:255138081321701,water_temp_c,21.2,,bottom,BOTTOM,Provisional
+2026-12-24T05:30:00Z,usgs:255138081321701,water_temp_c,21.2,,bottom,BOTTOM,Provisional
+2026-12-24T05:45:00Z,usgs:255138081321701,water_temp_c,21.2,,bottom,BOTTOM,Provisional
+2026-12-24T06:00:00Z,usgs:255138081321701,water_temp_c,21.2,,bottom,BOTTOM,Provisional
+2026-12-24T06:15:00Z,usgs:255138081321701,water_temp_c,21.3,,bottom,BOTTOM,Provisional
+2026-12-24T06:30:00Z,usgs:255138081321701,water_temp_c,21.3,,bottom,BOTTOM,Provisional
+2026-12-24T06:45:00Z,usgs:255138081321701,water_temp_c,21.3,,bottom,BOTTOM,Provisional
+2026-12-24T07:00:00Z,usgs:255138081321701,water_temp_c,21.3,,bottom,BOTTOM,Provisional
+2026-12-24T07:15:00Z,usgs:255138081321701,water_temp_c,21.4,,bottom,BOTTOM,Provisional
+2026-12-24T07:30:00Z,usgs:255138081321701,water_temp_c,21.5,,bottom,BOTTOM,Provisional
+2026-12-24T07:45:00Z,usgs:255138081321701,water_temp_c,21.5,,bottom,BOTTOM,Provisional
+2026-12-24T08:00:00Z,usgs:255138081321701,water_temp_c,21.5,,bottom,BOTTOM,Provisional
+2026-12-24T08:15:00Z,usgs:255138081321701,water_temp_c,21.5,,bottom,BOTTOM,Provisional
+2026-12-24T08:30:00Z,usgs:255138081321701,water_temp_c,21.6,,bottom,BOTTOM,Provisional
 2026-12-24T00:00:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
 2026-12-24T00:45:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:255151080371501,salinity_psu,0.2,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
 2026-12-24T00:45:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:255151080371501,spec_cond_us_cm,536,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:255151080371501,spec_cond_us_cm,537,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:255151080371501,spec_cond_us_cm,538,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:255151080371501,spec_cond_us_cm,538,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:255151080371501,spec_cond_us_cm,538,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:255151080371501,spec_cond_us_cm,538,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:255151080371501,spec_cond_us_cm,538,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:255151080371501,spec_cond_us_cm,538,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:255151080371501,spec_cond_us_cm,539,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:255151080371501,spec_cond_us_cm,538,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:255151080371501,water_temp_c,21.2,,surface,,Provisional
 2026-12-24T00:15:00Z,usgs:255151080371501,water_temp_c,21.2,,surface,,Provisional
 2026-12-24T00:30:00Z,usgs:255151080371501,water_temp_c,21.2,,surface,,Provisional
 2026-12-24T00:45:00Z,usgs:255151080371501,water_temp_c,21.2,,surface,,Provisional
+2026-12-24T01:00:00Z,usgs:255151080371501,water_temp_c,21.2,,surface,,Provisional
+2026-12-24T01:15:00Z,usgs:255151080371501,water_temp_c,21.3,,surface,,Provisional
+2026-12-24T01:30:00Z,usgs:255151080371501,water_temp_c,21.3,,surface,,Provisional
+2026-12-24T01:45:00Z,usgs:255151080371501,water_temp_c,21.3,,surface,,Provisional
+2026-12-24T02:00:00Z,usgs:255151080371501,water_temp_c,21.3,,surface,,Provisional
+2026-12-24T02:15:00Z,usgs:255151080371501,water_temp_c,21.3,,surface,,Provisional
+2026-12-24T02:30:00Z,usgs:255151080371501,water_temp_c,21.3,,surface,,Provisional
+2026-12-24T02:45:00Z,usgs:255151080371501,water_temp_c,21.3,,surface,,Provisional
+2026-12-24T03:00:00Z,usgs:255151080371501,water_temp_c,21.3,,surface,,Provisional
+2026-12-24T03:15:00Z,usgs:255151080371501,water_temp_c,21.3,,surface,,Provisional
+2026-12-24T03:30:00Z,usgs:255151080371501,water_temp_c,21.3,,surface,,Provisional
+2026-12-24T03:45:00Z,usgs:255151080371501,water_temp_c,21.3,,surface,,Provisional
+2026-12-24T04:00:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T04:15:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T04:30:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T04:45:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T05:00:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T05:15:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T05:30:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T05:45:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T06:00:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T06:15:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T06:30:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T06:45:00Z,usgs:255151080371501,water_temp_c,21.4,,surface,,Provisional
+2026-12-24T07:00:00Z,usgs:255151080371501,water_temp_c,21.5,,surface,,Provisional
+2026-12-24T07:15:00Z,usgs:255151080371501,water_temp_c,21.5,,surface,,Provisional
+2026-12-24T07:30:00Z,usgs:255151080371501,water_temp_c,21.5,,surface,,Provisional
+2026-12-24T07:45:00Z,usgs:255151080371501,water_temp_c,21.5,,surface,,Provisional
 2026-12-24T00:00:00Z,usgs:255327081275900,salinity_psu,22,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255327081275900,salinity_psu,22,,bottom,Near Bottom,Provisional
 2026-12-24T00:30:00Z,usgs:255327081275900,salinity_psu,22,,bottom,Near Bottom,Provisional
 2026-12-24T00:45:00Z,usgs:255327081275900,salinity_psu,22,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255327081275900,salinity_psu,21,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255327081275900,salinity_psu,21,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255327081275900,salinity_psu,21,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255327081275900,salinity_psu,21,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255327081275900,salinity_psu,21,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255327081275900,salinity_psu,21,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255327081275900,salinity_psu,21,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255327081275900,salinity_psu,21,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255327081275900,salinity_psu,21,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255327081275900,salinity_psu,21,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255327081275900,salinity_psu,21,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255327081275900,salinity_psu,22,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255327081275900,salinity_psu,22,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255327081275900,salinity_psu,22,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255327081275900,salinity_psu,22,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255327081275900,salinity_psu,23,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255327081275900,salinity_psu,24,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255327081275900,salinity_psu,24,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255327081275900,salinity_psu,25,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255327081275900,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255327081275900,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255327081275900,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255327081275900,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255327081275900,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255327081275900,salinity_psu,29,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255327081275900,salinity_psu,29,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255327081275900,salinity_psu,29,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255327081275900,salinity_psu,29,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255327081275900,spec_cond_us_cm,34900,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255327081275900,spec_cond_us_cm,34700,,bottom,Near Bottom,Provisional
 2026-12-24T00:30:00Z,usgs:255327081275900,spec_cond_us_cm,34500,,bottom,Near Bottom,Provisional
 2026-12-24T00:45:00Z,usgs:255327081275900,spec_cond_us_cm,34300,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255327081275900,spec_cond_us_cm,34100,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255327081275900,spec_cond_us_cm,33900,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255327081275900,spec_cond_us_cm,33900,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255327081275900,spec_cond_us_cm,33800,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255327081275900,spec_cond_us_cm,33800,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255327081275900,spec_cond_us_cm,33800,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255327081275900,spec_cond_us_cm,33800,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255327081275900,spec_cond_us_cm,33800,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255327081275900,spec_cond_us_cm,33900,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255327081275900,spec_cond_us_cm,34000,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255327081275900,spec_cond_us_cm,34100,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255327081275900,spec_cond_us_cm,34400,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255327081275900,spec_cond_us_cm,34500,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255327081275900,spec_cond_us_cm,34800,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255327081275900,spec_cond_us_cm,35400,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255327081275900,spec_cond_us_cm,36200,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255327081275900,spec_cond_us_cm,37100,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255327081275900,spec_cond_us_cm,38200,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255327081275900,spec_cond_us_cm,39100,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255327081275900,spec_cond_us_cm,40000,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255327081275900,spec_cond_us_cm,40800,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255327081275900,spec_cond_us_cm,41600,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255327081275900,spec_cond_us_cm,42400,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255327081275900,spec_cond_us_cm,43400,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255327081275900,spec_cond_us_cm,44300,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255327081275900,spec_cond_us_cm,44600,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255327081275900,spec_cond_us_cm,44900,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255327081275900,spec_cond_us_cm,45100,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255327081275900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255327081275900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
 2026-12-24T00:30:00Z,usgs:255327081275900,water_temp_c,22.8,,bottom,Near Bottom,Provisional
 2026-12-24T00:45:00Z,usgs:255327081275900,water_temp_c,22.8,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255327081275900,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255327081275900,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255327081275900,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255327081275900,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255327081275900,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255327081275900,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255327081275900,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255327081275900,water_temp_c,22.8,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255327081275900,water_temp_c,22.8,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255327081275900,water_temp_c,22.8,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255327081275900,water_temp_c,22.8,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255327081275900,water_temp_c,22.8,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255327081275900,water_temp_c,22.8,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255327081275900,water_temp_c,22.8,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255327081275900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255327081275900,water_temp_c,22.8,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255327081275900,water_temp_c,22.8,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255327081275900,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255327081275900,water_temp_c,23,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255327081275900,water_temp_c,23.1,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255327081275900,water_temp_c,23.1,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255327081275900,water_temp_c,23.2,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255327081275900,water_temp_c,23.2,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255327081275900,water_temp_c,23.2,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255327081275900,water_temp_c,23.1,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255327081275900,water_temp_c,23.1,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255327081275900,water_temp_c,23.1,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255327081275900,water_temp_c,23.1,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255432081303900,salinity_psu,23,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255432081303900,salinity_psu,20,,bottom,Near Bottom,Provisional
 2026-12-24T00:30:00Z,usgs:255432081303900,salinity_psu,19,,bottom,Near Bottom,Provisional
 2026-12-24T00:45:00Z,usgs:255432081303900,salinity_psu,18,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255432081303900,salinity_psu,17,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255432081303900,salinity_psu,16,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255432081303900,salinity_psu,16,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255432081303900,salinity_psu,15,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255432081303900,salinity_psu,15,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255432081303900,salinity_psu,14,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255432081303900,salinity_psu,14,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255432081303900,salinity_psu,14,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255432081303900,salinity_psu,15,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255432081303900,salinity_psu,15,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255432081303900,salinity_psu,16,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255432081303900,salinity_psu,17,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255432081303900,salinity_psu,19,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255432081303900,salinity_psu,20,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255432081303900,salinity_psu,23,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255432081303900,salinity_psu,24,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255432081303900,salinity_psu,25,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255432081303900,salinity_psu,25,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255432081303900,salinity_psu,25,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255432081303900,salinity_psu,25,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255432081303900,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255432081303900,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255432081303900,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255432081303900,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255432081303900,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255432081303900,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255432081303900,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255432081303900,salinity_psu,27,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255432081303900,spec_cond_us_cm,36300,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255432081303900,spec_cond_us_cm,32600,,bottom,Near Bottom,Provisional
 2026-12-24T00:30:00Z,usgs:255432081303900,spec_cond_us_cm,30200,,bottom,Near Bottom,Provisional
 2026-12-24T00:45:00Z,usgs:255432081303900,spec_cond_us_cm,28600,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255432081303900,spec_cond_us_cm,27600,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255432081303900,spec_cond_us_cm,26500,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255432081303900,spec_cond_us_cm,25400,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255432081303900,spec_cond_us_cm,24500,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255432081303900,spec_cond_us_cm,24000,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255432081303900,spec_cond_us_cm,23500,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255432081303900,spec_cond_us_cm,23600,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255432081303900,spec_cond_us_cm,23500,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255432081303900,spec_cond_us_cm,24500,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255432081303900,spec_cond_us_cm,24600,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255432081303900,spec_cond_us_cm,25700,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255432081303900,spec_cond_us_cm,27900,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255432081303900,spec_cond_us_cm,30500,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255432081303900,spec_cond_us_cm,32800,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255432081303900,spec_cond_us_cm,36400,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255432081303900,spec_cond_us_cm,37600,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255432081303900,spec_cond_us_cm,39100,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255432081303900,spec_cond_us_cm,39200,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255432081303900,spec_cond_us_cm,39600,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255432081303900,spec_cond_us_cm,39800,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255432081303900,spec_cond_us_cm,40300,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255432081303900,spec_cond_us_cm,40600,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255432081303900,spec_cond_us_cm,40700,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255432081303900,spec_cond_us_cm,41000,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255432081303900,spec_cond_us_cm,41000,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255432081303900,spec_cond_us_cm,41400,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255432081303900,spec_cond_us_cm,41800,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255432081303900,spec_cond_us_cm,41900,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255432081303900,water_temp_c,22.6,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255432081303900,water_temp_c,22.6,,bottom,Near Bottom,Provisional
 2026-12-24T00:30:00Z,usgs:255432081303900,water_temp_c,22.6,,bottom,Near Bottom,Provisional
 2026-12-24T00:45:00Z,usgs:255432081303900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255432081303900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255432081303900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255432081303900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255432081303900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255432081303900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255432081303900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255432081303900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255432081303900,water_temp_c,22.6,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255432081303900,water_temp_c,22.6,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255432081303900,water_temp_c,22.6,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255432081303900,water_temp_c,22.6,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255432081303900,water_temp_c,22.6,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255432081303900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255432081303900,water_temp_c,22.7,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255432081303900,water_temp_c,22.6,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255432081303900,water_temp_c,22.6,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255432081303900,water_temp_c,22.5,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255432081303900,water_temp_c,22.5,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255432081303900,water_temp_c,22.4,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255432081303900,water_temp_c,22.5,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255432081303900,water_temp_c,22.4,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255432081303900,water_temp_c,22.4,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255432081303900,water_temp_c,22.4,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255432081303900,water_temp_c,22.4,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255432081303900,water_temp_c,22.4,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255432081303900,water_temp_c,22.3,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255432081303900,water_temp_c,22.3,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255432081303900,water_temp_c,22.3,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255534081324000,salinity_psu,19,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255534081324000,salinity_psu,18,,bottom,Near Bottom,Provisional
+2026-12-24T00:30:00Z,usgs:255534081324000,salinity_psu,17,,bottom,Near Bottom,Provisional
+2026-12-24T00:45:00Z,usgs:255534081324000,salinity_psu,25,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255534081324000,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255534081324000,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255534081324000,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255534081324000,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255534081324000,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255534081324000,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255534081324000,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255534081324000,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255534081324000,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255534081324000,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255534081324000,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255534081324000,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255534081324000,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255534081324000,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255534081324000,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255534081324000,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255534081324000,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255534081324000,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255534081324000,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255534081324000,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255534081324000,salinity_psu,29,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255534081324000,salinity_psu,29,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255534081324000,salinity_psu,29,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255534081324000,salinity_psu,30,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255534081324000,salinity_psu,30,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255534081324000,salinity_psu,30,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255534081324000,salinity_psu,30,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255534081324000,salinity_psu,29,,bottom,Near Bottom,Provisional
+2026-12-24T08:00:00Z,usgs:255534081324000,salinity_psu,29,,bottom,Near Bottom,Provisional
+2026-12-24T08:15:00Z,usgs:255534081324000,salinity_psu,29,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255534081324000,spec_cond_us_cm,30600,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255534081324000,spec_cond_us_cm,29100,,bottom,Near Bottom,Provisional
+2026-12-24T00:30:00Z,usgs:255534081324000,spec_cond_us_cm,27500,,bottom,Near Bottom,Provisional
+2026-12-24T00:45:00Z,usgs:255534081324000,spec_cond_us_cm,39000,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255534081324000,spec_cond_us_cm,41000,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255534081324000,spec_cond_us_cm,42200,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255534081324000,spec_cond_us_cm,43700,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255534081324000,spec_cond_us_cm,43100,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255534081324000,spec_cond_us_cm,42000,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255534081324000,spec_cond_us_cm,40700,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255534081324000,spec_cond_us_cm,40600,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255534081324000,spec_cond_us_cm,42100,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255534081324000,spec_cond_us_cm,40700,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255534081324000,spec_cond_us_cm,41800,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255534081324000,spec_cond_us_cm,41500,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255534081324000,spec_cond_us_cm,41600,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255534081324000,spec_cond_us_cm,42000,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255534081324000,spec_cond_us_cm,42500,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255534081324000,spec_cond_us_cm,42700,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255534081324000,spec_cond_us_cm,42900,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255534081324000,spec_cond_us_cm,42900,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255534081324000,spec_cond_us_cm,42900,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255534081324000,spec_cond_us_cm,43200,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255534081324000,spec_cond_us_cm,43700,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255534081324000,spec_cond_us_cm,44500,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255534081324000,spec_cond_us_cm,44900,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255534081324000,spec_cond_us_cm,45300,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255534081324000,spec_cond_us_cm,45600,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255534081324000,spec_cond_us_cm,45700,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255534081324000,spec_cond_us_cm,45600,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255534081324000,spec_cond_us_cm,45600,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255534081324000,spec_cond_us_cm,45200,,bottom,Near Bottom,Provisional
+2026-12-24T08:00:00Z,usgs:255534081324000,spec_cond_us_cm,44800,,bottom,Near Bottom,Provisional
+2026-12-24T08:15:00Z,usgs:255534081324000,spec_cond_us_cm,44300,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255534081324000,water_temp_c,23.1,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255534081324000,water_temp_c,23,,bottom,Near Bottom,Provisional
+2026-12-24T00:30:00Z,usgs:255534081324000,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T00:45:00Z,usgs:255534081324000,water_temp_c,23.3,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255534081324000,water_temp_c,23.4,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255534081324000,water_temp_c,23.4,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255534081324000,water_temp_c,23.5,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255534081324000,water_temp_c,23.5,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255534081324000,water_temp_c,23.5,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255534081324000,water_temp_c,23.5,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255534081324000,water_temp_c,23.5,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255534081324000,water_temp_c,23.5,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255534081324000,water_temp_c,23.5,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255534081324000,water_temp_c,23.6,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255534081324000,water_temp_c,23.6,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255534081324000,water_temp_c,23.6,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255534081324000,water_temp_c,23.6,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255534081324000,water_temp_c,23.5,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255534081324000,water_temp_c,23.4,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255534081324000,water_temp_c,23.4,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255534081324000,water_temp_c,23.4,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255534081324000,water_temp_c,23.4,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255534081324000,water_temp_c,23.3,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255534081324000,water_temp_c,23.2,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255534081324000,water_temp_c,23.1,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255534081324000,water_temp_c,23.1,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255534081324000,water_temp_c,23,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255534081324000,water_temp_c,23,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255534081324000,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255534081324000,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255534081324000,water_temp_c,22.9,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255534081324000,water_temp_c,23,,bottom,Near Bottom,Provisional
+2026-12-24T08:00:00Z,usgs:255534081324000,water_temp_c,23,,bottom,Near Bottom,Provisional
+2026-12-24T08:15:00Z,usgs:255534081324000,water_temp_c,23,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255654081350200,salinity_psu,6.5,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255654081350200,salinity_psu,6.3,,bottom,Near Bottom,Provisional
 2026-12-24T00:30:00Z,usgs:255654081350200,salinity_psu,6.2,,bottom,Near Bottom,Provisional
 2026-12-24T00:45:00Z,usgs:255654081350200,salinity_psu,6.1,,bottom,Near Bottom,Provisional
 2026-12-24T01:00:00Z,usgs:255654081350200,salinity_psu,6.1,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255654081350200,salinity_psu,6.1,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255654081350200,salinity_psu,6,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255654081350200,salinity_psu,6,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255654081350200,salinity_psu,6,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255654081350200,salinity_psu,6.1,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255654081350200,salinity_psu,6.1,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255654081350200,salinity_psu,6.1,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255654081350200,salinity_psu,6.2,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255654081350200,salinity_psu,6.4,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255654081350200,salinity_psu,6.6,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255654081350200,salinity_psu,6.9,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255654081350200,salinity_psu,7.8,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255654081350200,salinity_psu,10,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255654081350200,salinity_psu,12,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255654081350200,salinity_psu,14,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255654081350200,salinity_psu,16,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255654081350200,salinity_psu,17,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255654081350200,salinity_psu,19,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255654081350200,salinity_psu,20,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255654081350200,salinity_psu,22,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255654081350200,salinity_psu,23,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255654081350200,salinity_psu,24,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255654081350200,salinity_psu,25,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255654081350200,salinity_psu,25,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255654081350200,salinity_psu,25,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255654081350200,salinity_psu,25,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255654081350200,salinity_psu,25,,bottom,Near Bottom,Provisional
+2026-12-24T08:00:00Z,usgs:255654081350200,salinity_psu,25,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255654081350200,spec_cond_us_cm,11400,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255654081350200,spec_cond_us_cm,11100,,bottom,Near Bottom,Provisional
 2026-12-24T00:30:00Z,usgs:255654081350200,spec_cond_us_cm,11000,,bottom,Near Bottom,Provisional
 2026-12-24T00:45:00Z,usgs:255654081350200,spec_cond_us_cm,10800,,bottom,Near Bottom,Provisional
 2026-12-24T01:00:00Z,usgs:255654081350200,spec_cond_us_cm,10700,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255654081350200,spec_cond_us_cm,10800,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255654081350200,spec_cond_us_cm,10600,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255654081350200,spec_cond_us_cm,10600,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255654081350200,spec_cond_us_cm,10600,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255654081350200,spec_cond_us_cm,10800,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255654081350200,spec_cond_us_cm,10900,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255654081350200,spec_cond_us_cm,10900,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255654081350200,spec_cond_us_cm,11000,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255654081350200,spec_cond_us_cm,11300,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255654081350200,spec_cond_us_cm,11600,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255654081350200,spec_cond_us_cm,12100,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255654081350200,spec_cond_us_cm,13500,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255654081350200,spec_cond_us_cm,17100,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255654081350200,spec_cond_us_cm,20100,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255654081350200,spec_cond_us_cm,23100,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255654081350200,spec_cond_us_cm,25700,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255654081350200,spec_cond_us_cm,28000,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255654081350200,spec_cond_us_cm,30300,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255654081350200,spec_cond_us_cm,32700,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255654081350200,spec_cond_us_cm,34800,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255654081350200,spec_cond_us_cm,36500,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255654081350200,spec_cond_us_cm,37700,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255654081350200,spec_cond_us_cm,38500,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255654081350200,spec_cond_us_cm,39100,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255654081350200,spec_cond_us_cm,39400,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255654081350200,spec_cond_us_cm,39500,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255654081350200,spec_cond_us_cm,39700,,bottom,Near Bottom,Provisional
+2026-12-24T08:00:00Z,usgs:255654081350200,spec_cond_us_cm,39600,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255654081350200,water_temp_c,21.7,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
 2026-12-24T00:30:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
 2026-12-24T00:45:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
 2026-12-24T01:00:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255654081350200,water_temp_c,21.6,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255654081350200,water_temp_c,21.7,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255654081350200,water_temp_c,21.7,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255654081350200,water_temp_c,21.8,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255654081350200,water_temp_c,21.9,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255654081350200,water_temp_c,22,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255654081350200,water_temp_c,22,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255654081350200,water_temp_c,22.1,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255654081350200,water_temp_c,22.1,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255654081350200,water_temp_c,22.2,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255654081350200,water_temp_c,22.2,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255654081350200,water_temp_c,22.2,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255654081350200,water_temp_c,22.2,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255654081350200,water_temp_c,22.2,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255654081350200,water_temp_c,22.2,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255654081350200,water_temp_c,22.2,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255654081350200,water_temp_c,22.2,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255654081350200,water_temp_c,22.2,,bottom,Near Bottom,Provisional
+2026-12-24T08:00:00Z,usgs:255654081350200,water_temp_c,22.2,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,salinity_psu,26,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,salinity_psu,28,,bottom,Near Bottom,Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,salinity_psu,5.6,,surface,Near Surface,Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,salinity_psu,5.6,,surface,Near Surface,Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,salinity_psu,5.7,,surface,Near Surface,Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,salinity_psu,5.6,,surface,Near Surface,Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,salinity_psu,5.6,,surface,Near Surface,Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,salinity_psu,5.6,,surface,Near Surface,Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,salinity_psu,5.6,,surface,Near Surface,Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,salinity_psu,5.6,,surface,Near Surface,Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,salinity_psu,5.6,,surface,Near Surface,Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,salinity_psu,5.6,,surface,Near Surface,Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,salinity_psu,5.6,,surface,Near Surface,Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,salinity_psu,5.6,,surface,Near Surface,Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,spec_cond_us_cm,41800,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,spec_cond_us_cm,41500,,bottom,Near Bottom,Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,spec_cond_us_cm,42100,,bottom,Near Bottom,Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,spec_cond_us_cm,42100,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,spec_cond_us_cm,41900,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,spec_cond_us_cm,41100,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,spec_cond_us_cm,41900,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,spec_cond_us_cm,41400,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,spec_cond_us_cm,41800,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,spec_cond_us_cm,42700,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,spec_cond_us_cm,41900,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,spec_cond_us_cm,42300,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,spec_cond_us_cm,41700,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,spec_cond_us_cm,40400,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,spec_cond_us_cm,42100,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,spec_cond_us_cm,42100,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,spec_cond_us_cm,41700,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,spec_cond_us_cm,41200,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,spec_cond_us_cm,41500,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,spec_cond_us_cm,41900,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,spec_cond_us_cm,41500,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,spec_cond_us_cm,42900,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,spec_cond_us_cm,42500,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,spec_cond_us_cm,42800,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,spec_cond_us_cm,42500,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,spec_cond_us_cm,41100,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,spec_cond_us_cm,41900,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,spec_cond_us_cm,42000,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,spec_cond_us_cm,40900,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,spec_cond_us_cm,42700,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,spec_cond_us_cm,43600,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,spec_cond_us_cm,43500,,bottom,Near Bottom,Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,spec_cond_us_cm,42300,,bottom,Near Bottom,Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,spec_cond_us_cm,42200,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,spec_cond_us_cm,10000,,surface,Near Surface,Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,spec_cond_us_cm,10000,,surface,Near Surface,Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,spec_cond_us_cm,10000,,surface,Near Surface,Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,spec_cond_us_cm,10000,,surface,Near Surface,Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,spec_cond_us_cm,10100,,surface,Near Surface,Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,spec_cond_us_cm,10000,,surface,Near Surface,Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,spec_cond_us_cm,9940,,surface,Near Surface,Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,spec_cond_us_cm,9930,,surface,Near Surface,Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,spec_cond_us_cm,9910,,surface,Near Surface,Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,spec_cond_us_cm,9910,,surface,Near Surface,Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,spec_cond_us_cm,9910,,surface,Near Surface,Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,spec_cond_us_cm,9980,,surface,Near Surface,Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,spec_cond_us_cm,10000,,surface,Near Surface,Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,spec_cond_us_cm,10000,,surface,Near Surface,Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,water_temp_c,24.1,,bottom,Near Bottom,Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,water_temp_c,24.1,,bottom,Near Bottom,Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,water_temp_c,23.9,,bottom,Near Bottom,Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,water_temp_c,24.1,,bottom,Near Bottom,Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,water_temp_c,23.9,,bottom,Near Bottom,Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,water_temp_c,24.1,,bottom,Near Bottom,Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,water_temp_c,24.2,,bottom,Near Bottom,Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,water_temp_c,23.9,,bottom,Near Bottom,Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,water_temp_c,23.9,,bottom,Near Bottom,Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,water_temp_c,24.1,,bottom,Near Bottom,Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,water_temp_c,23.9,,bottom,Near Bottom,Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,water_temp_c,24.1,,bottom,Near Bottom,Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,water_temp_c,24.2,,bottom,Near Bottom,Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,water_temp_c,23.9,,bottom,Near Bottom,Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,water_temp_c,24.1,,bottom,Near Bottom,Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,water_temp_c,23.9,,bottom,Near Bottom,Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,water_temp_c,24.1,,bottom,Near Bottom,Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,water_temp_c,24.1,,bottom,Near Bottom,Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,water_temp_c,24.1,,bottom,Near Bottom,Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,water_temp_c,24,,bottom,Near Bottom,Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,water_temp_c,23.1,,surface,Near Surface,Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,water_temp_c,23,,surface,Near Surface,Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,water_temp_c,22.9,,surface,Near Surface,Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,water_temp_c,22.9,,surface,Near Surface,Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,water_temp_c,22.9,,surface,Near Surface,Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,water_temp_c,22.9,,surface,Near Surface,Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,water_temp_c,22.9,,surface,Near Surface,Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,water_temp_c,22.9,,surface,Near Surface,Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,water_temp_c,22.9,,surface,Near Surface,Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,water_temp_c,22.9,,surface,Near Surface,Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,water_temp_c,22.8,,surface,Near Surface,Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,water_temp_c,22.8,,surface,Near Surface,Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,water_temp_c,22.8,,surface,Near Surface,Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,water_temp_c,22.8,,surface,Near Surface,Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,water_temp_c,22.8,,surface,Near Surface,Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,water_temp_c,22.8,,surface,Near Surface,Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,water_temp_c,22.8,,surface,Near Surface,Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,water_temp_c,22.8,,surface,Near Surface,Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,water_temp_c,21.6,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 2 (5.5ft abv substrate),Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,water_temp_c,22.3,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,water_temp_c,22.3,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,water_temp_c,21.7,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,water_temp_c,21.7,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,water_temp_c,21.6,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,water_temp_c,21.6,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,water_temp_c,21.6,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,water_temp_c,22.3,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,water_temp_c,22.3,,surface,Therm 4 (3.5ft abv substrate),Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 5 (2.5ft abv substrate),Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,water_temp_c,21.7,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,water_temp_c,21.7,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,water_temp_c,21.7,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,water_temp_c,21.7,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,water_temp_c,21.9,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 5 (2.5ft abv substrate),Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 6 (1.5ft abv substrate),Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,water_temp_c,22.3,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,water_temp_c,22.4,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,water_temp_c,22.3,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,water_temp_c,22.4,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,water_temp_c,22.3,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,water_temp_c,22.3,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,water_temp_c,22,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,water_temp_c,22.1,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,water_temp_c,22.2,,surface,Therm 6 (1.5ft abv substrate),Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,water_temp_c,24,,surface,Therm 7 (0.5ft abv substrate),Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,water_temp_c,24.1,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,water_temp_c,24.1,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,water_temp_c,24,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,water_temp_c,24.1,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,water_temp_c,24.1,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,water_temp_c,24.1,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,water_temp_c,24.1,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,water_temp_c,24.1,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,water_temp_c,24.1,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,water_temp_c,23.9,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,water_temp_c,24.1,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,water_temp_c,24.3,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,water_temp_c,24.2,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,water_temp_c,24,,surface,Therm 7 (0.5ft abv substrate),Provisional
 2026-12-24T00:00:00Z,usgs:255726081303700,water_temp_c,26.4,,surface,Therm 8 (0.5ft blw substrate),Provisional
 2026-12-24T00:15:00Z,usgs:255726081303700,water_temp_c,26.4,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T00:30:00Z,usgs:255726081303700,water_temp_c,26.4,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T00:45:00Z,usgs:255726081303700,water_temp_c,26.4,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T01:00:00Z,usgs:255726081303700,water_temp_c,26.4,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T01:15:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T01:30:00Z,usgs:255726081303700,water_temp_c,26.4,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T01:45:00Z,usgs:255726081303700,water_temp_c,26.4,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T02:00:00Z,usgs:255726081303700,water_temp_c,26.4,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T02:15:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T02:30:00Z,usgs:255726081303700,water_temp_c,26.4,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T02:45:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T03:00:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T03:15:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T03:30:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T03:45:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T04:00:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T04:15:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T04:30:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T04:45:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T05:00:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T05:15:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T05:30:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T05:45:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T06:00:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T06:15:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T06:30:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T06:45:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T07:00:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T07:15:00Z,usgs:255726081303700,water_temp_c,26.2,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T07:30:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T07:45:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T08:00:00Z,usgs:255726081303700,water_temp_c,26.2,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2026-12-24T08:15:00Z,usgs:255726081303700,water_temp_c,26.3,,surface,Therm 8 (0.5ft blw substrate),Provisional
