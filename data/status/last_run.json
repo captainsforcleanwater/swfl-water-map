@@ -1,74 +1,91 @@
 {
+ "discovery": {
+  "errors": {},
+  "seconds": 53.5,
+  "stations": 96
+ },
  "files_changed": {
-  "data/sensors/2026/12/2026-12-22_erddap-secoora.csv": {
-   "new": 38,
-   "rows": 3464
-  },
   "data/sensors/2026/12/2026-12-23_coops.csv": {
-   "new": 174,
-   "rows": 618
+   "new": 102,
+   "rows": 720
   },
   "data/sensors/2026/12/2026-12-23_erddap-gcoos.csv": {
-   "new": 154,
-   "rows": 532
+   "new": 100,
+   "rows": 632
   },
   "data/sensors/2026/12/2026-12-23_erddap-secoora.csv": {
-   "new": 1126,
-   "rows": 3104
+   "new": 628,
+   "rows": 3732
   },
   "data/sensors/2026/12/2026-12-23_ndbc.csv": {
-   "new": 48,
-   "rows": 162
+   "new": 24,
+   "rows": 186
   },
   "data/sensors/2026/12/2026-12-23_usgs.csv": {
-   "new": 1440,
-   "rows": 4997
+   "new": 955,
+   "rows": 5952
+  },
+  "data/sensors/2026/12/2026-12-24_coops.csv": {
+   "new": 42,
+   "rows": 42
+  },
+  "data/sensors/2026/12/2026-12-24_erddap-secoora.csv": {
+   "new": 98,
+   "rows": 98
+  },
+  "data/sensors/2026/12/2026-12-24_ndbc.csv": {
+   "new": 8,
+   "rows": 8
+  },
+  "data/sensors/2026/12/2026-12-24_usgs.csv": {
+   "new": 193,
+   "rows": 193
   }
  },
- "finished": "2026-12-23T20:41:41Z",
+ "finished": "2026-12-24T01:29:19Z",
  "sensor_window": [
-  "2026-12-22T20:40:19Z",
-  "2026-12-23T20:40:19Z"
+  "2026-12-23T01:28:28Z",
+  "2026-12-24T01:28:28Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
    "readings": 717,
-   "seconds": 0.4,
+   "seconds": 0.2,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 4209,
-   "seconds": 79.4,
+   "readings": 4140,
+   "seconds": 49.0,
    "stations_queried": 58,
    "stations_reporting": 55
   },
   "goes19": {
-   "added": 6,
+   "added": 4,
    "errors": {},
-   "missing_before_run": 6,
-   "seconds": 7.5,
-   "server_first": "2026-12-18T17:00:00Z",
-   "server_last": "2026-12-23T16:00:00Z",
+   "missing_before_run": 4,
+   "seconds": 8.1,
+   "server_first": "2026-12-19T17:00:00Z",
+   "server_last": "2026-12-23T20:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 188,
-   "seconds": 0.7,
+   "readings": 182,
+   "seconds": 0.6,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5803,
-   "seconds": 1.5,
+   "readings": 5773,
+   "seconds": 1.0,
    "stations_queried": 19,
    "stations_reporting": 18
   }
  },
- "started": "2026-12-23T20:40:12Z",
- "total_readings": 10917
+ "started": "2026-12-24T01:27:27Z",
+ "total_readings": 10812
 }
