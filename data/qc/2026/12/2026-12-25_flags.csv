@@ -8,11 +8,30 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-12-25T06:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,26.55,3,hold
 2026-12-25T07:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,25.65,3,hold
 2026-12-25T08:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,24.98,3,hold
+2026-12-25T09:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,24.41,3,hold
+2026-12-25T10:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,23.7,3,hold
+2026-12-25T11:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,23.44,3,hold
+2026-12-25T12:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,22.85,3,hold
+2026-12-25T13:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,22.41,3,hold
+2026-12-25T14:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,21.83,3,hold
+2026-12-25T15:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,21.22,3,hold
 2026-12-25T05:00:00Z,erddap-secoora:gov-nps-ever-tcvf1,salinity_psu,surface,sea_water_practical_salinity,0,17.51,3,spike
+2026-12-25T16:00:00Z,erddap-secoora:gulf-star-marina,salinity_psu,surface,sea_water_practical_salinity,0,26.38,3,spike
+2026-12-25T16:10:00Z,erddap-secoora:gulf-star-marina,salinity_psu,surface,sea_water_practical_salinity,0,26.5,3,spike
+2026-12-25T16:20:00Z,erddap-secoora:gulf-star-marina,salinity_psu,surface,sea_water_practical_salinity,0,26.56,3,spike
+2026-12-25T15:50:00Z,erddap-secoora:gulf-star-marina,water_temp_c,surface,sea_water_temperature,0,15.7,3,spike
+2026-12-25T16:00:00Z,erddap-secoora:gulf-star-marina,water_temp_c,surface,sea_water_temperature,0,19.25,3,spike
+2026-12-25T16:10:00Z,erddap-secoora:gulf-star-marina,water_temp_c,surface,sea_water_temperature,0,19.36,3,spike
+2026-12-25T16:20:00Z,erddap-secoora:gulf-star-marina,water_temp_c,surface,sea_water_temperature,0,19.35,3,spike
+2026-12-25T13:40:00Z,erddap-secoora:new-pass-bridge,salinity_psu,surface,sea_water_practical_salinity,0,0.12,3,spike
+2026-12-25T14:10:00Z,erddap-secoora:new-pass-bridge,salinity_psu,surface,sea_water_practical_salinity,0,4.66,3,spike
 2026-12-25T05:00:00Z,usgs:251253080320100,salinity_psu,bottom,BOTTOM,,9.6,3,spike
 2026-12-25T05:15:00Z,usgs:251253080320100,salinity_psu,bottom,BOTTOM,,14,3,spike
 2026-12-25T05:00:00Z,usgs:251253080320100,spec_cond_us_cm,bottom,BOTTOM,,16400,3,spike
 2026-12-25T05:15:00Z,usgs:251253080320100,spec_cond_us_cm,bottom,BOTTOM,,23700,3,spike
+2026-12-25T13:00:00Z,usgs:255138081321701,salinity_psu,surface,,,5,3,spike
+2026-12-25T13:00:00Z,usgs:255138081321701,spec_cond_us_cm,bottom,BOTTOM,,8960,3,spike
+2026-12-25T16:30:00Z,usgs:255138081321701,water_temp_c,bottom,BOTTOM,,19,3,spike
 2026-12-25T00:15:00Z,usgs:255534081324000,salinity_psu,bottom,Near Bottom,,18,3,spike
 2026-12-25T00:00:00Z,usgs:255534081324000,spec_cond_us_cm,bottom,Near Bottom,,31500,3,spike
 2026-12-25T00:15:00Z,usgs:255534081324000,spec_cond_us_cm,bottom,Near Bottom,,29400,3,spike
