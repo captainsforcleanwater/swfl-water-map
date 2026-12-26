@@ -20,6 +20,8 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-12-25T18:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,20.75,3,hold
 2026-12-25T19:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,20.72,3,hold
 2026-12-25T20:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,20.73,3,hold
+2026-12-25T21:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,20.58,3,hold
+2026-12-25T22:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,20.33,3,hold
 2026-12-25T05:00:00Z,erddap-secoora:gov-nps-ever-tcvf1,salinity_psu,surface,sea_water_practical_salinity,0,17.51,3,spike
 2026-12-25T16:00:00Z,erddap-secoora:gulf-star-marina,salinity_psu,surface,sea_water_practical_salinity,0,26.38,3,spike
 2026-12-25T16:10:00Z,erddap-secoora:gulf-star-marina,salinity_psu,surface,sea_water_practical_salinity,0,26.5,3,spike
@@ -39,8 +41,13 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-12-25T05:15:00Z,usgs:251253080320100,spec_cond_us_cm,bottom,BOTTOM,,23700,3,spike
 2026-12-25T13:00:00Z,usgs:255138081321701,salinity_psu,surface,,,5,3,spike
 2026-12-25T13:00:00Z,usgs:255138081321701,spec_cond_us_cm,bottom,BOTTOM,,8960,3,spike
+2026-12-25T22:30:00Z,usgs:255432081303900,salinity_psu,bottom,Near Bottom,,14,3,spike
+2026-12-25T22:30:00Z,usgs:255432081303900,spec_cond_us_cm,bottom,Near Bottom,,22900,3,spike
 2026-12-25T00:15:00Z,usgs:255534081324000,salinity_psu,bottom,Near Bottom,,18,3,spike
 2026-12-25T20:45:00Z,usgs:255534081324000,salinity_psu,bottom,Near Bottom,,18,3,spike
+2026-12-25T21:00:00Z,usgs:255534081324000,salinity_psu,bottom,Near Bottom,,16,3,spike
 2026-12-25T00:00:00Z,usgs:255534081324000,spec_cond_us_cm,bottom,Near Bottom,,31500,3,spike
 2026-12-25T00:15:00Z,usgs:255534081324000,spec_cond_us_cm,bottom,Near Bottom,,29400,3,spike
 2026-12-25T20:45:00Z,usgs:255534081324000,spec_cond_us_cm,bottom,Near Bottom,,29300,3,spike
+2026-12-25T21:00:00Z,usgs:255534081324000,spec_cond_us_cm,bottom,Near Bottom,,26700,3,spike
+2026-12-25T21:00:00Z,usgs:255534081324000,water_temp_c,bottom,Near Bottom,,20.6,3,spike
