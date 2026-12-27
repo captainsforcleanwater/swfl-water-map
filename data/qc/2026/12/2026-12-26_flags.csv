@@ -1,8 +1,4 @@
 time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
-2026-12-26T15:00:00Z,erddap-secoora:gov-nps-ever-gbtf1,water_temp_c,surface,sea_water_temperature,0,14.13,3,neighbor
-2026-12-26T20:00:00Z,erddap-secoora:gov-nps-ever-gbtf1,water_temp_c,surface,sea_water_temperature,0,22.27,3,neighbor
-2026-12-26T21:00:00Z,erddap-secoora:gov-nps-ever-gbtf1,water_temp_c,surface,sea_water_temperature,0,22.5,3,neighbor
-2026-12-26T22:00:00Z,erddap-secoora:gov-nps-ever-gbtf1,water_temp_c,surface,sea_water_temperature,0,22.2,3,neighbor
 2026-12-26T00:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,20.06,3,hold
 2026-12-26T01:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,19.4,3,hold
 2026-12-26T02:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.88,3,hold
@@ -26,6 +22,7 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-12-26T20:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.65,3,hold
 2026-12-26T21:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.84,3,hold
 2026-12-26T22:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.93,3,hold
+2026-12-26T23:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.99,3,hold
 2026-12-26T12:50:00Z,erddap-secoora:gulf-star-marina,water_temp_c,surface,sea_water_temperature,0,9.32,3,spike
 2026-12-26T14:15:00Z,usgs:255138081321701,salinity_psu,surface,,,14,3,spike
 2026-12-26T15:30:00Z,usgs:255138081321701,salinity_psu,surface,,,14,3,spike
