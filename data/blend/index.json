@@ -9491,7 +9491,7 @@
   },
   "2026-12-27": {
    "asset": "swfl_blend_hourly_2026-12-27.bin.gz",
-   "bytes": 2817503,
+   "bytes": 2816279,
    "hours": {
     "00": {
      "blended": "2026-12-27T14:33:41Z",
@@ -9646,49 +9646,106 @@
      "v": 2
     },
     "19": {
-     "blended": "2026-12-27T23:51:22Z",
-     "goes_newest": "2026-12-27T18:00:00Z",
+     "blended": "2026-12-28T06:24:47Z",
+     "goes_newest": "2026-12-27T19:00:00Z",
      "n_sal": 55,
      "n_temp": 63,
-     "sig": "2073198d43e7",
+     "sig": "c995b2ad4c03",
      "v": 2
     },
     "20": {
-     "blended": "2026-12-27T23:51:22Z",
-     "goes_newest": "2026-12-27T18:00:00Z",
+     "blended": "2026-12-28T06:24:46Z",
+     "goes_newest": "2026-12-27T20:00:00Z",
      "n_sal": 55,
      "n_temp": 63,
-     "sig": "9f6818a900dc",
+     "sig": "7696805d219c",
      "v": 2
     },
     "21": {
-     "blended": "2026-12-27T23:51:21Z",
-     "goes_newest": "2026-12-27T18:00:00Z",
-     "n_sal": 53,
-     "n_temp": 61,
-     "sig": "c216e7719c84",
+     "blended": "2026-12-28T06:24:45Z",
+     "goes_newest": "2026-12-27T21:00:00Z",
+     "n_sal": 55,
+     "n_temp": 63,
+     "sig": "1292dfda7876",
      "v": 2
     },
     "22": {
-     "blended": "2026-12-27T23:51:20Z",
-     "goes_newest": "2026-12-27T18:00:00Z",
-     "n_sal": 19,
-     "n_temp": 29,
-     "sig": "d121eedad2ac",
+     "blended": "2026-12-28T06:24:44Z",
+     "goes_newest": "2026-12-27T22:00:00Z",
+     "n_sal": 53,
+     "n_temp": 61,
+     "sig": "0ee389b0e13b",
      "v": 2
     },
     "23": {
-     "blended": "2026-12-27T23:51:20Z",
-     "goes_newest": "2026-12-27T18:00:00Z",
-     "n_sal": 14,
-     "n_temp": 24,
-     "sig": "772b9f477cb4",
+     "blended": "2026-12-28T06:24:44Z",
+     "goes_newest": "2026-12-27T23:00:00Z",
+     "n_sal": 19,
+     "n_temp": 29,
+     "sig": "51e59383ce26",
      "v": 2
     }
    },
    "release_tag": "blend-hourly-2026-12",
-   "updated": "2026-12-27T23:51:52Z",
+   "updated": "2026-12-28T06:24:59Z",
    "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2026-12/swfl_blend_hourly_2026-12-27.bin.gz"
+  },
+  "2026-12-28": {
+   "asset": "swfl_blend_hourly_2026-12-28.bin.gz",
+   "bytes": 729580,
+   "hours": {
+    "00": {
+     "blended": "2026-12-28T06:24:38Z",
+     "goes_newest": "2026-12-28T00:00:00Z",
+     "n_sal": 19,
+     "n_temp": 29,
+     "sig": "f3431afa92ab",
+     "v": 2
+    },
+    "01": {
+     "blended": "2026-12-28T06:24:38Z",
+     "goes_newest": "2026-12-28T01:00:00Z",
+     "n_sal": 19,
+     "n_temp": 29,
+     "sig": "f1745cde6f58",
+     "v": 2
+    },
+    "02": {
+     "blended": "2026-12-28T06:24:38Z",
+     "goes_newest": "2026-12-28T01:00:00Z",
+     "n_sal": 19,
+     "n_temp": 29,
+     "sig": "be49368ccde7",
+     "v": 2
+    },
+    "03": {
+     "blended": "2026-12-28T06:24:37Z",
+     "goes_newest": "2026-12-28T01:00:00Z",
+     "n_sal": 19,
+     "n_temp": 29,
+     "sig": "37213bd5a156",
+     "v": 2
+    },
+    "04": {
+     "blended": "2026-12-28T06:24:37Z",
+     "goes_newest": "2026-12-28T01:00:00Z",
+     "n_sal": 19,
+     "n_temp": 29,
+     "sig": "3242c97bb167",
+     "v": 2
+    },
+    "05": {
+     "blended": "2026-12-28T06:24:37Z",
+     "goes_newest": "2026-12-28T01:00:00Z",
+     "n_sal": 14,
+     "n_temp": 24,
+     "sig": "58e661552384",
+     "v": 2
+    }
+   },
+   "release_tag": "blend-hourly-2026-12",
+   "updated": "2026-12-28T06:24:42Z",
+   "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2026-12/swfl_blend_hourly_2026-12-28.bin.gz"
   }
  },
  "display_mask": "data/grid/display_100m.bin.gz",
