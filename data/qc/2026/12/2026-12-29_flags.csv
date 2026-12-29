@@ -1,0 +1,7 @@
+time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
+2026-12-29T00:15:00Z,usgs:251253080320100,salinity_psu,bottom,BOTTOM,,20,3,spike
+2026-12-29T00:30:00Z,usgs:251253080320100,salinity_psu,bottom,BOTTOM,,6.6,3,spike
+2026-12-29T00:45:00Z,usgs:251253080320100,salinity_psu,bottom,BOTTOM,,5.1,3,spike
+2026-12-29T00:15:00Z,usgs:251253080320100,spec_cond_us_cm,bottom,BOTTOM,,31800,3,spike
+2026-12-29T00:30:00Z,usgs:251253080320100,spec_cond_us_cm,bottom,BOTTOM,,11600,3,spike
+2026-12-29T00:45:00Z,usgs:251253080320100,spec_cond_us_cm,bottom,BOTTOM,,9150,3,spike
