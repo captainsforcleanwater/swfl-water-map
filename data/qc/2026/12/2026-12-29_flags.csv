@@ -15,5 +15,15 @@ time_utc,station_uid,variable,depth_tag,sensor,depth_m,value,flag,tests
 2026-12-29T13:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.79,3,hold
 2026-12-29T14:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.71,3,hold
 2026-12-29T15:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.55,3,hold
+2026-12-29T16:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.7,3,hold
+2026-12-29T17:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.77,3,hold
+2026-12-29T18:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.62,3,hold
+2026-12-29T19:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.63,3,hold
+2026-12-29T20:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.65,3,hold
+2026-12-29T21:00:00Z,erddap-secoora:gov-nps-ever-hcef1,water_temp_c,surface,sea_water_temperature,0,18.59,3,hold
 2026-12-29T05:30:00Z,erddap-secoora:sanibel-dock,salinity_psu,surface,sea_water_practical_salinity,0,25.29,3,spike
 2026-12-29T13:00:00Z,erddap-secoora:sanibel-dock,salinity_psu,surface,sea_water_practical_salinity,0,24.96,3,spike
+2026-12-29T22:30:00Z,usgs:251253080320100,salinity_psu,bottom,BOTTOM,,21,3,spike
+2026-12-29T22:45:00Z,usgs:251253080320100,salinity_psu,bottom,BOTTOM,,23,3,spike
+2026-12-29T22:30:00Z,usgs:251253080320100,spec_cond_us_cm,bottom,BOTTOM,,33200,3,spike
+2026-12-29T22:45:00Z,usgs:251253080320100,spec_cond_us_cm,bottom,BOTTOM,,37100,3,spike
