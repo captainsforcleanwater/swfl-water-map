@@ -1,93 +1,78 @@
 {
  "files_changed": {
   "data/sensors/2026/12/2026-12-30_coops.csv": {
-   "new": 27,
-   "rows": 666
-  },
-  "data/sensors/2026/12/2026-12-30_erddap-gcoos.csv": {
-   "new": 104,
-   "rows": 614
+   "new": 54,
+   "rows": 720
   },
   "data/sensors/2026/12/2026-12-30_erddap-secoora.csv": {
-   "new": 454,
-   "rows": 3559
-  },
-  "data/sensors/2026/12/2026-12-30_ndbc.csv": {
-   "new": 30,
-   "rows": 184
-  },
-  "data/sensors/2026/12/2026-12-30_usgs.csv": {
-   "new": 821,
-   "rows": 6176
+   "new": 76,
+   "rows": 3635
   },
   "data/sensors/2026/12/2026-12-31_coops.csv": {
-   "new": 26,
-   "rows": 26
+   "new": 298,
+   "rows": 324
   },
   "data/sensors/2026/12/2026-12-31_erddap-gcoos.csv": {
-   "new": 50,
-   "rows": 50
+   "new": 204,
+   "rows": 254
   },
   "data/sensors/2026/12/2026-12-31_erddap-secoora.csv": {
-   "new": 187,
-   "rows": 187
+   "new": 1284,
+   "rows": 1471
   },
   "data/sensors/2026/12/2026-12-31_ndbc.csv": {
-   "new": 18,
-   "rows": 18
+   "new": 64,
+   "rows": 82
   },
   "data/sensors/2026/12/2026-12-31_usgs.csv": {
-   "new": 543,
-   "rows": 543
+   "new": 2040,
+   "rows": 2583
   }
  },
- "finished": "2026-12-31T02:41:05Z",
+ "finished": "2026-12-31T10:50:49Z",
  "sensor_window": [
-  "2026-12-30T02:40:15Z",
-  "2026-12-31T02:40:15Z"
+  "2026-12-30T10:49:59Z",
+  "2026-12-31T10:49:59Z"
  ],
  "sources": {
   "coops": {
-   "errors": {
-    "coops:8723970/water_temperature": "400 Client Error: Bad Request for url: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_temperature&station=8723970&begin_date=20261230+02%3A40&end_date=20261231+02%3A40&time_zo",
-    "coops:8725520/water_temperature": "400 Client Error: Bad Request for url: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_temperature&station=8725520&begin_date=20261230+02%3A40&end_date=20261231+02%3A40&time_zo"
-   },
-   "readings": 239,
-   "seconds": 0.5,
+   "errors": {},
+   "readings": 717,
+   "seconds": 0.2,
    "stations_queried": 3,
-   "stations_reporting": 1
+   "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 3861,
-   "seconds": 47.3,
+   "readings": 3979,
+   "seconds": 47.5,
    "stations_queried": 58,
    "stations_reporting": 55
   },
   "goes19": {
-   "added": 6,
+   "added": 8,
    "errors": {},
-   "missing_before_run": 6,
-   "seconds": 8.5,
+   "missing_before_run": 8,
+   "seconds": 9.0,
    "server_first": "2026-12-26T17:00:00Z",
-   "server_last": "2026-12-30T22:00:00Z",
+   "server_last": "2026-12-31T06:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 180,
-   "seconds": 0.9,
+   "readings": 178,
+   "seconds": 0.5,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 6004,
-   "seconds": 1.2,
+   "readings": 5899,
+   "seconds": 1.7,
    "stations_queried": 19,
    "stations_reporting": 19
   }
  },
- "started": "2026-12-31T02:40:06Z",
- "total_readings": 10284
+ "started": "2026-12-31T10:49:50Z",
+ "total_readings": 10773
 }
