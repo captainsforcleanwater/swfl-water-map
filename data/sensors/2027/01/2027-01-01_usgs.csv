@@ -1,0 +1,53 @@
+time_utc,station_uid,variable,value,depth_m,depth_tag,sensor,qc
+2027-01-01T00:00:00Z,usgs:02297460,spec_cond_us_cm,256,,bottom,BOTTOM,Provisional
+2027-01-01T00:00:00Z,usgs:02297460,spec_cond_us_cm,244,,surface,TOP,Provisional
+2027-01-01T00:00:00Z,usgs:02297460,water_temp_c,15.1,,bottom,BOTTOM,Provisional
+2027-01-01T00:00:00Z,usgs:02297460,water_temp_c,15.1,,surface,TOP,Provisional
+2027-01-01T00:00:00Z,usgs:251003080435500,salinity_psu,12,,bottom,BOTTOM,Provisional
+2027-01-01T00:00:00Z,usgs:251003080435500,spec_cond_us_cm,20700,,bottom,BOTTOM,Provisional
+2027-01-01T00:00:00Z,usgs:251003080435500,water_temp_c,18.3,,bottom,BOTTOM,Provisional
+2027-01-01T00:00:00Z,usgs:254729080393601,spec_cond_us_cm,553,,surface,,Provisional
+2027-01-01T00:15:00Z,usgs:254729080393601,spec_cond_us_cm,554,,surface,,Provisional
+2027-01-01T00:00:00Z,usgs:254729080393601,water_temp_c,16.9,,surface,,Provisional
+2027-01-01T00:15:00Z,usgs:254729080393601,water_temp_c,16.9,,surface,,Provisional
+2027-01-01T00:00:00Z,usgs:254760080395601,spec_cond_us_cm,582,,surface,,Provisional
+2027-01-01T00:15:00Z,usgs:254760080395601,spec_cond_us_cm,582,,surface,,Provisional
+2027-01-01T00:00:00Z,usgs:254760080395601,water_temp_c,17.8,,surface,,Provisional
+2027-01-01T00:15:00Z,usgs:254760080395601,water_temp_c,17.7,,surface,,Provisional
+2027-01-01T00:00:00Z,usgs:254923080384901,spec_cond_us_cm,609,,surface,,Provisional
+2027-01-01T00:00:00Z,usgs:254923080384901,water_temp_c,16.6,,surface,,Provisional
+2027-01-01T00:00:00Z,usgs:255534081324000,salinity_psu,24,,bottom,Near Bottom,Provisional
+2027-01-01T00:15:00Z,usgs:255534081324000,salinity_psu,25,,bottom,Near Bottom,Provisional
+2027-01-01T00:00:00Z,usgs:255534081324000,spec_cond_us_cm,37800,,bottom,Near Bottom,Provisional
+2027-01-01T00:15:00Z,usgs:255534081324000,spec_cond_us_cm,38900,,bottom,Near Bottom,Provisional
+2027-01-01T00:00:00Z,usgs:255534081324000,water_temp_c,18.2,,bottom,Near Bottom,Provisional
+2027-01-01T00:15:00Z,usgs:255534081324000,water_temp_c,18.8,,bottom,Near Bottom,Provisional
+2027-01-01T00:00:00Z,usgs:255654081350200,salinity_psu,14,,bottom,Near Bottom,Provisional
+2027-01-01T00:00:00Z,usgs:255654081350200,spec_cond_us_cm,23500,,bottom,Near Bottom,Provisional
+2027-01-01T00:00:00Z,usgs:255654081350200,water_temp_c,16.9,,bottom,Near Bottom,Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,salinity_psu,27,,bottom,Near Bottom,Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,salinity_psu,6.7,,surface,Near Surface,Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,salinity_psu,6.3,,surface,Near Surface,Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,spec_cond_us_cm,42200,,bottom,Near Bottom,Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,spec_cond_us_cm,41900,,bottom,Near Bottom,Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,spec_cond_us_cm,11800,,surface,Near Surface,Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,spec_cond_us_cm,11100,,surface,Near Surface,Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,water_temp_c,24.3,,bottom,Near Bottom,Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,water_temp_c,24.2,,bottom,Near Bottom,Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,water_temp_c,18.4,,surface,Near Surface,Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,water_temp_c,17.8,,surface,Near Surface,Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,water_temp_c,18.8,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,water_temp_c,18.8,,surface,Therm 2 (5.5ft abv substrate),Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,water_temp_c,18.9,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,water_temp_c,18.9,,surface,Therm 3 (4.5ft abv sbstrate),Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,water_temp_c,19.4,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,water_temp_c,19.2,,surface,Therm 4 (3.5ft abv substrate),Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,water_temp_c,20.4,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,water_temp_c,20.4,,surface,Therm 5 (2.5ft abv substrate),Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,water_temp_c,21.8,,surface,Therm 6 (1.5ft abv substrate),Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,water_temp_c,24.5,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,water_temp_c,24.7,,surface,Therm 7 (0.5ft abv substrate),Provisional
+2027-01-01T00:00:00Z,usgs:255726081303700,water_temp_c,26.2,,surface,Therm 8 (0.5ft blw substrate),Provisional
+2027-01-01T00:15:00Z,usgs:255726081303700,water_temp_c,26.2,,surface,Therm 8 (0.5ft blw substrate),Provisional
