@@ -1,70 +1,70 @@
 {
  "files_changed": {
   "data/sensors/2027/01/2027-01-01_coops.csv": {
-   "new": 255,
-   "rows": 501
+   "new": 180,
+   "rows": 681
   },
   "data/sensors/2027/01/2027-01-01_erddap-gcoos.csv": {
-   "new": 245,
-   "rows": 408
+   "new": 150,
+   "rows": 558
   },
   "data/sensors/2027/01/2027-01-01_erddap-secoora.csv": {
-   "new": 1262,
-   "rows": 2442
+   "new": 958,
+   "rows": 3400
   },
   "data/sensors/2027/01/2027-01-01_ndbc.csv": {
-   "new": 72,
-   "rows": 130
+   "new": 40,
+   "rows": 170
   },
   "data/sensors/2027/01/2027-01-01_usgs.csv": {
-   "new": 2084,
-   "rows": 4005
+   "new": 1512,
+   "rows": 5517
   }
  },
- "finished": "2027-01-01T16:44:51Z",
+ "finished": "2027-01-01T22:45:20Z",
  "sensor_window": [
-  "2026-12-31T16:43:47Z",
-  "2027-01-01T16:43:47Z"
+  "2026-12-31T22:44:34Z",
+  "2027-01-01T22:44:34Z"
  ],
  "sources": {
   "coops": {
    "errors": {},
    "readings": 717,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "stations_queried": 3,
    "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 4050,
-   "seconds": 61.0,
+   "readings": 4125,
+   "seconds": 43.4,
    "stations_queried": 58,
    "stations_reporting": 54
   },
   "goes19": {
-   "added": 9,
+   "added": 6,
    "errors": {},
-   "missing_before_run": 9,
-   "seconds": 10.1,
-   "server_first": "2026-12-27T17:00:00Z",
-   "server_last": "2027-01-01T12:00:00Z",
+   "missing_before_run": 6,
+   "seconds": 6.7,
+   "server_first": "2026-12-28T17:00:00Z",
+   "server_last": "2027-01-01T18:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 188,
-   "seconds": 0.6,
+   "readings": 180,
+   "seconds": 0.4,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5803,
-   "seconds": 1.5,
+   "readings": 5827,
+   "seconds": 1.7,
    "stations_queried": 19,
    "stations_reporting": 18
   }
  },
- "started": "2027-01-01T16:43:37Z",
- "total_readings": 10758
+ "started": "2027-01-01T22:44:27Z",
+ "total_readings": 10849
 }
