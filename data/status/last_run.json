@@ -1,83 +1,90 @@
 {
- "discovery": {
-  "errors": {},
-  "seconds": 57.2,
-  "stations": 96
- },
  "files_changed": {
+  "data/sensors/2026/12/2026-12-31_coops.csv": {
+   "new": 159,
+   "rows": 720
+  },
   "data/sensors/2026/12/2026-12-31_erddap-gcoos.csv": {
-   "new": 121,
-   "rows": 577
+   "new": 25,
+   "rows": 602
   },
   "data/sensors/2026/12/2026-12-31_erddap-secoora.csv": {
-   "new": 895,
-   "rows": 3645
+   "new": 78,
+   "rows": 3723
   },
   "data/sensors/2026/12/2026-12-31_ndbc.csv": {
-   "new": 40,
-   "rows": 186
+   "new": 6,
+   "rows": 192
   },
   "data/sensors/2026/12/2026-12-31_usgs.csv": {
-   "new": 1424,
-   "rows": 5967
+   "new": 27,
+   "rows": 5994
+  },
+  "data/sensors/2027/01/2027-01-01_coops.csv": {
+   "new": 246,
+   "rows": 246
+  },
+  "data/sensors/2027/01/2027-01-01_erddap-gcoos.csv": {
+   "new": 163,
+   "rows": 163
   },
   "data/sensors/2027/01/2027-01-01_erddap-secoora.csv": {
-   "new": 8,
-   "rows": 8
+   "new": 1172,
+   "rows": 1180
+  },
+  "data/sensors/2027/01/2027-01-01_ndbc.csv": {
+   "new": 58,
+   "rows": 58
   },
   "data/sensors/2027/01/2027-01-01_usgs.csv": {
-   "new": 52,
-   "rows": 52
+   "new": 1869,
+   "rows": 1921
   }
  },
- "finished": "2027-01-01T00:36:08Z",
+ "finished": "2027-01-01T08:16:22Z",
  "sensor_window": [
-  "2026-12-31T00:32:42Z",
-  "2027-01-01T00:32:42Z"
+  "2026-12-31T08:15:31Z",
+  "2027-01-01T08:15:31Z"
  ],
  "sources": {
   "coops": {
-   "errors": {
-    "coops:8723970/water_temperature": "HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_temperature&station=8723970&begin_date=20261231+00%3A32&end_date=",
-    "coops:8724580/water_temperature": "HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_temperature&station=8724580&begin_date=20261231+00%3A32&end_date=",
-    "coops:8725520/water_temperature": "HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_temperature&station=8725520&begin_date=20261231+00%3A32&end_date="
-   },
-   "readings": 0,
-   "seconds": 156.9,
+   "errors": {},
+   "readings": 717,
+   "seconds": 0.5,
    "stations_queried": 3,
-   "stations_reporting": 0
+   "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 4087,
-   "seconds": 46.9,
+   "readings": 4076,
+   "seconds": 47.6,
    "stations_queried": 58,
    "stations_reporting": 55
   },
   "goes19": {
-   "added": 6,
+   "added": 7,
    "errors": {},
-   "missing_before_run": 6,
-   "seconds": 10.2,
+   "missing_before_run": 7,
+   "seconds": 14.7,
    "server_first": "2026-12-27T17:00:00Z",
-   "server_last": "2026-12-31T20:00:00Z",
+   "server_last": "2027-01-01T03:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 180,
+   "readings": 182,
    "seconds": 0.8,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5791,
-   "seconds": 1.2,
+   "readings": 5765,
+   "seconds": 1.9,
    "stations_queried": 19,
    "stations_reporting": 18
   }
  },
- "started": "2027-01-01T00:31:35Z",
- "total_readings": 10058
+ "started": "2027-01-01T08:15:16Z",
+ "total_readings": 10740
 }
