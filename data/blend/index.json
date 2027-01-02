@@ -10496,7 +10496,7 @@
   },
   "2027-01-01": {
    "asset": "swfl_blend_hourly_2027-01-01.bin.gz",
-   "bytes": 2583903,
+   "bytes": 2682084,
    "hours": {
     "00": {
      "blended": "2027-01-01T16:45:15Z",
@@ -10651,41 +10651,90 @@
      "v": 2
     },
     "19": {
-     "blended": "2027-01-01T22:45:32Z",
-     "goes_newest": "2027-01-01T18:00:00Z",
-     "n_sal": 53,
+     "blended": "2027-01-02T03:32:59Z",
+     "goes_newest": "2027-01-01T19:00:00Z",
+     "n_sal": 52,
      "n_temp": 61,
-     "sig": "799b99421e33",
+     "sig": "27f95aa95b4a",
      "v": 2
     },
     "20": {
-     "blended": "2027-01-01T22:45:30Z",
-     "goes_newest": "2027-01-01T18:00:00Z",
-     "n_sal": 50,
-     "n_temp": 58,
-     "sig": "1146ad4b5c22",
+     "blended": "2027-01-02T03:32:57Z",
+     "goes_newest": "2027-01-01T20:00:00Z",
+     "n_sal": 53,
+     "n_temp": 61,
+     "sig": "9022d82840f5",
      "v": 2
     },
     "21": {
-     "blended": "2027-01-01T22:45:29Z",
-     "goes_newest": "2027-01-01T18:00:00Z",
-     "n_sal": 17,
-     "n_temp": 27,
-     "sig": "8db4d34371ef",
+     "blended": "2027-01-02T03:32:56Z",
+     "goes_newest": "2027-01-01T21:00:00Z",
+     "n_sal": 53,
+     "n_temp": 61,
+     "sig": "d06ead8de0d5",
      "v": 2
     },
     "22": {
-     "blended": "2027-01-01T22:45:29Z",
-     "goes_newest": "2027-01-01T18:00:00Z",
-     "n_sal": 12,
-     "n_temp": 22,
-     "sig": "772629021d6e",
+     "blended": "2027-01-02T03:32:55Z",
+     "goes_newest": "2027-01-01T22:00:00Z",
+     "n_sal": 51,
+     "n_temp": 59,
+     "sig": "83c5b17f8751",
+     "v": 2
+    },
+    "23": {
+     "blended": "2027-01-02T03:32:54Z",
+     "goes_newest": "2027-01-01T22:00:00Z",
+     "n_sal": 17,
+     "n_temp": 27,
+     "sig": "d8eb2bef77a0",
      "v": 2
     }
    },
    "release_tag": "blend-hourly-2027-01",
-   "updated": "2027-01-01T22:45:49Z",
+   "updated": "2027-01-02T03:33:18Z",
    "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2027-01/swfl_blend_hourly_2027-01-01.bin.gz"
+  },
+  "2027-01-02": {
+   "asset": "swfl_blend_hourly_2027-01-02.bin.gz",
+   "bytes": 384034,
+   "hours": {
+    "00": {
+     "blended": "2027-01-02T03:32:47Z",
+     "goes_newest": "2027-01-01T22:00:00Z",
+     "n_sal": 17,
+     "n_temp": 24,
+     "sig": "0b090309c687",
+     "v": 2
+    },
+    "01": {
+     "blended": "2027-01-02T03:32:47Z",
+     "goes_newest": "2027-01-01T22:00:00Z",
+     "n_sal": 17,
+     "n_temp": 24,
+     "sig": "22764c0cf998",
+     "v": 2
+    },
+    "02": {
+     "blended": "2027-01-02T03:32:46Z",
+     "goes_newest": "2027-01-01T22:00:00Z",
+     "n_sal": 13,
+     "n_temp": 20,
+     "sig": "4c3f02ac0dc9",
+     "v": 2
+    },
+    "03": {
+     "blended": "2027-01-02T03:32:46Z",
+     "goes_newest": "2027-01-01T22:00:00Z",
+     "n_sal": 11,
+     "n_temp": 18,
+     "sig": "411c3fadd9bc",
+     "v": 2
+    }
+   },
+   "release_tag": "blend-hourly-2027-01",
+   "updated": "2027-01-02T03:32:52Z",
+   "url": "https://github.com/captainsforcleanwater/swfl-water-map/releases/download/blend-hourly-2027-01/swfl_blend_hourly_2027-01-02.bin.gz"
   }
  },
  "display_mask": "data/grid/display_100m.bin.gz",

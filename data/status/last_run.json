@@ -1,70 +1,91 @@
 {
+ "discovery": {
+  "errors": {},
+  "seconds": 55.9,
+  "stations": 96
+ },
  "files_changed": {
-  "data/sensors/2027/01/2027-01-01_coops.csv": {
-   "new": 180,
-   "rows": 681
-  },
   "data/sensors/2027/01/2027-01-01_erddap-gcoos.csv": {
-   "new": 150,
-   "rows": 558
+   "new": 50,
+   "rows": 608
   },
   "data/sensors/2027/01/2027-01-01_erddap-secoora.csv": {
-   "new": 958,
-   "rows": 3400
+   "new": 310,
+   "rows": 3710
   },
   "data/sensors/2027/01/2027-01-01_ndbc.csv": {
-   "new": 40,
-   "rows": 170
+   "new": 14,
+   "rows": 184
   },
   "data/sensors/2027/01/2027-01-01_usgs.csv": {
-   "new": 1512,
-   "rows": 5517
+   "new": 435,
+   "rows": 5952
+  },
+  "data/sensors/2027/01/2027-01-02_erddap-gcoos.csv": {
+   "new": 50,
+   "rows": 50
+  },
+  "data/sensors/2027/01/2027-01-02_erddap-secoora.csv": {
+   "new": 275,
+   "rows": 275
+  },
+  "data/sensors/2027/01/2027-01-02_ndbc.csv": {
+   "new": 26,
+   "rows": 26
+  },
+  "data/sensors/2027/01/2027-01-02_usgs.csv": {
+   "new": 769,
+   "rows": 769
   }
  },
- "finished": "2027-01-01T22:45:20Z",
+ "finished": "2027-01-02T03:32:33Z",
  "sensor_window": [
-  "2026-12-31T22:44:34Z",
-  "2027-01-01T22:44:34Z"
+  "2027-01-01T03:29:08Z",
+  "2027-01-02T03:29:08Z"
  ],
  "sources": {
   "coops": {
-   "errors": {},
-   "readings": 717,
-   "seconds": 0.3,
+   "errors": {
+    "coops:8723970/water_temperature": "HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_temperature&station=8723970&begin_date=20270101+03%3A29&end_date=",
+    "coops:8724580/water_temperature": "HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_temperature&station=8724580&begin_date=20270101+03%3A29&end_date=",
+    "coops:8725520/water_temperature": "HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_temperature&station=8725520&begin_date=20270101+03%3A29&end_date="
+   },
+   "readings": 0,
+   "seconds": 156.8,
    "stations_queried": 3,
-   "stations_reporting": 3
+   "stations_reporting": 0
   },
   "erddap": {
    "errors": {},
-   "readings": 4125,
-   "seconds": 43.4,
+   "readings": 3935,
+   "seconds": 45.5,
    "stations_queried": 58,
    "stations_reporting": 54
   },
   "goes19": {
-   "added": 6,
+   "added": 4,
    "errors": {},
-   "missing_before_run": 6,
-   "seconds": 6.7,
+   "missing_before_run": 4,
+   "seconds": 7.1,
    "server_first": "2026-12-28T17:00:00Z",
-   "server_last": "2027-01-01T18:00:00Z",
+   "server_last": "2027-01-01T22:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 180,
-   "seconds": 0.4,
+   "readings": 182,
+   "seconds": 0.5,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5827,
-   "seconds": 1.7,
+   "readings": 5853,
+   "seconds": 1.1,
    "stations_queried": 19,
    "stations_reporting": 18
   }
  },
- "started": "2027-01-01T22:44:27Z",
- "total_readings": 10849
+ "started": "2027-01-02T03:28:05Z",
+ "total_readings": 9970
 }
