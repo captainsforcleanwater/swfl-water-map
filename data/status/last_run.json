@@ -1,91 +1,78 @@
 {
- "discovery": {
-  "errors": {},
-  "seconds": 55.9,
-  "stations": 96
- },
  "files_changed": {
-  "data/sensors/2027/01/2027-01-01_erddap-gcoos.csv": {
-   "new": 50,
-   "rows": 608
+  "data/sensors/2027/01/2027-01-01_coops.csv": {
+   "new": 39,
+   "rows": 720
   },
   "data/sensors/2027/01/2027-01-01_erddap-secoora.csv": {
-   "new": 310,
-   "rows": 3710
+   "new": 76,
+   "rows": 3786
   },
-  "data/sensors/2027/01/2027-01-01_ndbc.csv": {
-   "new": 14,
-   "rows": 184
-  },
-  "data/sensors/2027/01/2027-01-01_usgs.csv": {
-   "new": 435,
-   "rows": 5952
+  "data/sensors/2027/01/2027-01-02_coops.csv": {
+   "new": 342,
+   "rows": 342
   },
   "data/sensors/2027/01/2027-01-02_erddap-gcoos.csv": {
-   "new": 50,
-   "rows": 50
+   "new": 188,
+   "rows": 238
   },
   "data/sensors/2027/01/2027-01-02_erddap-secoora.csv": {
-   "new": 275,
-   "rows": 275
+   "new": 1368,
+   "rows": 1643
   },
   "data/sensors/2027/01/2027-01-02_ndbc.csv": {
-   "new": 26,
-   "rows": 26
+   "new": 56,
+   "rows": 82
   },
   "data/sensors/2027/01/2027-01-02_usgs.csv": {
-   "new": 769,
-   "rows": 769
+   "new": 1832,
+   "rows": 2601
   }
  },
- "finished": "2027-01-02T03:32:33Z",
+ "finished": "2027-01-02T11:28:32Z",
  "sensor_window": [
-  "2027-01-01T03:29:08Z",
-  "2027-01-02T03:29:08Z"
+  "2027-01-01T11:27:43Z",
+  "2027-01-02T11:27:43Z"
  ],
  "sources": {
   "coops": {
-   "errors": {
-    "coops:8723970/water_temperature": "HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_temperature&station=8723970&begin_date=20270101+03%3A29&end_date=",
-    "coops:8724580/water_temperature": "HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_temperature&station=8724580&begin_date=20270101+03%3A29&end_date=",
-    "coops:8725520/water_temperature": "HTTPSConnectionPool(host='api.tidesandcurrents.noaa.gov', port=443): Max retries exceeded with url: /api/prod/datagetter?product=water_temperature&station=8725520&begin_date=20270101+03%3A29&end_date="
-   },
-   "readings": 0,
-   "seconds": 156.8,
+   "errors": {},
+   "readings": 717,
+   "seconds": 0.6,
    "stations_queried": 3,
-   "stations_reporting": 0
+   "stations_reporting": 3
   },
   "erddap": {
    "errors": {},
-   "readings": 3935,
-   "seconds": 45.5,
+   "readings": 4139,
+   "seconds": 45.9,
    "stations_queried": 58,
    "stations_reporting": 54
   },
   "goes19": {
-   "added": 4,
+   "added": 8,
    "errors": {},
-   "missing_before_run": 4,
-   "seconds": 7.1,
+   "missing_before_run": 8,
+   "seconds": 11.0,
    "server_first": "2026-12-28T17:00:00Z",
-   "server_last": "2027-01-01T22:00:00Z",
+   "server_last": "2027-01-02T06:00:00Z",
    "store": "release"
   },
   "ndbc": {
    "errors": {},
-   "readings": 182,
-   "seconds": 0.5,
+   "readings": 174,
+   "seconds": 0.7,
    "stations_queried": 2,
    "stations_reporting": 1
   },
   "usgs": {
    "errors": {},
-   "readings": 5853,
-   "seconds": 1.1,
+   "readings": 5701,
+   "seconds": 1.4,
    "stations_queried": 19,
    "stations_reporting": 18
   }
  },
- "started": "2027-01-02T03:28:05Z",
- "total_readings": 9970
+ "started": "2027-01-02T11:27:32Z",
+ "total_readings": 10731
 }
